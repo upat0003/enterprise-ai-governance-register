@@ -1,0 +1,17 @@
+exception_id,use_case_id,exception_type,justification,approved_by,expiry_date,exception_status
+EXC-001,UC-0070,Legacy system grandfathering,Remediation plan agreed with target date,OWN-0005,2026-05-12,Active
+EXC-002,UC-0191,Time-limited pilot waiver,Awaiting vendor SOC 2 renewal,OWN-0061,2026-05-23,Expired
+EXC-003,UC-0182,Deferred control implementation,Low-volume pilot with compensating manual review,OWN-0045,2026-08-19,Active
+EXC-004,UC-0010,Legacy system grandfathering,Low-volume pilot with compensating manual review,OWN-0041,2025-07-04,Active
+EXC-005,UC-0128,Vendor assessment in progress,Remediation plan agreed with target date,OWN-0066,2025-06-03,Active
+EXC-006,UC-0110,Time-limited pilot waiver,Remediation plan agreed with target date,OWN-0034,2025-12-14,Active
+EXC-007,UC-0257,Vendor assessment in progress,System scheduled for replacement within 12 months,OWN-0059,2026-06-07,Active
+EXC-008,UC-0094,Time-limited pilot waiver,Remediation plan agreed with target date,OWN-0038,2027-03-21,Active
+EXC-009,UC-0151,Time-limited pilot waiver,Low-volume pilot with compensating manual review,OWN-0011,2025-10-27,Closed
+EXC-010,UC-0016,Vendor assessment in progress,Remediation plan agreed with target date,OWN-0029,2025-09-24,Closed
+EXC-011,UC-0254,Legacy system grandfathering,System scheduled for replacement within 12 months,OWN-0036,2026-07-12,Closed
+EXC-012,UC-0056,Time-limited pilot waiver,Low-volume pilot with compensating manual review,OWN-0017,2026-02-24,Closed
+EXC-013,UC-0193,Legacy system grandfathering,Low-volume pilot with compensating manual review,OWN-0019,2025-12-21,Active
+EXC-014,UC-0031,Vendor assessment in progress,Awaiting vendor SOC 2 renewal,OWN-0053,2026-03-12,Active
+EXC-015,UC-0250,Time-limited pilot waiver,System scheduled for replacement within 12 months,OWN-0065,2025-12-01,Expired
+EXC-016,UC-0149,Legacy system grandfathering,Low-volume pilot with compensating manual review,OWN-0057,2026-06-26,Active

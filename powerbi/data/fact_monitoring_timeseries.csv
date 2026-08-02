@@ -1,0 +1,721 @@
+system_id,metric_date,accuracy,prediction_drift_psi,availability_pct,latency_ms,override_rate_pct,accuracy_status,drift_status,availability_status,latency_status,override_status,overall_status,system_name,system_type
+SYS-0001,2026-04-13,0.8777,0.0654,100.0,332.6388,6.6995,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-04-20,0.8828,0.0473,99.1862,402.1544,12.352,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-04-27,0.8697,0.0305,99.802,469.7499,4.7658,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-05-04,0.8943,0.0765,99.3706,329.2835,12.4998,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-05-11,0.9059,0.0323,99.4236,518.114,9.4614,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-05-18,0.8712,0.0589,98.8127,305.635,2.089,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-05-25,0.9006,0.0333,99.6,472.1059,9.6473,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-06-01,0.8916,0.0576,99.4829,351.5856,5.6027,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-06-08,0.8876,0.0475,99.6576,519.1485,10.3756,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-06-15,0.8806,0.01,98.9386,298.9959,6.0785,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-06-22,0.8911,0.0517,100.0,463.4773,16.6367,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-06-29,0.8958,0.0717,99.1847,323.2942,7.2042,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-07-06,0.8886,0.0374,98.7993,457.5154,4.9784,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-07-13,0.8733,0.0276,99.2594,330.8173,8.0876,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-07-20,0.8947,0.0615,99.0035,302.6453,6.6975,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Credit Line Adjustment Predictor,Predictive model
+SYS-0001,2026-07-27,0.8952,0.0678,99.6117,528.1292,15.9168,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Credit Line Adjustment Predictor,Predictive model
+SYS-0002,2026-04-13,0.8359,0.0704,99.8251,242.0647,5.1351,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-04-20,0.8263,0.0144,99.9276,606.1895,7.9693,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-04-27,0.847,0.0797,99.525,417.7218,8.0172,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-05-04,0.8439,0.0675,99.6771,458.4717,8.7952,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-05-11,0.8226,0.068,98.6292,475.7447,12.0229,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-05-18,0.8271,0.0378,100.0,412.8466,4.1191,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-05-25,0.8465,0.0345,98.2477,466.7793,5.3335,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-06-01,0.8417,0.0337,99.8243,436.5148,0.0,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-06-08,0.8423,0.0442,100.0,455.5687,12.0246,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-06-15,0.8314,0.0342,99.3846,387.5445,14.352,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-06-22,0.837,0.0255,98.9035,506.8546,8.331,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-06-29,0.8363,0.0712,98.8511,218.8341,5.5885,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-07-06,0.8409,0.045,98.4637,511.4454,9.654,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-07-13,0.8424,0.0584,98.6209,447.2591,12.6298,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-07-20,0.8499,0.0644,99.7079,263.6321,8.9403,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Personal Loan Approval Model,Automated decision system
+SYS-0002,2026-07-27,0.8289,0.0756,100.0,334.4524,8.8161,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Personal Loan Approval Model,Automated decision system
+SYS-0003,2026-04-13,0.8838,0.01,99.4229,192.1725,9.6343,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-04-20,0.9065,0.0747,99.0265,434.5063,11.606,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-04-27,0.8888,0.0683,99.5646,365.5098,9.5655,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-05-04,0.8992,0.0656,99.1837,440.4381,6.5163,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-05-11,0.8912,0.0534,98.8619,492.0522,11.3689,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-05-18,0.8929,0.0543,98.9382,275.6118,6.6111,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-05-25,0.9001,0.0604,99.4897,501.6907,5.0753,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-06-01,0.8968,0.0829,98.2414,379.3241,4.714,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-06-08,0.8986,0.0413,99.7613,442.9969,3.7775,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-06-15,0.8947,0.05,99.8436,638.9661,11.8112,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-06-22,0.8904,0.0481,99.5086,373.2548,10.881,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-06-29,0.8779,0.0611,99.1142,410.1265,14.8629,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-07-06,0.888,0.0555,99.8764,435.3303,2.5432,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-07-13,0.9141,0.0458,99.0835,392.0565,7.4714,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-07-20,0.8887,0.0533,99.0417,480.3799,11.0704,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Mortgage Serviceability Scorer,Predictive model
+SYS-0003,2026-07-27,0.9168,0.0458,98.9181,287.7232,17.7734,Healthy,Healthy,Warning,Healthy,Warning,Warning,Mortgage Serviceability Scorer,Predictive model
+SYS-0004,2026-04-13,0.856,0.0771,98.5892,352.1873,8.4707,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-04-20,0.8283,0.0481,99.8272,296.4065,10.172,Warning,Healthy,Healthy,Healthy,Healthy,Warning,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-04-27,0.8507,0.058,99.3546,359.8708,12.3234,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-05-04,0.8273,0.0549,99.4153,521.305,6.669,Warning,Healthy,Healthy,Healthy,Healthy,Warning,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-05-11,0.8341,0.0252,99.6624,381.8566,5.5517,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-05-18,0.8314,0.0607,98.7382,328.7251,12.5854,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-05-25,0.8374,0.0691,99.1844,419.8987,9.6252,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-06-01,0.8529,0.0761,100.0,363.4063,5.0527,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-06-08,0.8466,0.0775,100.0,421.1744,11.9112,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-06-15,0.8465,0.053,99.5154,428.8376,5.8476,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-06-22,0.8322,0.036,98.4405,432.8574,8.8377,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-06-29,0.8467,0.0752,100.0,547.6619,5.9717,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-07-06,0.8247,0.0686,100.0,560.0393,10.94,Warning,Healthy,Healthy,Healthy,Healthy,Warning,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-07-13,0.8191,0.0573,99.7333,532.6868,14.7185,Warning,Healthy,Healthy,Healthy,Healthy,Warning,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-07-20,0.8481,0.0383,98.7825,468.0565,5.8303,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Retail Collections Prioritisation Engine,Predictive model
+SYS-0004,2026-07-27,0.8538,0.0159,99.7401,448.7581,8.1729,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Collections Prioritisation Engine,Predictive model
+SYS-0005,2026-04-13,0.8486,0.0397,100.0,349.543,10.8111,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-04-20,0.841,0.0596,98.0574,608.5767,8.4357,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-04-27,0.826,0.0356,98.8746,360.9764,7.5414,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-05-04,0.8473,0.0337,98.7048,493.961,13.8045,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-05-11,0.8514,0.0496,98.7242,426.3919,9.9199,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-05-18,0.8518,0.0579,99.5852,325.1275,13.7722,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-05-25,0.8519,0.0835,99.6523,597.384,13.7011,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-06-01,0.8562,0.0355,98.9791,467.9731,9.5725,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-06-08,0.8481,0.0667,99.4233,495.5109,5.0981,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-06-15,0.8639,0.06,100.0,507.9687,8.6602,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-06-22,0.8523,0.0857,99.2257,487.359,7.4745,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-06-29,0.8353,0.0255,99.6436,483.1019,10.6369,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-07-06,0.8654,0.0578,98.9349,473.4872,9.6784,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-07-13,0.8482,0.0595,99.4476,365.55,8.2885,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-07-20,0.8681,0.0776,99.5129,425.154,3.2678,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0005,2026-07-27,0.8711,0.0707,99.8512,215.2742,9.1637,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Contact Centre Virtual Assistant,Chatbot
+SYS-0006,2026-04-13,0.884,0.0454,99.6216,410.3779,12.7038,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-04-20,0.8864,0.0868,99.7351,576.7864,15.2533,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-04-27,0.8954,0.0352,100.0,673.6583,16.8265,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-05-04,0.8848,0.0792,99.1243,425.0217,14.804,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-05-11,0.878,0.0984,100.0,489.0247,9.0447,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-05-18,0.8849,0.0756,98.9144,504.4569,16.6687,Healthy,Healthy,Warning,Healthy,Warning,Warning,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-05-25,0.85,0.0951,98.3615,535.9542,19.7335,Warning,Healthy,Warning,Healthy,Warning,Warning,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-06-01,0.8483,0.1399,99.8085,420.6836,7.0697,Warning,Warning,Healthy,Healthy,Healthy,Warning,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-06-08,0.8458,0.1181,100.0,469.3528,10.9727,Warning,Warning,Healthy,Healthy,Healthy,Warning,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-06-15,0.8539,0.1141,99.5586,392.0102,11.6699,Warning,Warning,Healthy,Healthy,Healthy,Warning,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-06-22,0.8522,0.185,100.0,386.4121,12.6136,Warning,Warning,Healthy,Healthy,Healthy,Warning,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-06-29,0.8496,0.1834,97.9515,487.8603,13.0514,Warning,Warning,Warning,Healthy,Healthy,Warning,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-07-06,0.8212,0.1433,98.9093,485.2934,19.0324,Critical,Warning,Warning,Healthy,Warning,Critical,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-07-13,0.84,0.199,99.266,416.5549,14.265,Warning,Warning,Healthy,Healthy,Healthy,Warning,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-07-20,0.8394,0.2107,99.1613,396.3796,16.3426,Warning,Warning,Healthy,Healthy,Warning,Warning,Business Lending Risk Scorer,Predictive model
+SYS-0006,2026-07-27,0.8332,0.2247,98.8427,419.8982,18.0246,Warning,Warning,Warning,Healthy,Warning,Warning,Business Lending Risk Scorer,Predictive model
+SYS-0007,2026-04-13,0.888,0.0226,100.0,364.8628,12.4669,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-04-20,0.8744,0.0554,99.2423,497.0919,7.6107,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-04-27,0.8697,0.0863,99.4176,359.1874,3.0389,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-05-04,0.8941,0.039,100.0,455.8969,9.5715,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-05-11,0.8772,0.0943,98.0847,439.2907,7.9392,Healthy,Healthy,Warning,Healthy,Healthy,Warning,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-05-18,0.8733,0.053,99.2402,436.9318,8.9057,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-05-25,0.8623,0.0576,99.8296,371.2141,16.4716,Healthy,Healthy,Healthy,Healthy,Warning,Warning,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-06-01,0.8888,0.0669,99.8991,422.7087,13.5655,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-06-08,0.8912,0.0662,99.0578,416.4287,11.2947,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-06-15,0.8839,0.0485,99.0599,562.5786,4.7107,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-06-22,0.8661,0.0235,98.8339,532.261,14.1233,Healthy,Healthy,Warning,Healthy,Healthy,Warning,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-06-29,0.8747,0.0599,99.3937,312.7221,17.8724,Healthy,Healthy,Healthy,Healthy,Warning,Warning,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-07-06,0.8892,0.0571,98.8865,399.7559,6.2303,Healthy,Healthy,Warning,Healthy,Healthy,Warning,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-07-13,0.8765,0.0562,99.1953,289.1029,17.5282,Healthy,Healthy,Healthy,Healthy,Warning,Warning,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-07-20,0.8779,0.0591,99.1466,279.419,8.6668,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0007,2026-07-27,0.8722,0.0642,99.9436,488.8527,12.9531,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,SME Cash-Flow Forecasting Assistant,Generative AI
+SYS-0008,2026-04-13,0.8407,0.0599,98.26,406.0932,5.5292,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-04-20,0.832,0.0342,99.7634,508.2925,13.8143,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-04-27,0.8459,0.0165,98.6806,683.5034,13.0381,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-05-04,0.832,0.0506,99.3659,245.9628,5.9107,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-05-11,0.8286,0.0357,99.0489,650.2858,7.9934,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-05-18,0.8325,0.0549,99.7537,377.0446,13.9879,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-05-25,0.8341,0.0243,99.3355,404.5067,8.1273,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-06-01,0.8348,0.0627,99.71,450.5024,9.3426,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-06-08,0.8082,0.0656,99.693,331.3715,10.1223,Warning,Healthy,Healthy,Healthy,Healthy,Warning,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-06-15,0.8362,0.0734,99.7062,448.9442,12.7871,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-06-22,0.8266,0.0582,99.0273,519.9267,2.5612,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-06-29,0.8379,0.0504,99.9792,349.751,9.3599,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-07-06,0.8303,0.0587,98.7715,477.2594,1.6164,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-07-13,0.823,0.0187,99.8969,456.0118,10.8242,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-07-20,0.8444,0.0437,99.7658,425.942,8.6551,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0008,2026-07-27,0.8428,0.0916,99.1411,495.0348,10.2765,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Business Banking Relationship Copilot,Copilot / Assistant
+SYS-0009,2026-04-13,0.9085,0.01,100.0,357.4741,8.0338,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-04-20,0.9096,0.0343,99.5441,416.0119,6.1339,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-04-27,0.9133,0.0493,99.9567,299.3655,5.7784,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-05-04,0.9191,0.0372,98.858,366.8738,8.5961,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-05-11,0.9109,0.0458,98.7829,489.5843,14.3049,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-05-18,0.8927,0.0189,100.0,561.2817,0.4833,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-05-25,0.92,0.0828,98.8826,562.1701,8.288,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-06-01,0.915,0.0356,100.0,495.1007,15.8988,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-06-08,0.9262,0.0498,100.0,541.5713,11.1621,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-06-15,0.9019,0.0194,98.533,335.9701,14.5092,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-06-22,0.9167,0.0377,99.3185,396.8028,12.2002,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-06-29,0.9031,0.057,99.5801,343.6019,15.352,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-07-06,0.9089,0.0301,99.9117,424.9046,10.6337,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-07-13,0.9,0.0662,100.0,306.345,10.4168,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-07-20,0.904,0.1038,100.0,445.3897,4.0885,Healthy,Warning,Healthy,Healthy,Healthy,Warning,Portfolio Rebalancing Recommender,Predictive model
+SYS-0009,2026-07-27,0.902,0.0649,98.5825,300.1998,9.0353,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Portfolio Rebalancing Recommender,Predictive model
+SYS-0011,2026-04-13,0.7966,0.0684,98.8829,476.398,9.8565,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Client Meeting Summariser,Generative AI
+SYS-0011,2026-04-20,0.807,0.0736,99.1268,360.503,2.2464,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Client Meeting Summariser,Generative AI
+SYS-0011,2026-04-27,0.7808,0.0465,99.3355,322.2525,5.5156,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Client Meeting Summariser,Generative AI
+SYS-0011,2026-05-04,0.8162,0.0675,98.643,380.1887,10.624,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Client Meeting Summariser,Generative AI
+SYS-0011,2026-05-11,0.7947,0.0338,99.1971,518.1595,13.7256,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Client Meeting Summariser,Generative AI
+SYS-0011,2026-05-18,0.7936,0.0592,99.3962,329.2588,7.8117,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Client Meeting Summariser,Generative AI
+SYS-0011,2026-05-25,0.7883,0.0733,100.0,383.0484,6.4037,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Client Meeting Summariser,Generative AI
+SYS-0011,2026-06-01,0.8115,0.0743,98.7314,406.676,8.7642,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Client Meeting Summariser,Generative AI
+SYS-0011,2026-06-08,0.7932,0.0577,98.98,371.3765,8.5946,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Client Meeting Summariser,Generative AI
+SYS-0011,2026-06-15,0.7861,0.01,99.951,353.3709,17.5395,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Client Meeting Summariser,Generative AI
+SYS-0011,2026-06-22,0.8207,0.0399,100.0,504.3817,6.4187,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Client Meeting Summariser,Generative AI
+SYS-0011,2026-06-29,0.7751,0.0638,99.4188,458.8225,8.0847,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Client Meeting Summariser,Generative AI
+SYS-0011,2026-07-06,0.7895,0.0415,99.824,388.1062,7.5583,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Client Meeting Summariser,Generative AI
+SYS-0011,2026-07-13,0.7858,0.0518,98.7328,502.6674,6.0636,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Client Meeting Summariser,Generative AI
+SYS-0011,2026-07-20,0.798,0.0933,99.2161,380.3483,11.3425,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Client Meeting Summariser,Generative AI
+SYS-0011,2026-07-27,0.7831,0.075,99.9964,467.2007,0.0,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Client Meeting Summariser,Generative AI
+SYS-0012,2026-04-13,0.8662,0.0711,99.4828,371.72,20.9772,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Claims Triage Model,Automated decision system
+SYS-0012,2026-04-20,0.8484,0.0961,99.4092,525.6127,13.1588,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Claims Triage Model,Automated decision system
+SYS-0012,2026-04-27,0.8611,0.0822,100.0,495.9787,14.8118,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Claims Triage Model,Automated decision system
+SYS-0012,2026-05-04,0.849,0.1089,99.86,492.4401,7.5711,Healthy,Warning,Healthy,Healthy,Healthy,Warning,Claims Triage Model,Automated decision system
+SYS-0012,2026-05-11,0.8471,0.0612,99.271,469.581,9.3289,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Claims Triage Model,Automated decision system
+SYS-0012,2026-05-18,0.8387,0.1431,99.0624,548.9292,24.4228,Warning,Warning,Healthy,Healthy,Warning,Warning,Claims Triage Model,Automated decision system
+SYS-0012,2026-05-25,0.8396,0.0971,99.3922,523.2702,20.7353,Warning,Healthy,Healthy,Healthy,Warning,Warning,Claims Triage Model,Automated decision system
+SYS-0012,2026-06-01,0.8391,0.0646,98.7363,473.6976,10.9389,Warning,Healthy,Warning,Healthy,Healthy,Warning,Claims Triage Model,Automated decision system
+SYS-0012,2026-06-08,0.786,0.1155,99.2478,432.7244,11.0122,Critical,Warning,Healthy,Healthy,Healthy,Critical,Claims Triage Model,Automated decision system
+SYS-0012,2026-06-15,0.8194,0.1469,98.9688,603.4569,15.2309,Warning,Warning,Warning,Healthy,Warning,Warning,Claims Triage Model,Automated decision system
+SYS-0012,2026-06-22,0.8063,0.1275,99.1222,580.2079,11.7052,Critical,Warning,Healthy,Healthy,Healthy,Critical,Claims Triage Model,Automated decision system
+SYS-0012,2026-06-29,0.817,0.1619,100.0,515.1226,12.2071,Warning,Warning,Healthy,Healthy,Healthy,Warning,Claims Triage Model,Automated decision system
+SYS-0012,2026-07-06,0.8144,0.1854,99.0118,375.2404,17.1441,Warning,Warning,Healthy,Healthy,Warning,Warning,Claims Triage Model,Automated decision system
+SYS-0012,2026-07-13,0.8036,0.1497,99.4027,422.6706,8.9376,Critical,Warning,Healthy,Healthy,Healthy,Critical,Claims Triage Model,Automated decision system
+SYS-0012,2026-07-20,0.7955,0.2157,99.9748,565.2077,16.0769,Critical,Warning,Healthy,Healthy,Warning,Critical,Claims Triage Model,Automated decision system
+SYS-0012,2026-07-27,0.801,0.202,98.587,398.5048,12.5713,Critical,Warning,Warning,Healthy,Healthy,Critical,Claims Triage Model,Automated decision system
+SYS-0013,2026-04-13,0.7979,0.0511,99.1584,406.041,6.8558,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-04-20,0.8228,0.0496,99.5297,440.1832,4.8889,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-04-27,0.8098,0.0712,100.0,316.6967,2.9256,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-05-04,0.8093,0.0722,99.6158,481.2266,3.559,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-05-11,0.803,0.01,99.3145,225.2203,14.3306,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-05-18,0.8243,0.0528,98.4925,453.8141,16.4365,Healthy,Healthy,Warning,Healthy,Warning,Warning,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-05-25,0.8135,0.0737,99.1089,341.5911,8.7166,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-06-01,0.7895,0.0953,99.4838,498.0096,7.154,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-06-08,0.7933,0.0785,98.7255,451.3955,10.7723,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-06-15,0.8095,0.0343,99.3102,334.4954,12.2367,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-06-22,0.8144,0.0496,99.059,609.6586,3.7917,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-06-29,0.7933,0.0484,99.2452,518.7824,11.5845,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-07-06,0.809,0.06,99.6893,609.3201,10.0135,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-07-13,0.8019,0.054,97.8288,417.0617,13.3719,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-07-20,0.8147,0.056,99.7895,519.2931,14.7009,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Underwriting Risk Scorer,Predictive model
+SYS-0013,2026-07-27,0.8132,0.0437,98.0119,508.0356,11.0608,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Underwriting Risk Scorer,Predictive model
+SYS-0014,2026-04-13,0.8112,0.0449,99.3793,414.961,10.7994,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-04-20,0.79,0.0613,98.9675,358.2777,12.541,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-04-27,0.7916,0.0677,99.4608,271.6551,14.4579,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-05-04,0.8046,0.0579,100.0,554.9299,9.8041,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-05-11,0.8077,0.0574,99.1943,277.4907,9.8597,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-05-18,0.8153,0.0617,98.7595,518.7769,7.7621,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-05-25,0.7806,0.0704,98.8328,580.2656,13.5911,Warning,Healthy,Warning,Healthy,Healthy,Warning,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-06-01,0.7992,0.0592,100.0,510.0006,9.9528,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-06-08,0.8304,0.0524,99.7491,335.7408,2.3011,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-06-15,0.7986,0.0508,99.5976,292.2206,11.6427,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-06-22,0.7932,0.0622,99.961,384.4042,5.1447,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-06-29,0.8169,0.0675,99.4912,552.1585,9.333,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-07-06,0.7953,0.03,99.3353,489.4548,14.559,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-07-13,0.8017,0.0743,99.2714,349.6562,3.7747,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-07-20,0.7964,0.0246,100.0,459.5367,8.6175,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Fraud Detection Model,Predictive model
+SYS-0014,2026-07-27,0.8187,0.024,99.3177,599.9706,8.4238,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Fraud Detection Model,Predictive model
+SYS-0015,2026-04-13,0.9235,0.0767,99.401,376.061,8.5382,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Claims Chatbot,Chatbot
+SYS-0015,2026-04-20,0.9005,0.0487,99.3974,572.0311,11.3731,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Claims Chatbot,Chatbot
+SYS-0015,2026-04-27,0.934,0.01,98.6698,388.0189,14.97,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Claims Chatbot,Chatbot
+SYS-0015,2026-05-04,0.9093,0.0206,99.2529,312.2162,3.4255,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Claims Chatbot,Chatbot
+SYS-0015,2026-05-11,0.9304,0.043,99.5039,411.6339,7.994,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Claims Chatbot,Chatbot
+SYS-0015,2026-05-18,0.902,0.0438,99.6023,547.6772,12.7897,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Claims Chatbot,Chatbot
+SYS-0015,2026-05-25,0.8982,0.0698,99.6853,363.7751,9.7284,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Claims Chatbot,Chatbot
+SYS-0015,2026-06-01,0.9161,0.0509,99.6881,342.3344,16.9713,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Claims Chatbot,Chatbot
+SYS-0015,2026-06-08,0.8911,0.0616,99.6201,477.8649,6.1665,Warning,Healthy,Healthy,Healthy,Healthy,Warning,Claims Chatbot,Chatbot
+SYS-0015,2026-06-15,0.9221,0.0478,98.6883,321.4671,9.4988,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Claims Chatbot,Chatbot
+SYS-0015,2026-06-22,0.8944,0.086,100.0,584.416,15.8857,Warning,Healthy,Healthy,Healthy,Warning,Warning,Claims Chatbot,Chatbot
+SYS-0015,2026-06-29,0.9069,0.0326,97.7933,383.4389,16.0626,Healthy,Healthy,Warning,Healthy,Warning,Warning,Claims Chatbot,Chatbot
+SYS-0015,2026-07-06,0.9021,0.0458,99.0673,453.7496,14.1443,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Claims Chatbot,Chatbot
+SYS-0015,2026-07-13,0.895,0.023,100.0,485.976,7.9625,Warning,Healthy,Healthy,Healthy,Healthy,Warning,Claims Chatbot,Chatbot
+SYS-0015,2026-07-20,0.9275,0.0227,99.9587,413.8586,11.4262,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Claims Chatbot,Chatbot
+SYS-0015,2026-07-27,0.8865,0.0448,99.8421,414.3003,14.0212,Warning,Healthy,Healthy,Healthy,Healthy,Warning,Claims Chatbot,Chatbot
+SYS-0016,2026-04-13,0.9359,0.0301,99.4324,479.0515,5.6589,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-04-20,0.9355,0.0399,99.0516,483.5986,5.6561,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-04-27,0.9188,0.0708,99.4651,289.1292,12.4226,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-05-04,0.9236,0.0219,97.8956,501.3073,5.5603,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-05-11,0.9152,0.0628,99.8835,349.1607,12.6506,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-05-18,0.9482,0.0769,100.0,448.2716,7.2251,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-05-25,0.9271,0.0588,98.6455,350.7556,3.289,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-06-01,0.93,0.0517,99.0084,493.8449,4.8216,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-06-08,0.9208,0.0656,99.9573,348.3846,9.9282,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-06-15,0.9199,0.0461,99.4863,470.433,10.2702,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-06-22,0.9304,0.0284,99.633,469.5959,11.7557,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-06-29,0.9205,0.0683,98.6097,381.2264,7.8979,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-07-06,0.915,0.0442,99.5329,255.6805,7.4212,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-07-13,0.9102,0.0908,99.5275,431.3246,9.9283,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-07-20,0.9337,0.0696,98.4619,537.916,13.9833,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Resume Screening Classifier,Automated decision system
+SYS-0016,2026-07-27,0.927,0.0476,97.5383,308.0408,11.0754,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Resume Screening Classifier,Automated decision system
+SYS-0017,2026-04-13,0.8921,0.0885,100.0,384.5556,17.7284,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-04-20,0.8819,0.0206,99.1473,351.7224,7.5403,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-04-27,0.9009,0.0493,99.395,425.2933,0.0,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-05-04,0.8778,0.0423,98.8942,399.1391,14.6165,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-05-11,0.8922,0.0236,98.9241,573.9518,15.13,Healthy,Healthy,Warning,Healthy,Warning,Warning,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-05-18,0.8989,0.0188,99.5841,454.5327,9.1022,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-05-25,0.8872,0.0427,99.0162,316.9433,14.464,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-06-01,0.9017,0.0443,99.6113,455.0731,18.3715,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-06-08,0.9016,0.0667,99.4228,380.9018,14.5308,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-06-15,0.8994,0.0334,99.6723,495.3647,0.6167,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-06-22,0.8837,0.0573,98.2453,261.0482,7.9182,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-06-29,0.8978,0.0608,100.0,427.4037,7.5094,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-07-06,0.8798,0.0423,99.8245,487.745,10.0585,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-07-13,0.8984,0.0755,99.4452,543.0587,6.0934,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-07-20,0.8922,0.0404,99.8756,328.6964,7.7129,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Candidate Interview Summariser,Generative AI
+SYS-0017,2026-07-27,0.8743,0.0619,100.0,501.9637,12.2505,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Candidate Interview Summariser,Generative AI
+SYS-0018,2026-04-13,0.9274,0.0636,99.0066,401.9826,9.281,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-04-20,0.9179,0.0187,98.659,440.6979,12.6231,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-04-27,0.9214,0.1053,98.8481,460.0448,14.1648,Healthy,Warning,Warning,Healthy,Healthy,Warning,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-05-04,0.932,0.0631,100.0,424.9855,15.6515,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-05-11,0.9341,0.033,99.5929,280.7433,15.0872,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-05-18,0.9235,0.077,99.3344,252.9359,19.5495,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-05-25,0.9226,0.03,100.0,603.2272,8.1902,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-06-01,0.9203,0.0548,98.7334,357.8399,16.1277,Healthy,Healthy,Warning,Healthy,Warning,Warning,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-06-08,0.92,0.0332,99.1288,516.5541,1.0964,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-06-15,0.9238,0.0992,100.0,471.5883,14.2658,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-06-22,0.9344,0.0475,99.9549,580.9725,3.945,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-06-29,0.9271,0.0572,99.4619,421.317,9.9267,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-07-06,0.9245,0.0724,99.6859,403.9911,5.6403,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-07-13,0.9166,0.0552,98.9764,505.1289,10.7202,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-07-20,0.9327,0.0372,98.9014,522.2452,9.5198,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Employee Attrition Predictor,Predictive model
+SYS-0018,2026-07-27,0.9193,0.064,99.7969,306.9813,14.5386,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Attrition Predictor,Predictive model
+SYS-0019,2026-04-13,0.8754,0.0563,99.2886,242.2289,11.6328,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-04-20,0.8695,0.0442,100.0,372.2968,5.3851,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-04-27,0.8967,0.045,99.157,534.7493,4.3309,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-05-04,0.8841,0.0673,98.6608,579.7812,8.1326,Healthy,Healthy,Warning,Healthy,Healthy,Warning,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-05-11,0.8975,0.0674,99.3086,376.8889,8.8281,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-05-18,0.8959,0.0303,98.678,553.5782,6.0606,Healthy,Healthy,Warning,Healthy,Healthy,Warning,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-05-25,0.8923,0.046,99.3053,548.7351,8.6593,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-06-01,0.8852,0.0446,99.0979,359.6918,7.0022,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-06-08,0.9054,0.0642,99.1929,508.349,2.6512,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-06-15,0.9025,0.0759,100.0,511.0396,10.7489,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-06-22,0.9016,0.0375,99.1628,414.218,14.4755,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-06-29,0.8802,0.0308,99.5419,484.5777,6.1877,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-07-06,0.8954,0.0774,100.0,451.7963,8.6376,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-07-13,0.9061,0.0503,99.9642,596.2453,12.3411,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-07-20,0.8788,0.0252,99.2214,483.8549,10.7791,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0019,2026-07-27,0.9108,0.0587,99.2035,317.9992,13.7217,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,HR Policy Q&A Assistant,Chatbot
+SYS-0021,2026-04-13,0.8978,0.0301,99.1446,420.5573,5.3793,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-04-20,0.8927,0.0351,98.9696,329.2782,7.0689,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-04-27,0.8886,0.0617,99.5205,527.5244,16.5468,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-05-04,0.9044,0.059,99.8442,461.993,9.2008,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-05-11,0.8973,0.0296,99.9034,417.1835,14.7981,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-05-18,0.9067,0.0375,100.0,189.5332,16.7209,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-05-25,0.8842,0.0599,99.6564,521.1345,7.6852,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-06-01,0.8761,0.0435,99.2685,235.5727,9.1815,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-06-08,0.8868,0.063,99.2524,596.4985,7.9753,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-06-15,0.9019,0.0457,98.426,401.5758,12.0137,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-06-22,0.9036,0.0441,98.5259,478.0013,10.6779,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-06-29,0.906,0.0445,98.3894,468.0384,8.9634,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-07-06,0.9115,0.0506,99.3727,457.5529,6.6123,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-07-13,0.8911,0.048,98.8478,399.3814,16.7582,Healthy,Healthy,Warning,Healthy,Warning,Warning,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-07-20,0.908,0.0562,100.0,345.7594,18.9618,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Customer Sentiment Analyser,Predictive model
+SYS-0021,2026-07-27,0.893,0.0901,100.0,262.2093,14.8684,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Sentiment Analyser,Predictive model
+SYS-0022,2026-04-13,0.8136,0.0298,99.7012,335.3285,9.7083,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-04-20,0.8218,0.0577,99.1841,468.727,3.3741,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-04-27,0.8,0.0414,99.8721,456.5219,11.1407,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-05-04,0.8081,0.0342,100.0,357.1986,10.6762,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-05-11,0.8073,0.0613,99.0367,514.7409,14.5131,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-05-18,0.8183,0.0532,99.1389,673.9901,5.0335,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-05-25,0.8172,0.0567,99.3625,436.6647,6.9591,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-06-01,0.8127,0.0563,100.0,516.374,11.0635,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-06-08,0.8142,0.0868,98.8177,403.5541,1.3714,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-06-15,0.814,0.067,98.8026,549.1572,6.1245,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-06-22,0.805,0.0524,100.0,342.7622,10.165,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-06-29,0.8161,0.0614,99.7632,488.535,6.7811,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-07-06,0.8253,0.0478,99.2537,541.2863,6.4777,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-07-13,0.8116,0.0355,100.0,627.7789,8.559,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-07-20,0.8136,0.0501,99.1908,430.7668,8.8376,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0022,2026-07-27,0.7932,0.0553,99.3746,448.098,8.6899,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Call Summariser,Generative AI
+SYS-0023,2026-04-13,0.9076,0.0779,99.6968,402.2154,11.4671,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-04-20,0.8824,0.0921,99.5646,616.601,5.5226,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-04-27,0.891,0.0573,99.6175,450.442,9.7433,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-05-04,0.8959,0.0203,99.5699,304.5667,3.492,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-05-11,0.8984,0.0586,100.0,508.1333,14.7329,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-05-18,0.9088,0.0573,100.0,300.943,7.3471,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-05-25,0.8989,0.0679,98.8127,488.7087,11.3186,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-06-01,0.9104,0.0659,100.0,415.5711,11.1206,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-06-08,0.8949,0.0307,100.0,346.9093,11.5652,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-06-15,0.9075,0.0735,98.4051,500.2086,8.7679,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-06-22,0.8962,0.045,100.0,485.8116,8.4883,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-06-29,0.8908,0.0286,99.8518,305.0032,8.5274,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-07-06,0.929,0.0592,99.8453,324.5068,4.0908,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-07-13,0.9102,0.0444,100.0,432.882,23.2255,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-07-20,0.8975,0.0578,98.9235,521.8872,11.162,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Complaints Triage Classifier,Automated decision system
+SYS-0023,2026-07-27,0.8936,0.0457,100.0,541.6538,3.7424,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Complaints Triage Classifier,Automated decision system
+SYS-0024,2026-04-13,0.9022,0.0557,100.0,309.1054,5.6412,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-04-20,0.9006,0.0761,100.0,493.779,8.8434,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-04-27,0.9151,0.0489,99.8068,511.0835,16.1873,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-05-04,0.9033,0.0447,100.0,552.4667,7.2265,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-05-11,0.8928,0.0764,98.475,276.6479,8.3268,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-05-18,0.9039,0.0288,99.5331,443.9823,7.0784,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-05-25,0.9232,0.0586,100.0,288.9408,3.1406,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-06-01,0.9075,0.0871,98.794,432.9039,4.0596,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-06-08,0.8957,0.0539,99.1044,302.5028,3.6883,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-06-15,0.884,0.0595,99.7585,473.3298,5.3633,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-06-22,0.9129,0.0641,99.4044,405.8854,6.4035,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-06-29,0.9048,0.0823,100.0,396.9411,11.1545,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-07-06,0.8918,0.0646,98.9015,482.123,20.8763,Healthy,Healthy,Warning,Healthy,Warning,Warning,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-07-13,0.8972,0.1085,99.6944,352.5337,5.8182,Healthy,Warning,Healthy,Healthy,Healthy,Warning,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-07-20,0.9265,0.0599,99.0603,401.6885,10.7231,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Refund Approval Bot,Automated decision system
+SYS-0024,2026-07-27,0.9028,0.0569,100.0,318.4826,11.5785,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Customer Refund Approval Bot,Automated decision system
+SYS-0025,2026-04-13,0.8446,0.0208,97.9801,440.208,8.4473,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-04-20,0.8204,0.0158,100.0,461.6713,9.0786,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-04-27,0.8559,0.0704,100.0,313.8041,4.1304,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-05-04,0.8401,0.0583,100.0,273.229,11.8144,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-05-11,0.8438,0.0687,99.156,466.6754,5.8974,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-05-18,0.831,0.0291,98.9448,398.3134,7.0363,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-05-25,0.8263,0.024,100.0,374.9493,10.3199,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-06-01,0.8163,0.0772,99.5003,380.0513,7.2594,Warning,Healthy,Healthy,Healthy,Healthy,Warning,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-06-08,0.8426,0.01,98.9055,409.2825,8.4776,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-06-15,0.859,0.0432,99.9941,583.0491,11.6825,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-06-22,0.8272,0.0243,99.8473,568.0523,11.1839,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-06-29,0.8463,0.1018,99.9024,320.943,9.2042,Healthy,Warning,Healthy,Healthy,Healthy,Warning,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-07-06,0.8476,0.045,100.0,413.9757,10.3374,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-07-13,0.8304,0.0532,99.5275,275.2312,7.2336,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-07-20,0.8216,0.0419,98.9229,511.0639,13.0936,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Next-Best-Action Recommender,Predictive model
+SYS-0025,2026-07-27,0.8395,0.0246,99.3411,298.7527,8.4108,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Next-Best-Action Recommender,Predictive model
+SYS-0026,2026-04-13,0.8436,0.0752,99.5559,398.9796,12.4946,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Content Generator,Generative AI
+SYS-0026,2026-04-20,0.848,0.0395,99.6274,393.5118,0.9656,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Content Generator,Generative AI
+SYS-0026,2026-04-27,0.8433,0.0241,99.5969,281.8224,6.1213,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Content Generator,Generative AI
+SYS-0026,2026-05-04,0.8346,0.074,99.0799,323.2526,10.4574,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Content Generator,Generative AI
+SYS-0026,2026-05-11,0.8368,0.0658,98.7929,438.9768,18.8783,Healthy,Healthy,Warning,Healthy,Warning,Warning,Marketing Content Generator,Generative AI
+SYS-0026,2026-05-18,0.8365,0.0537,98.4034,343.2319,10.8389,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Marketing Content Generator,Generative AI
+SYS-0026,2026-05-25,0.8356,0.0623,99.655,301.3774,13.0612,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Content Generator,Generative AI
+SYS-0026,2026-06-01,0.8265,0.0347,99.5377,561.0321,4.9845,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Content Generator,Generative AI
+SYS-0026,2026-06-08,0.8404,0.0531,99.7944,526.5627,7.3837,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Content Generator,Generative AI
+SYS-0026,2026-06-15,0.849,0.0766,100.0,465.1731,9.6297,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Content Generator,Generative AI
+SYS-0026,2026-06-22,0.8342,0.0208,99.2332,430.1104,8.562,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Content Generator,Generative AI
+SYS-0026,2026-06-29,0.8449,0.0209,99.2908,599.5293,12.9824,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Content Generator,Generative AI
+SYS-0026,2026-07-06,0.8451,0.0578,99.1807,262.1337,10.8285,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Content Generator,Generative AI
+SYS-0026,2026-07-13,0.8144,0.0435,99.3978,379.7529,17.6855,Warning,Healthy,Healthy,Healthy,Warning,Warning,Marketing Content Generator,Generative AI
+SYS-0026,2026-07-20,0.8572,0.0707,98.8448,592.9274,11.4759,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Marketing Content Generator,Generative AI
+SYS-0026,2026-07-27,0.8295,0.0507,99.9751,366.1009,9.5621,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Content Generator,Generative AI
+SYS-0027,2026-04-13,0.913,0.0295,99.9212,338.275,10.1672,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-04-20,0.9018,0.0273,98.6909,393.9382,9.7215,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-04-27,0.9193,0.0146,99.2988,352.4485,11.1367,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-05-04,0.913,0.0484,98.953,575.2183,3.8657,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-05-11,0.9117,0.0522,99.2492,351.2458,1.7533,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-05-18,0.9088,0.0308,100.0,623.8226,8.7968,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-05-25,0.9016,0.0648,98.8114,370.5746,6.4846,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-06-01,0.9107,0.0429,98.6119,356.8188,13.0798,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-06-08,0.9154,0.0525,98.0607,505.3005,6.2579,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-06-15,0.9269,0.0531,99.0628,268.9989,17.6994,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-06-22,0.9237,0.0673,100.0,440.1678,14.4096,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-06-29,0.9109,0.0648,99.0219,374.6527,9.388,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-07-06,0.903,0.0566,99.2128,241.1195,7.1694,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-07-13,0.9122,0.0671,99.5711,550.2725,11.0804,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-07-20,0.9101,0.0488,99.1912,463.9176,9.2393,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Campaign Audience Segmentation Model,Predictive model
+SYS-0027,2026-07-27,0.9094,0.0502,99.6767,329.4221,10.268,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Campaign Audience Segmentation Model,Predictive model
+SYS-0028,2026-04-13,0.8136,0.0826,98.73,522.0107,12.7431,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-04-20,0.8065,0.0425,98.7489,298.8771,5.9951,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-04-27,0.7958,0.0819,98.4988,433.4006,10.7428,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-05-04,0.8119,0.0589,99.9678,379.867,9.3502,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-05-11,0.8054,0.0761,100.0,312.546,0.8756,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-05-18,0.814,0.0714,100.0,486.4101,14.5831,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-05-25,0.8249,0.0793,99.9287,304.6011,8.9666,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-06-01,0.8113,0.048,99.3771,561.0505,5.9727,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-06-08,0.8163,0.0563,98.8855,323.1059,2.1947,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-06-15,0.8132,0.0487,98.9045,251.1505,10.7308,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-06-22,0.8066,0.0357,98.8216,398.5282,10.88,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-06-29,0.805,0.0262,99.3651,514.0993,9.1611,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-07-06,0.809,0.0435,98.8662,336.9392,2.3526,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-07-13,0.8201,0.0592,99.4495,446.6024,10.3581,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-07-20,0.801,0.0435,99.1155,646.0282,13.0808,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Email Personalisation Engine,Automated decision system
+SYS-0028,2026-07-27,0.81,0.0773,100.0,295.7528,8.1086,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Marketing Email Personalisation Engine,Automated decision system
+SYS-0030,2026-04-13,0.9118,0.048,99.1232,514.4042,3.2266,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-04-20,0.9098,0.0131,98.7822,448.546,10.3446,Healthy,Healthy,Warning,Healthy,Healthy,Warning,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-04-27,0.9109,0.0725,100.0,413.7695,10.0017,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-05-04,0.9095,0.0625,98.6836,581.6251,13.5599,Healthy,Healthy,Warning,Healthy,Healthy,Warning,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-05-11,0.9021,0.0342,99.6527,389.5574,11.1784,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-05-18,0.9105,0.0805,99.405,637.85,11.4107,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-05-25,0.9006,0.0917,100.0,454.2133,11.5865,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-06-01,0.9022,0.0139,99.375,544.0893,10.5828,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-06-08,0.9311,0.0764,99.4124,526.5381,15.0904,Healthy,Healthy,Healthy,Healthy,Warning,Warning,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-06-15,0.9132,0.0457,99.4843,202.9283,10.1217,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-06-22,0.9212,0.0529,99.6068,416.0871,1.0119,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-06-29,0.9307,0.0426,99.0293,542.2185,12.9148,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-07-06,0.9168,0.0654,98.707,412.7195,14.1791,Healthy,Healthy,Warning,Healthy,Healthy,Warning,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-07-13,0.9073,0.03,99.4472,429.1851,11.5903,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-07-20,0.9003,0.01,99.9527,322.5316,6.56,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,AML Transaction Monitoring Model,Predictive model
+SYS-0030,2026-07-27,0.8922,0.0705,99.6102,447.9175,10.2138,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,AML Transaction Monitoring Model,Predictive model
+SYS-0031,2026-04-13,0.8922,0.035,99.0871,502.158,19.0258,Healthy,Healthy,Healthy,Healthy,Warning,Warning,KYC Document Classifier,Automated decision system
+SYS-0031,2026-04-20,0.8779,0.0598,99.6769,396.8325,14.2287,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,KYC Document Classifier,Automated decision system
+SYS-0031,2026-04-27,0.8934,0.0702,99.6545,488.5228,13.7525,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,KYC Document Classifier,Automated decision system
+SYS-0031,2026-05-04,0.873,0.0849,99.31,390.6451,17.3282,Healthy,Healthy,Healthy,Healthy,Warning,Warning,KYC Document Classifier,Automated decision system
+SYS-0031,2026-05-11,0.8934,0.0768,98.8134,411.2266,8.2854,Healthy,Healthy,Warning,Healthy,Healthy,Warning,KYC Document Classifier,Automated decision system
+SYS-0031,2026-05-18,0.8967,0.091,98.7349,378.5902,13.4481,Healthy,Healthy,Warning,Healthy,Healthy,Warning,KYC Document Classifier,Automated decision system
+SYS-0031,2026-05-25,0.8657,0.1388,98.5008,341.5319,17.2071,Healthy,Warning,Warning,Healthy,Warning,Warning,KYC Document Classifier,Automated decision system
+SYS-0031,2026-06-01,0.8676,0.1155,99.5858,492.304,14.8127,Healthy,Warning,Healthy,Healthy,Healthy,Warning,KYC Document Classifier,Automated decision system
+SYS-0031,2026-06-08,0.8506,0.0966,98.8297,382.4072,16.0768,Warning,Healthy,Warning,Healthy,Warning,Warning,KYC Document Classifier,Automated decision system
+SYS-0031,2026-06-15,0.8427,0.1311,99.1462,476.431,16.5959,Warning,Warning,Healthy,Healthy,Warning,Warning,KYC Document Classifier,Automated decision system
+SYS-0031,2026-06-22,0.8534,0.1367,99.9967,451.1971,20.6765,Warning,Warning,Healthy,Healthy,Warning,Warning,KYC Document Classifier,Automated decision system
+SYS-0031,2026-06-29,0.8494,0.1597,99.1668,500.8097,13.3206,Warning,Warning,Healthy,Healthy,Healthy,Warning,KYC Document Classifier,Automated decision system
+SYS-0031,2026-07-06,0.8497,0.2006,99.8793,575.0165,9.6323,Warning,Warning,Healthy,Healthy,Healthy,Warning,KYC Document Classifier,Automated decision system
+SYS-0031,2026-07-13,0.8329,0.1844,99.7124,433.2778,12.2097,Critical,Warning,Healthy,Healthy,Healthy,Critical,KYC Document Classifier,Automated decision system
+SYS-0031,2026-07-20,0.8546,0.2037,99.8848,440.2695,12.9199,Warning,Warning,Healthy,Healthy,Healthy,Warning,KYC Document Classifier,Automated decision system
+SYS-0031,2026-07-27,0.8462,0.1947,98.8835,397.8123,12.9548,Warning,Warning,Warning,Healthy,Healthy,Warning,KYC Document Classifier,Automated decision system
+SYS-0032,2026-04-13,0.8899,0.0198,99.7774,356.2603,8.1588,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-04-20,0.8797,0.0456,99.2277,380.008,6.7143,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-04-27,0.8943,0.0505,99.3244,361.9813,7.3682,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-05-04,0.8747,0.0653,98.9478,217.8379,9.2332,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-05-11,0.8783,0.0383,99.9469,173.9832,15.305,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-05-18,0.8917,0.0374,99.1295,465.3948,11.1249,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-05-25,0.8748,0.0177,100.0,506.0512,9.6274,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-06-01,0.8829,0.0624,99.8446,232.227,7.5965,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-06-08,0.8766,0.0468,99.8625,258.8928,3.6034,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-06-15,0.8743,0.0531,99.8993,566.8191,7.8546,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-06-22,0.8894,0.0642,99.725,417.8147,7.4019,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-06-29,0.8705,0.0274,99.6082,415.102,7.338,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-07-06,0.8878,0.046,98.8521,396.0152,12.2825,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-07-13,0.8709,0.0542,99.3667,351.5271,7.8266,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-07-20,0.8654,0.0522,98.5812,516.5193,8.6321,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0032,2026-07-27,0.8754,0.0732,98.7809,352.7085,1.683,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Regulatory Horizon-Scanning Assistant,Generative AI
+SYS-0033,2026-04-13,0.8429,0.0337,99.4419,373.5875,8.8747,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-04-20,0.8584,0.0582,98.8234,437.3394,4.5355,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-04-27,0.8555,0.0153,99.1573,368.4536,12.7743,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-05-04,0.859,0.0525,99.3865,228.3802,1.0122,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-05-11,0.8564,0.0556,99.2591,342.2347,8.0387,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-05-18,0.8563,0.0656,99.8338,370.1927,8.8003,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-05-25,0.8624,0.0585,100.0,417.4667,13.675,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-06-01,0.848,0.0372,98.1185,433.6176,11.5901,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-06-08,0.834,0.0538,99.7625,469.2514,4.2166,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-06-15,0.8673,0.0502,99.7546,408.6728,10.5241,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-06-22,0.8707,0.0459,99.5705,532.4792,8.4671,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-06-29,0.8483,0.0635,100.0,535.9905,11.86,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-07-06,0.8362,0.0373,99.0492,424.0382,15.7531,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-07-13,0.8488,0.0948,99.1706,350.9789,12.3808,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-07-20,0.8688,0.063,98.9383,465.1825,4.8658,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Fraud Alert Triage Engine,Automated decision system
+SYS-0033,2026-07-27,0.8516,0.0481,98.908,514.7473,6.6873,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Fraud Alert Triage Engine,Automated decision system
+SYS-0034,2026-04-13,0.8795,0.0367,100.0,516.1689,7.2162,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Sanctions Screening Model,Predictive model
+SYS-0034,2026-04-20,0.8694,0.0405,99.7274,402.4976,7.3301,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Sanctions Screening Model,Predictive model
+SYS-0034,2026-04-27,0.8696,0.0184,99.3545,478.4651,9.5522,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Sanctions Screening Model,Predictive model
+SYS-0034,2026-05-04,0.8786,0.0425,99.1244,319.4413,7.377,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Sanctions Screening Model,Predictive model
+SYS-0034,2026-05-11,0.8888,0.0555,99.0487,329.4472,2.6059,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Sanctions Screening Model,Predictive model
+SYS-0034,2026-05-18,0.8608,0.0652,99.1438,333.7645,5.6073,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Sanctions Screening Model,Predictive model
+SYS-0034,2026-05-25,0.8756,0.0484,99.0237,392.245,17.8235,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Sanctions Screening Model,Predictive model
+SYS-0034,2026-06-01,0.8813,0.0794,98.3487,406.4008,6.4208,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Sanctions Screening Model,Predictive model
+SYS-0034,2026-06-08,0.8745,0.0712,99.5959,341.4777,6.3559,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Sanctions Screening Model,Predictive model
+SYS-0034,2026-06-15,0.8753,0.0644,99.4846,431.6812,9.2005,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Sanctions Screening Model,Predictive model
+SYS-0034,2026-06-22,0.8718,0.0643,99.7781,422.1227,8.8038,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Sanctions Screening Model,Predictive model
+SYS-0034,2026-06-29,0.8682,0.0344,98.9242,468.9561,6.1485,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Sanctions Screening Model,Predictive model
+SYS-0034,2026-07-06,0.8772,0.049,99.8918,477.3263,12.3717,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Sanctions Screening Model,Predictive model
+SYS-0034,2026-07-13,0.8643,0.0582,99.8427,280.3806,15.8068,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Sanctions Screening Model,Predictive model
+SYS-0034,2026-07-20,0.8918,0.0689,99.8835,472.9883,7.7063,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Sanctions Screening Model,Predictive model
+SYS-0034,2026-07-27,0.868,0.0693,98.8161,324.5355,7.4107,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Sanctions Screening Model,Predictive model
+SYS-0035,2026-04-13,0.9026,0.0479,98.7929,200.4209,4.8939,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-04-20,0.9075,0.0597,99.6966,474.8615,6.4944,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-04-27,0.8965,0.0575,99.2729,501.6371,10.5255,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-05-04,0.9177,0.0407,100.0,603.1208,9.215,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-05-11,0.9099,0.0314,99.9364,521.6152,7.0222,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-05-18,0.9108,0.0556,99.6345,493.0818,11.0756,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-05-25,0.9035,0.0667,100.0,370.1225,8.9928,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-06-01,0.8872,0.0617,100.0,396.8434,9.5337,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-06-08,0.9027,0.0423,99.5393,349.4182,8.0589,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-06-15,0.8959,0.0618,99.5435,381.1886,9.1483,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-06-22,0.9027,0.0729,99.1354,477.154,6.1792,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-06-29,0.913,0.0707,100.0,552.3915,10.1698,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-07-06,0.9173,0.0825,98.7268,365.7086,3.0172,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-07-13,0.9155,0.0198,98.3321,321.2347,2.0468,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-07-20,0.9076,0.0283,98.3858,416.2314,9.0684,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Code Generation Assistant,Copilot / Assistant
+SYS-0035,2026-07-27,0.8862,0.0357,99.3552,387.8859,7.6821,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Code Generation Assistant,Copilot / Assistant
+SYS-0036,2026-04-13,0.8923,0.0236,99.2593,437.4864,8.7869,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-04-20,0.9015,0.0942,98.3721,374.3628,15.1646,Healthy,Healthy,Warning,Healthy,Warning,Warning,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-04-27,0.8902,0.0658,99.7785,531.3192,16.6534,Healthy,Healthy,Healthy,Healthy,Warning,Warning,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-05-04,0.8987,0.0151,98.9798,616.7448,3.3432,Healthy,Healthy,Warning,Healthy,Healthy,Warning,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-05-11,0.9004,0.01,98.5893,499.8244,9.1438,Healthy,Healthy,Warning,Healthy,Healthy,Warning,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-05-18,0.8916,0.0337,98.2021,482.4065,7.8674,Healthy,Healthy,Warning,Healthy,Healthy,Warning,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-05-25,0.8802,0.0506,99.7487,401.9394,9.464,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-06-01,0.8958,0.0359,99.4326,486.1695,13.1386,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-06-08,0.9033,0.0365,99.7817,461.892,6.1612,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-06-15,0.8908,0.0636,100.0,256.9495,15.5602,Healthy,Healthy,Healthy,Healthy,Warning,Warning,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-06-22,0.907,0.054,99.2556,455.139,6.4377,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-06-29,0.8936,0.0205,98.3551,629.9076,9.2523,Healthy,Healthy,Warning,Healthy,Healthy,Warning,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-07-06,0.8974,0.0494,98.9033,392.3644,9.3648,Healthy,Healthy,Warning,Healthy,Healthy,Warning,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-07-13,0.8934,0.035,99.6877,436.9528,10.5716,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-07-20,0.9025,0.0466,99.2987,553.4207,5.2239,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,IT Incident Triage Classifier,Automated decision system
+SYS-0036,2026-07-27,0.8767,0.0611,99.0224,323.0384,12.541,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,IT Incident Triage Classifier,Automated decision system
+SYS-0037,2026-04-13,0.9187,0.0178,99.348,249.9651,10.0826,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-04-20,0.8929,0.0664,99.3896,541.5547,7.2811,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-04-27,0.8833,0.0548,99.2485,256.2666,4.7785,Warning,Healthy,Healthy,Healthy,Healthy,Warning,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-05-04,0.892,0.0811,99.8245,388.7038,10.8835,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-05-11,0.8789,0.0387,99.6406,434.8839,6.8426,Warning,Healthy,Healthy,Healthy,Healthy,Warning,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-05-18,0.899,0.0568,99.3944,497.4904,10.2748,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-05-25,0.9045,0.0843,99.8965,576.6863,6.3123,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-06-01,0.8834,0.0472,99.2646,551.3473,4.4798,Warning,Healthy,Healthy,Healthy,Healthy,Warning,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-06-08,0.8985,0.0581,99.4601,404.5623,10.4343,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-06-15,0.9101,0.0807,99.4197,346.5739,15.1381,Healthy,Healthy,Healthy,Healthy,Warning,Warning,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-06-22,0.8886,0.0858,100.0,554.0459,11.7416,Warning,Healthy,Healthy,Healthy,Healthy,Warning,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-06-29,0.8782,0.0292,99.5841,359.1918,7.7389,Warning,Healthy,Healthy,Healthy,Healthy,Warning,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-07-06,0.9055,0.0466,98.6686,499.7093,11.0596,Healthy,Healthy,Warning,Healthy,Healthy,Warning,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-07-13,0.8968,0.0642,99.457,539.8225,9.6048,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-07-20,0.9126,0.0125,99.6755,384.1924,5.5638,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,RPA Invoice Processing Bot,RPA + AI
+SYS-0037,2026-07-27,0.9109,0.0678,98.1961,484.3946,11.3766,Healthy,Healthy,Warning,Healthy,Healthy,Warning,RPA Invoice Processing Bot,RPA + AI
+SYS-0038,2026-04-13,0.8543,0.0432,99.2935,491.7297,10.0775,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-04-20,0.8596,0.0548,99.2476,335.8656,2.642,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-04-27,0.8764,0.0589,99.7341,354.458,9.6843,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-05-04,0.8564,0.0303,99.4202,443.6118,2.4847,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-05-11,0.8596,0.0427,99.9751,346.8208,9.5623,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-05-18,0.8727,0.045,99.5608,298.9575,6.3769,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-05-25,0.8845,0.0801,99.9058,519.0353,1.6964,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-06-01,0.8607,0.0438,100.0,391.8224,11.9796,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-06-08,0.874,0.0571,99.3859,311.997,0.0,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-06-15,0.883,0.0377,98.2797,459.4165,10.6752,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-06-22,0.8779,0.0723,98.8486,341.2516,7.7252,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-06-29,0.8784,0.01,99.4769,503.891,12.5634,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-07-06,0.8773,0.0713,97.7517,565.2122,10.3216,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-07-13,0.8835,0.0265,98.3477,580.774,5.2939,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-07-20,0.8671,0.0605,99.8637,517.0575,9.8935,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Access Anomaly Detection Model,Predictive model
+SYS-0038,2026-07-27,0.8597,0.0641,99.8335,256.6469,14.6747,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Access Anomaly Detection Model,Predictive model
+SYS-0039,2026-04-13,0.8258,0.0641,99.7061,416.659,10.8043,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-04-20,0.8312,0.0643,100.0,299.2885,0.0,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-04-27,0.8279,0.0403,99.1735,336.6205,12.4897,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-05-04,0.8183,0.059,99.7831,448.4819,10.9486,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-05-11,0.8416,0.0511,99.1921,463.7733,11.4015,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-05-18,0.841,0.0158,99.2899,324.1169,11.2439,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-05-25,0.8394,0.0445,98.9624,473.7267,8.467,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-06-01,0.8464,0.0855,100.0,440.9392,16.3023,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-06-08,0.8345,0.0404,98.9948,356.6849,8.9745,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-06-15,0.8367,0.0217,99.1306,439.1566,11.5745,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-06-22,0.8318,0.0549,98.6569,337.9392,8.7566,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-06-29,0.8372,0.0546,98.8907,398.7094,15.0474,Healthy,Healthy,Warning,Healthy,Warning,Warning,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-07-06,0.8375,0.0467,98.7845,355.7966,9.0264,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-07-13,0.8349,0.0613,99.6328,386.6787,6.9556,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-07-20,0.8526,0.0389,98.625,272.5154,7.5872,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0039,2026-07-27,0.8415,0.0385,100.0,419.3447,13.4382,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Enterprise Writing Assistant,Copilot / Assistant
+SYS-0040,2026-04-13,0.8979,0.0597,99.2926,446.3219,11.3539,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-04-20,0.8828,0.0432,99.0888,377.689,10.6275,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-04-27,0.8919,0.01,99.2581,324.2035,10.9853,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-05-04,0.905,0.01,98.9355,451.8036,3.3645,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-05-11,0.9048,0.071,99.3028,350.348,0.0,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-05-18,0.9051,0.0901,100.0,402.4524,4.6293,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-05-25,0.9054,0.0475,99.6869,447.2477,9.372,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-06-01,0.9073,0.0713,99.0864,336.9199,0.0,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-06-08,0.8935,0.0281,99.6515,389.772,8.0903,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-06-15,0.9051,0.0579,99.33,571.7783,11.9526,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-06-22,0.8928,0.0426,99.873,438.2561,4.5154,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-06-29,0.9059,0.0751,100.0,558.8474,17.2768,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-07-06,0.9143,0.0568,99.2749,255.3358,9.0435,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-07-13,0.9022,0.0509,98.2671,394.2041,11.5813,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-07-20,0.8867,0.0533,99.659,520.6171,15.8504,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Contract Clause Extraction Assistant,Generative AI
+SYS-0040,2026-07-27,0.8932,0.0537,99.529,478.4437,11.1496,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Clause Extraction Assistant,Generative AI
+SYS-0042,2026-04-13,0.917,0.0597,99.2589,216.2391,8.756,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-04-20,0.9057,0.0836,99.6252,348.4064,0.7894,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-04-27,0.9188,0.0639,99.2705,474.3308,7.6069,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-05-04,0.9235,0.0699,98.4166,294.4327,17.1251,Healthy,Healthy,Warning,Healthy,Warning,Warning,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-05-11,0.9222,0.0248,98.4578,438.6995,4.4307,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-05-18,0.9097,0.0491,99.3457,521.3884,16.339,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-05-25,0.9081,0.0274,99.6333,566.8332,7.3871,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-06-01,0.9214,0.0333,99.4128,315.4252,9.0433,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-06-08,0.9117,0.0622,100.0,384.9994,1.0011,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-06-15,0.9108,0.056,99.5211,405.8319,14.9509,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-06-22,0.9142,0.0479,98.9334,262.796,10.3169,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-06-29,0.9153,0.0288,99.3734,407.0534,6.502,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-07-06,0.9049,0.0581,99.2645,366.8106,5.5533,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-07-13,0.9116,0.0685,99.524,398.659,10.234,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-07-20,0.9265,0.0598,99.5561,477.4677,8.3679,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contract Risk Scoring Model,Predictive model
+SYS-0042,2026-07-27,0.9147,0.0402,98.4697,450.8552,10.3867,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Contract Risk Scoring Model,Predictive model
+SYS-0043,2026-04-13,0.8616,0.0146,98.9817,281.3155,10.3521,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-04-20,0.8613,0.0697,99.9783,336.7523,5.7676,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-04-27,0.8741,0.0696,98.1924,445.3504,0.2096,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-05-04,0.8633,0.0719,100.0,398.5059,4.0115,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-05-11,0.8636,0.0513,98.9979,336.7659,7.2926,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-05-18,0.8727,0.0466,98.871,359.6944,7.3446,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-05-25,0.8588,0.0359,99.7862,399.2711,1.9861,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-06-01,0.879,0.0583,98.5701,387.1159,5.8316,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-06-08,0.8755,0.0426,99.3563,402.9725,3.0795,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-06-15,0.8828,0.0632,98.9516,437.2676,12.8965,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-06-22,0.8693,0.0811,100.0,408.649,6.6699,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-06-29,0.8589,0.01,100.0,388.1856,12.5014,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-07-06,0.8795,0.0284,98.8415,577.0218,8.7197,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-07-13,0.8622,0.0291,99.3151,555.7105,11.7418,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-07-20,0.8706,0.0818,100.0,450.071,20.1045,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0043,2026-07-27,0.8663,0.072,99.1642,501.2564,8.0065,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Vendor Due-Diligence Screening Bot,Automated decision system
+SYS-0049,2026-04-13,0.8336,0.0595,98.9352,436.9406,4.968,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-04-20,0.8329,0.0672,99.2922,569.7179,15.0916,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-04-27,0.8255,0.0613,99.0469,395.5038,4.688,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-05-04,0.8193,0.0479,98.4038,471.9133,13.0885,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-05-11,0.824,0.01,99.2482,294.5952,6.5615,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-05-18,0.8386,0.01,98.9102,494.6613,6.1923,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-05-25,0.8163,0.0906,99.627,504.0872,10.9787,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-06-01,0.8257,0.0753,100.0,268.4835,8.8587,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-06-08,0.8236,0.0414,99.9886,443.1199,16.7019,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-06-15,0.835,0.0773,98.6805,347.4523,6.1052,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-06-22,0.8373,0.0307,98.8372,319.078,20.0121,Healthy,Healthy,Warning,Healthy,Warning,Warning,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-06-29,0.8226,0.0606,98.7156,506.3333,1.9053,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-07-06,0.8143,0.0354,99.5313,348.6226,15.096,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-07-13,0.8291,0.0362,99.9986,384.6044,6.6383,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-07-20,0.833,0.01,99.8409,355.8215,6.1416,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Quality Scoring Model,Predictive model
+SYS-0049,2026-07-27,0.8436,0.0394,99.9735,445.132,10.532,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Contact Centre Quality Scoring Model,Predictive model
+SYS-0050,2026-04-13,0.9191,0.0686,99.1002,325.8711,6.6621,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-04-20,0.9136,0.0736,99.733,274.4906,12.0151,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-04-27,0.9168,0.0535,100.0,301.1126,11.7392,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-05-04,0.8936,0.0712,99.7677,582.122,10.9988,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-05-11,0.8998,0.0402,99.2499,374.0348,14.3884,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-05-18,0.9166,0.0201,99.423,425.6242,5.8748,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-05-25,0.9082,0.0792,99.9351,541.2362,6.1261,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-06-01,0.9042,0.0347,99.5437,449.6506,12.8394,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-06-08,0.9169,0.0638,98.8839,298.3045,11.0801,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-06-15,0.9188,0.0495,98.4836,607.628,10.9576,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-06-22,0.9055,0.0266,99.4097,481.8196,11.0121,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-06-29,0.897,0.0489,99.0304,569.7745,12.5795,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-07-06,0.8986,0.0266,99.5667,375.6464,7.3268,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-07-13,0.8924,0.0298,99.4976,395.9809,18.9861,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-07-20,0.9097,0.027,98.4786,455.8354,7.4125,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Wealth Client Churn Predictor,Predictive model
+SYS-0050,2026-07-27,0.9171,0.0556,98.2105,328.2518,6.2989,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Wealth Client Churn Predictor,Predictive model
+SYS-0051,2026-04-13,0.8898,0.0233,99.4037,453.3023,14.846,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-04-20,0.8907,0.0337,100.0,403.514,12.0943,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-04-27,0.8821,0.0518,98.9192,449.0034,12.2153,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-05-04,0.8833,0.039,99.6141,345.7486,2.9282,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-05-11,0.8918,0.0478,99.3227,466.8963,11.643,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-05-18,0.8866,0.0275,99.0168,472.6468,9.5456,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-05-25,0.8827,0.0343,99.7707,400.0513,12.0109,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-06-01,0.897,0.0437,99.9698,432.4569,10.071,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-06-08,0.8664,0.0306,98.85,391.3211,9.4574,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-06-15,0.8898,0.0557,98.989,482.2227,16.2372,Healthy,Healthy,Warning,Healthy,Warning,Warning,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-06-22,0.8847,0.0367,98.9888,427.6921,6.8969,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-06-29,0.8709,0.0209,100.0,535.3615,15.3996,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-07-06,0.8905,0.0302,99.1372,285.7751,2.8804,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-07-13,0.8908,0.0608,100.0,412.5216,3.5687,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-07-20,0.887,0.0444,99.1053,450.9375,4.1421,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Pricing Optimisation Model,Predictive model
+SYS-0051,2026-07-27,0.8896,0.063,100.0,447.9338,13.1725,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Insurance Pricing Optimisation Model,Predictive model
+SYS-0052,2026-04-13,0.8417,0.0226,99.1581,521.5602,8.1556,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-04-20,0.8254,0.0447,99.4703,517.7475,12.6969,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-04-27,0.8284,0.0718,99.6051,497.3208,4.8865,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-05-04,0.8456,0.0544,97.751,569.3574,9.0202,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-05-11,0.8243,0.0379,99.6637,340.045,6.6924,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-05-18,0.8227,0.0442,99.0909,496.7533,10.0842,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-05-25,0.8322,0.0622,99.3441,328.1722,16.2207,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-06-01,0.8375,0.0823,100.0,378.5666,0.0,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-06-08,0.816,0.0627,99.339,382.2135,0.0,Warning,Healthy,Healthy,Healthy,Healthy,Warning,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-06-15,0.8281,0.0284,98.9654,496.5094,4.8834,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-06-22,0.8189,0.0537,99.9234,383.7565,14.8689,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-06-29,0.8155,0.0209,98.4764,271.3035,10.3462,Warning,Healthy,Warning,Healthy,Healthy,Warning,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-07-06,0.8185,0.0218,99.6279,494.1554,13.2034,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-07-13,0.837,0.0316,99.5657,464.7184,7.1005,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-07-20,0.8299,0.025,99.0234,453.4609,15.0302,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Retail Card Fraud Scoring Model,Predictive model
+SYS-0052,2026-07-27,0.8398,0.0632,99.4478,413.2293,3.2096,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Retail Card Fraud Scoring Model,Predictive model
+SYS-0053,2026-04-13,0.9094,0.0689,99.8419,526.44,9.289,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-04-20,0.8938,0.049,98.9651,479.2074,7.5637,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-04-27,0.9027,0.0639,98.9553,506.7579,3.6096,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-05-04,0.9067,0.0482,99.8964,296.3063,2.8768,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-05-11,0.9112,0.0422,99.3455,360.6226,12.6512,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-05-18,0.9067,0.0548,98.6982,465.1355,5.0311,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-05-25,0.8971,0.0227,99.3061,515.8026,9.9068,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-06-01,0.8993,0.0522,99.4622,425.9462,9.7093,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-06-08,0.8933,0.0521,98.3469,471.8061,4.589,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-06-15,0.9154,0.01,100.0,272.4701,4.2003,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-06-22,0.9067,0.0624,99.23,500.3345,5.8138,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-06-29,0.8997,0.044,99.077,245.9239,8.9013,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-07-06,0.9025,0.0716,98.6284,362.4533,13.814,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-07-13,0.9066,0.061,99.6721,461.2084,16.2842,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-07-20,0.9046,0.0298,99.7833,369.0103,8.5603,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Onboarding Identity Verification Model,Automated decision system
+SYS-0053,2026-07-27,0.9074,0.0336,99.0938,462.8264,6.8054,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Onboarding Identity Verification Model,Automated decision system
+SYS-0054,2026-04-13,0.9012,0.0881,98.4819,417.5955,16.4059,Healthy,Healthy,Warning,Healthy,Warning,Warning,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-04-20,0.9108,0.0769,99.7915,419.3518,8.4774,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-04-27,0.8899,0.0436,99.5393,440.8497,18.8634,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-05-04,0.9139,0.0626,100.0,468.6451,8.6558,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-05-11,0.9103,0.043,99.6665,404.6711,11.4997,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-05-18,0.901,0.0529,100.0,399.7839,16.372,Healthy,Healthy,Healthy,Healthy,Warning,Warning,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-05-25,0.9128,0.0489,99.47,391.9719,1.0778,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-06-01,0.9199,0.0939,99.6883,468.7189,8.2696,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-06-08,0.9227,0.0492,99.5603,279.1305,6.8826,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-06-15,0.9148,0.0681,99.961,277.8737,3.0889,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-06-22,0.917,0.0351,99.9368,273.2849,8.6064,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-06-29,0.9108,0.0596,98.7813,242.9912,9.6851,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-07-06,0.9164,0.0701,99.1849,489.8113,10.9431,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-07-13,0.9243,0.0489,98.3621,413.9106,9.3538,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-07-20,0.9163,0.0193,99.2128,498.1293,8.5837,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy,Employee Exit Interview Summariser,Generative AI
+SYS-0054,2026-07-27,0.9081,0.0881,98.758,530.9839,13.085,Healthy,Healthy,Warning,Healthy,Healthy,Warning,Employee Exit Interview Summariser,Generative AI

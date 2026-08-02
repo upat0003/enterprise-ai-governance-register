@@ -1,0 +1,354 @@
+use_case_id,stakeholder_group,impact_type,impact_magnitude
+UC-0001,Consumers,Financial,Medium
+UC-0002,Consumers,Financial,Medium
+UC-0003,Consumers,Financial,High
+UC-0003,Vendors/Suppliers,Reputational,Low
+UC-0004,Consumers,Financial,Medium
+UC-0005,Consumers,Legal,Medium
+UC-0006,Consumers,Financial,Medium
+UC-0007,Consumers,Financial,Medium
+UC-0007,General Public,Reputational,Medium
+UC-0008,Consumers,Legal,Medium
+UC-0008,Employees,Operational,Low
+UC-0009,Consumers,Legal,Low
+UC-0010,Consumers,Financial,Low
+UC-0010,Vendors/Suppliers,Reputational,Low
+UC-0011,Consumers,Financial,High
+UC-0012,Consumers,Financial,Medium
+UC-0013,Consumers,Financial,High
+UC-0014,Consumers,Financial,High
+UC-0014,Employees,Reputational,Low
+UC-0015,Consumers,Financial,Low
+UC-0015,Vendors/Suppliers,Reputational,Low
+UC-0016,Consumers,Financial,Low
+UC-0016,General Public,Operational,Medium
+UC-0017,Consumers,Financial,High
+UC-0018,Consumers,Financial,Low
+UC-0018,Employees,Operational,Medium
+UC-0019,Consumers,Legal,High
+UC-0020,Customers,Financial,Medium
+UC-0021,Customers,Operational,Medium
+UC-0022,Customers,Reputational,Medium
+UC-0023,Employees,Employment,High
+UC-0024,Consumers,Operational,Low
+UC-0024,Vendors/Suppliers,Reputational,Low
+UC-0025,Consumers,Financial,Medium
+UC-0026,Consumers,Operational,Medium
+UC-0027,Consumers,Financial,High
+UC-0028,Consumers,Financial,Medium
+UC-0028,Vendors/Suppliers,Operational,Medium
+UC-0029,Consumers,Operational,High
+UC-0030,Consumers,Financial,Medium
+UC-0031,Consumers,Financial,High
+UC-0032,Consumers,Financial,High
+UC-0032,General Public,Operational,Low
+UC-0033,Consumers,Operational,Low
+UC-0034,Consumers,Operational,Medium
+UC-0034,Vendors/Suppliers,Operational,Low
+UC-0035,Consumers,Financial,Medium
+UC-0035,Employees,Reputational,Low
+UC-0036,Consumers,Financial,High
+UC-0036,General Public,Reputational,Medium
+UC-0037,Consumers,Financial,Low
+UC-0037,Employees,Reputational,Low
+UC-0038,Consumers,Financial,Medium
+UC-0038,General Public,Operational,Low
+UC-0039,Consumers,Financial,High
+UC-0039,Vendors/Suppliers,Reputational,Medium
+UC-0040,Consumers,Operational,Low
+UC-0040,General Public,Operational,Low
+UC-0041,Consumers,Operational,Medium
+UC-0042,Consumers,Financial,Low
+UC-0043,Consumers,Financial,Medium
+UC-0044,Consumers,Operational,Medium
+UC-0044,General Public,Reputational,Low
+UC-0045,Consumers,Financial,Medium
+UC-0045,Vendors/Suppliers,Reputational,Medium
+UC-0046,Consumers,Financial,Medium
+UC-0047,Consumers,Financial,High
+UC-0047,Employees,Reputational,Low
+UC-0048,Consumers,Financial,High
+UC-0048,Vendors/Suppliers,Operational,Low
+UC-0049,Consumers,Operational,Medium
+UC-0050,Consumers,Financial,Medium
+UC-0050,Vendors/Suppliers,Reputational,Medium
+UC-0051,Consumers,Legal,High
+UC-0052,Consumers,Operational,Medium
+UC-0052,Vendors/Suppliers,Reputational,Medium
+UC-0053,Consumers,Financial,Medium
+UC-0054,Consumers,Financial,Low
+UC-0055,Consumers,Financial,Low
+UC-0055,Employees,Operational,Low
+UC-0056,Consumers,Financial,High
+UC-0057,Consumers,Financial,High
+UC-0058,Consumers,Operational,Medium
+UC-0059,Consumers,Operational,Medium
+UC-0060,Consumers,Legal,Low
+UC-0060,General Public,Reputational,Low
+UC-0061,Consumers,Financial,Medium
+UC-0061,General Public,Operational,Medium
+UC-0062,Consumers,Financial,Medium
+UC-0063,Consumers,Financial,Medium
+UC-0064,Consumers,Legal,Medium
+UC-0065,Consumers,Financial,Low
+UC-0066,Consumers,Financial,High
+UC-0067,Consumers,Financial,Low
+UC-0068,Consumers,Financial,Low
+UC-0069,Consumers,Financial,High
+UC-0070,Consumers,Financial,High
+UC-0071,Consumers,Operational,High
+UC-0072,Job Applicants,Employment,Medium
+UC-0072,Employees,Reputational,Low
+UC-0073,Employees,Employment,High
+UC-0073,Vendors/Suppliers,Operational,Medium
+UC-0074,Employees,Employment,Low
+UC-0075,Employees,Operational,High
+UC-0075,Vendors/Suppliers,Operational,Low
+UC-0076,Job Applicants,Employment,Low
+UC-0076,General Public,Operational,Low
+UC-0077,Job Applicants,Employment,Medium
+UC-0077,General Public,Reputational,Medium
+UC-0078,Employees,Employment,Low
+UC-0079,Employees,Employment,High
+UC-0080,Employees,Employment,Medium
+UC-0081,Job Applicants,Employment,Low
+UC-0082,Job Applicants,Employment,High
+UC-0083,Employees,Employment,Low
+UC-0084,Job Applicants,Employment,Low
+UC-0085,Employees,Employment,Medium
+UC-0086,Employees,Operational,Low
+UC-0087,Job Applicants,Employment,Low
+UC-0087,General Public,Reputational,Medium
+UC-0088,Employees,Employment,Medium
+UC-0089,Employees,Operational,Low
+UC-0089,Vendors/Suppliers,Operational,Low
+UC-0090,Employees,Employment,Medium
+UC-0090,General Public,Reputational,Medium
+UC-0091,Job Applicants,Employment,Low
+UC-0091,General Public,Operational,Medium
+UC-0092,Job Applicants,Employment,Medium
+UC-0093,Employees,Employment,Medium
+UC-0093,General Public,Reputational,Low
+UC-0094,Customers,Operational,High
+UC-0094,Employees,Operational,Low
+UC-0095,Customers,Operational,Medium
+UC-0096,Customers,Reputational,Medium
+UC-0097,Customers,Financial,High
+UC-0098,Customers,Legal,Medium
+UC-0099,Customers,Operational,Medium
+UC-0100,Employees,Employment,Medium
+UC-0101,Customers,Reputational,Low
+UC-0101,Vendors/Suppliers,Reputational,Low
+UC-0102,Customers,Legal,Medium
+UC-0103,Customers,Operational,Low
+UC-0104,Customers,Operational,Low
+UC-0105,Customers,Financial,High
+UC-0105,Employees,Operational,Low
+UC-0106,Customers,Reputational,Medium
+UC-0106,Employees,Reputational,Low
+UC-0107,Customers,Legal,High
+UC-0107,General Public,Reputational,Low
+UC-0108,Customers,Legal,Medium
+UC-0109,Customers,Reputational,Low
+UC-0110,Customers,Operational,Medium
+UC-0111,Customers,Financial,Medium
+UC-0112,Customers,Legal,Low
+UC-0112,Vendors/Suppliers,Operational,Low
+UC-0113,Customers,Reputational,Low
+UC-0114,Customers,Legal,Medium
+UC-0115,Customers,Reputational,Medium
+UC-0115,Employees,Reputational,Low
+UC-0116,Customers,Reputational,Medium
+UC-0117,Customers,Legal,Medium
+UC-0118,Customers,Operational,Low
+UC-0119,Customers,Legal,Low
+UC-0120,Customers,Operational,High
+UC-0120,General Public,Reputational,Low
+UC-0121,General Public,Reputational,Low
+UC-0122,Customers,Operational,Medium
+UC-0123,General Public,Reputational,Medium
+UC-0124,Customers,Operational,Medium
+UC-0125,General Public,Reputational,High
+UC-0126,General Public,Reputational,Medium
+UC-0127,Customers,Operational,Medium
+UC-0128,Customers,Operational,Medium
+UC-0129,General Public,Reputational,High
+UC-0130,General Public,Reputational,Medium
+UC-0130,Vendors/Suppliers,Reputational,Medium
+UC-0131,General Public,Reputational,Medium
+UC-0131,Vendors/Suppliers,Operational,Low
+UC-0132,General Public,Reputational,High
+UC-0132,General Public,Reputational,Medium
+UC-0133,Customers,Operational,High
+UC-0133,Employees,Reputational,Medium
+UC-0134,Customers,Operational,High
+UC-0134,General Public,Reputational,Medium
+UC-0135,General Public,Reputational,Medium
+UC-0136,General Public,Reputational,Medium
+UC-0137,General Public,Reputational,Low
+UC-0138,General Public,Legal,Low
+UC-0139,General Public,Legal,High
+UC-0139,Vendors/Suppliers,Operational,Low
+UC-0140,General Public,Legal,Medium
+UC-0141,Employees,Legal,Medium
+UC-0141,Employees,Operational,Low
+UC-0142,Employees,Operational,High
+UC-0143,General Public,Legal,Medium
+UC-0144,Employees,Legal,High
+UC-0145,Customers,Legal,High
+UC-0146,Customers,Financial,Medium
+UC-0147,General Public,Legal,Medium
+UC-0148,General Public,Legal,Low
+UC-0149,General Public,Legal,Low
+UC-0149,General Public,Operational,Low
+UC-0150,General Public,Legal,Medium
+UC-0151,General Public,Legal,Medium
+UC-0152,General Public,Legal,High
+UC-0152,Vendors/Suppliers,Operational,Medium
+UC-0153,Customers,Financial,High
+UC-0154,General Public,Legal,High
+UC-0154,Vendors/Suppliers,Operational,Medium
+UC-0155,General Public,Legal,Medium
+UC-0156,General Public,Legal,Low
+UC-0156,Vendors/Suppliers,Operational,Low
+UC-0157,Employees,Legal,Low
+UC-0158,General Public,Legal,Medium
+UC-0159,General Public,Legal,Medium
+UC-0159,Employees,Reputational,Low
+UC-0160,Employees,Legal,High
+UC-0160,Vendors/Suppliers,Reputational,Medium
+UC-0161,Employees,Legal,Medium
+UC-0162,Customers,Legal,Medium
+UC-0162,Employees,Reputational,Medium
+UC-0163,General Public,Legal,High
+UC-0164,Customers,Financial,Medium
+UC-0165,Employees,Operational,Medium
+UC-0165,Vendors/Suppliers,Operational,Low
+UC-0166,Vendors/Suppliers,Financial,Medium
+UC-0166,General Public,Operational,Low
+UC-0167,Employees,Employment,High
+UC-0167,Vendors/Suppliers,Operational,Low
+UC-0168,Employees,Operational,Low
+UC-0169,Employees,Operational,High
+UC-0170,Employees,Legal,Medium
+UC-0171,Employees,Operational,Low
+UC-0171,Employees,Operational,Low
+UC-0172,Employees,Legal,Medium
+UC-0172,General Public,Operational,Low
+UC-0173,Employees,Operational,Medium
+UC-0173,Employees,Operational,Low
+UC-0174,Employees,Operational,Low
+UC-0175,Employees,Legal,High
+UC-0176,Vendors/Suppliers,Financial,Medium
+UC-0177,Employees,Operational,Medium
+UC-0177,General Public,Operational,Low
+UC-0178,Employees,Operational,Medium
+UC-0178,Vendors/Suppliers,Operational,Low
+UC-0179,Employees,Operational,Medium
+UC-0180,Employees,Employment,Medium
+UC-0181,Employees,Operational,Low
+UC-0181,Vendors/Suppliers,Reputational,Low
+UC-0182,Vendors/Suppliers,Financial,Low
+UC-0182,Employees,Reputational,Medium
+UC-0183,Employees,Legal,High
+UC-0184,Employees,Employment,Medium
+UC-0185,Employees,Operational,Low
+UC-0186,Employees,Legal,Medium
+UC-0186,Vendors/Suppliers,Reputational,Low
+UC-0187,Employees,Operational,Low
+UC-0188,Vendors/Suppliers,Financial,High
+UC-0189,Vendors/Suppliers,Legal,Medium
+UC-0190,Vendors/Suppliers,Legal,High
+UC-0191,Employees,Legal,High
+UC-0192,Vendors/Suppliers,Legal,High
+UC-0193,Vendors/Suppliers,Legal,High
+UC-0193,General Public,Reputational,Medium
+UC-0194,Employees,Legal,Medium
+UC-0195,Vendors/Suppliers,Legal,Medium
+UC-0195,Vendors/Suppliers,Operational,Medium
+UC-0196,Employees,Legal,Medium
+UC-0197,Vendors/Suppliers,Legal,Medium
+UC-0198,Vendors/Suppliers,Legal,Medium
+UC-0199,Vendors/Suppliers,Legal,Medium
+UC-0200,Employees,Legal,Medium
+UC-0201,Vendors/Suppliers,Legal,Low
+UC-0201,Vendors/Suppliers,Operational,Low
+UC-0202,Vendors/Suppliers,Legal,Medium
+UC-0203,Vendors/Suppliers,Legal,Medium
+UC-0203,General Public,Reputational,Medium
+UC-0204,Employees,Legal,Medium
+UC-0204,Vendors/Suppliers,Operational,Low
+UC-0205,Vendors/Suppliers,Legal,Medium
+UC-0206,Employees,Operational,Medium
+UC-0207,Employees,Operational,Medium
+UC-0207,Employees,Reputational,Low
+UC-0208,Employees,Legal,Medium
+UC-0208,Vendors/Suppliers,Reputational,Medium
+UC-0209,Employees,Employment,Low
+UC-0209,General Public,Operational,Medium
+UC-0210,Employees,Operational,High
+UC-0211,Job Applicants,Employment,Medium
+UC-0212,Employees,Employment,High
+UC-0212,General Public,Operational,Low
+UC-0213,Employees,Employment,High
+UC-0214,Job Applicants,Employment,Medium
+UC-0215,Employees,Operational,Medium
+UC-0216,General Public,Reputational,Low
+UC-0217,Customers,Operational,Medium
+UC-0217,General Public,Operational,Medium
+UC-0218,Customers,Operational,High
+UC-0219,Customers,Legal,Low
+UC-0220,Customers,Financial,High
+UC-0221,Employees,Employment,Medium
+UC-0222,Customers,Financial,High
+UC-0223,Customers,Operational,Medium
+UC-0224,Customers,Legal,High
+UC-0225,Consumers,Financial,Low
+UC-0225,Vendors/Suppliers,Reputational,Medium
+UC-0226,Consumers,Financial,High
+UC-0227,Consumers,Operational,High
+UC-0228,Consumers,Financial,Medium
+UC-0228,General Public,Reputational,Low
+UC-0229,Consumers,Financial,Medium
+UC-0230,Consumers,Financial,Medium
+UC-0230,Vendors/Suppliers,Reputational,Low
+UC-0231,Consumers,Financial,High
+UC-0231,Vendors/Suppliers,Reputational,Medium
+UC-0232,Consumers,Operational,Low
+UC-0232,Employees,Reputational,Low
+UC-0233,Customers,Legal,Low
+UC-0234,Customers,Financial,High
+UC-0235,Customers,Operational,Medium
+UC-0236,Customers,Operational,Medium
+UC-0237,Customers,Operational,Medium
+UC-0238,Customers,Legal,Medium
+UC-0239,Customers,Operational,Low
+UC-0240,Customers,Operational,Low
+UC-0241,Consumers,Financial,Low
+UC-0242,Consumers,Operational,High
+UC-0243,Consumers,Financial,Low
+UC-0243,General Public,Reputational,Low
+UC-0244,Consumers,Financial,High
+UC-0245,Consumers,Legal,Low
+UC-0246,Consumers,Financial,Medium
+UC-0246,Employees,Reputational,Low
+UC-0247,Consumers,Legal,Medium
+UC-0248,Consumers,Financial,Medium
+UC-0249,Consumers,Financial,Low
+UC-0250,Consumers,Financial,Medium
+UC-0251,Employees,Employment,High
+UC-0252,Job Applicants,Employment,Medium
+UC-0253,Customers,Legal,Medium
+UC-0254,Customers,Financial,Medium
+UC-0255,General Public,Legal,Low
+UC-0256,General Public,Legal,Low
+UC-0257,Customers,Legal,Low
+UC-0257,General Public,Reputational,Medium
+UC-0258,Employees,Legal,High
+UC-0259,Employees,Operational,Medium
+UC-0260,Customers,Financial,Medium
+UC-0262,Employees,Employment,Medium
+UC-0262,Employees,Reputational,Medium
+UC-0263,Consumers,Financial,Low
+UC-0264,Employees,Operational,Medium
+UC-0264,Employees,Reputational,Low

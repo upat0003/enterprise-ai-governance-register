@@ -1,0 +1,28 @@
+# Thresholds for AI system operational monitoring (python/monitoring/model_monitoring_metrics.py)
+# and portfolio KPI alerting (python/monitoring/portfolio_kpi_monitor.py).
+random_seed: 42
+dev_mode_use_cases: 40
+default_use_cases: 260
+
+model_monitoring_thresholds:
+  accuracy_drop_pct_warning: 3.0
+  accuracy_drop_pct_critical: 6.0
+  prediction_drift_psi_warning: 0.10
+  prediction_drift_psi_critical: 0.25
+  availability_pct_warning: 99.0
+  availability_pct_critical: 97.0
+  latency_ms_warning: 800
+  latency_ms_critical: 1500
+  override_rate_pct_warning: 15.0
+  override_rate_pct_critical: 30.0
+
+incident_sla_hours:
+  Critical: 24
+  High: 72
+  Medium: 168
+  Low: 336
+
+portfolio_alerts:
+  overdue_review_watch_days: 14
+  control_gap_rate_warning_pct: 30
+  unmanaged_system_grace_days: 30

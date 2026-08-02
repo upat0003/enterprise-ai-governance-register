@@ -1,0 +1,13 @@
+name: governance_register
+version: 1.0.0
+config-version: 2
+profile: governance_register
+model-paths: ["models"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+models:
+  governance_register:
+    staging: {+materialized: view}
+    intermediate: {+materialized: table}
+    marts: {+materialized: table}

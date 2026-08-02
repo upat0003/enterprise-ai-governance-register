@@ -1,0 +1,11 @@
+business_unit_id,business_unit_name,division,executive_sponsor,region
+BU-01,Retail Banking,Consumer,Chief Retail Officer,National
+BU-02,Business Banking,Consumer,Chief Business Banking Officer,National
+BU-03,Wealth Management,Consumer,Chief Investment Officer,National
+BU-04,Insurance,Consumer,Chief Insurance Officer,National
+BU-05,Human Resources,Enterprise Services,Chief People Officer,National
+BU-06,Customer Operations & Contact Centre,Enterprise Services,Chief Operating Officer,National
+BU-07,Marketing,Enterprise Services,Chief Marketing Officer,National
+BU-08,Risk & Compliance,Control Functions,Chief Risk Officer,National
+BU-09,Technology & Engineering,Enterprise Services,Chief Technology Officer,National
+BU-10,Legal & Corporate Affairs,Control Functions,General Counsel,National

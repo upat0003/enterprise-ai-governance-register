@@ -1,0 +1,6 @@
+kpi,baseline,target,current,direction,on_target
+Inventory coverage %,61,100,100.0,higher_is_better,True
+Ownership assigned %,74,100,84.0,higher_is_better,False
+Overdue reviews %,37,8,41.8,lower_is_better,False
+Control gap rate % (missing docs),42,12,51.3,lower_is_better,False
+Unmanaged AI systems (count),19,2,5.0,lower_is_better,False

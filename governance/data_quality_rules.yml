@@ -1,0 +1,77 @@
+# Data-quality control rules evaluated against the silver layer of the governance register
+# itself (python/transformation/build_silver.py runs these and writes results to
+# powerbi/data/data_quality_results.csv). Severity drives whether a failing record blocks
+# the gold layer or is passed through flagged for remediation.
+rules:
+  - id: DQ-001
+    table: ai_use_cases
+    field: use_case_id
+    expectation: unique_and_not_null
+    threshold: 1.00
+    severity: critical
+    owner: Governance Data Steward
+  - id: DQ-002
+    table: ai_use_cases
+    field: owner_id
+    expectation: not_null
+    threshold: 0.95
+    severity: high
+    owner: AI Governance Office
+    note: "Missing owner blocks approval workflow; tracked as an ownership gap KPI."
+  - id: DQ-003
+    table: ai_use_cases
+    field: risk_tier_manual
+    expectation: valid_enum(Low,Medium,High,Critical,null)
+    threshold: 1.00
+    severity: medium
+    owner: AI Governance Office
+  - id: DQ-004
+    table: ai_systems
+    field: system_id
+    expectation: unique_and_not_null
+    threshold: 1.00
+    severity: critical
+    owner: Governance Data Steward
+  - id: DQ-005
+    table: control_assessments
+    field: use_case_id
+    expectation: foreign_key(ai_use_cases.use_case_id)
+    threshold: 0.98
+    severity: high
+    owner: Governance Data Steward
+    note: "Small residual rate of orphan assessments reflects retired use cases; reviewed monthly."
+  - id: DQ-006
+    table: review_schedule
+    field: next_review_date
+    expectation: not_null
+    threshold: 0.90
+    severity: high
+    owner: AI Governance Office
+  - id: DQ-007
+    table: vendor_risk_assessments
+    field: vendor_id
+    expectation: foreign_key(vendors.vendor_id)
+    threshold: 1.00
+    severity: critical
+    owner: Vendor Risk Management
+  - id: DQ-008
+    table: incidents
+    field: severity
+    expectation: valid_enum(Low,Medium,High,Critical)
+    threshold: 1.00
+    severity: critical
+    owner: AI Governance Office
+  - id: DQ-009
+    table: datasets
+    field: data_classification
+    expectation: valid_enum(Public,Internal,Confidential,Restricted)
+    threshold: 0.98
+    severity: medium
+    owner: Data Governance
+  - id: DQ-010
+    table: ai_use_cases
+    field: business_unit_id
+    expectation: foreign_key(business_units.business_unit_id)
+    threshold: 0.99
+    severity: medium
+    owner: Governance Data Steward

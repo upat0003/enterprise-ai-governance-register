@@ -1,0 +1,23 @@
+name: quality-gate
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: pip install ruff
+      - run: ruff check python tests --line-length 160
+      - run: pytest --cov=python --cov-report=term-missing
+      - name: End-to-end pipeline smoke test
+        run: python -m python.run_pipeline --use-cases 260 --seed 42
+      - name: Render Power BI screenshots
+        run: python powerbi/Templates/render_mockups.py
+      - name: Validate exported JSON and CSV artifacts
+        run: |
+          python -c "import json; json.load(open('artifacts/run_summary.json')); json.load(open('powerbi/Templates/pages.json')); print('JSON OK')"
+          python -c "import pandas as pd; pd.read_csv('powerbi/data/fact_use_case_register.csv'); print('CSV OK')"

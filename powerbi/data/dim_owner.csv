@@ -1,0 +1,71 @@
+owner_id,owner_name,role_title,business_unit_id,email,is_active
+OWN-0001,Thomas Chen,Business Unit Lead,BU-01,thomas.chen@enterprise.example,True
+OWN-0002,William Patel,AI Risk Analyst,BU-08,william.patel@enterprise.example,True
+OWN-0003,Sophie Lee,AI Risk Analyst,BU-07,sophie.lee@enterprise.example,True
+OWN-0004,Jack Brown,Data Science Lead,BU-05,jack.brown@enterprise.example,True
+OWN-0005,Zoe Zhang,AI Risk Analyst,BU-05,zoe.zhang@enterprise.example,True
+OWN-0006,Amara Taylor,Business Unit Lead,BU-09,amara.taylor@enterprise.example,False
+OWN-0007,Charlotte Ferreira,Product Owner,BU-01,charlotte.ferreira@enterprise.example,True
+OWN-0008,Ruby Clarke,Product Owner,BU-07,ruby.clarke@enterprise.example,True
+OWN-0009,Ava Wilson,Data Science Lead,BU-03,ava.wilson@enterprise.example,True
+OWN-0010,Thomas Ferreira,Engineering Lead,BU-01,thomas.ferreira@enterprise.example,True
+OWN-0011,William Ferreira,Product Owner,BU-06,william.ferreira@enterprise.example,False
+OWN-0012,Wei Singh,Data Science Lead,BU-10,wei.singh@enterprise.example,True
+OWN-0013,Fatima Kumar,AI Risk Analyst,BU-08,fatima.kumar@enterprise.example,False
+OWN-0014,Lucas Zhang,Business Unit Lead,BU-08,lucas.zhang@enterprise.example,True
+OWN-0015,Leo Patel,AI Risk Analyst,BU-08,leo.patel@enterprise.example,True
+OWN-0016,Priya Chen,Business Unit Lead,BU-08,priya.chen@enterprise.example,True
+OWN-0017,Priya Nguyen,AI Risk Analyst,BU-06,priya.nguyen@enterprise.example,False
+OWN-0018,Thomas O'Brien,Operations Manager,BU-02,thomas.o'brien@enterprise.example,True
+OWN-0019,Thomas Zhang,Operations Manager,BU-09,thomas.zhang@enterprise.example,True
+OWN-0020,Chloe Clarke,Business Unit Lead,BU-05,chloe.clarke@enterprise.example,True
+OWN-0021,Amelia O'Brien,Data Science Lead,BU-06,amelia.o'brien@enterprise.example,True
+OWN-0022,Zoe Lee,Engineering Lead,BU-04,zoe.lee@enterprise.example,False
+OWN-0023,Henry Khan,Product Owner,BU-02,henry.khan@enterprise.example,True
+OWN-0024,Liam Patel,AI Risk Analyst,BU-10,liam.patel@enterprise.example,False
+OWN-0025,Lucas Patel,Data Science Lead,BU-08,lucas.patel@enterprise.example,True
+OWN-0026,William Zhang,AI Risk Analyst,BU-07,william.zhang@enterprise.example,True
+OWN-0027,Leo Lee,Operations Manager,BU-05,leo.lee@enterprise.example,True
+OWN-0028,Wei Khan,Data Science Lead,BU-09,wei.khan@enterprise.example,True
+OWN-0029,Ava O'Brien,Business Unit Lead,BU-06,ava.o'brien@enterprise.example,True
+OWN-0030,James Martin,Operations Manager,BU-05,james.martin@enterprise.example,True
+OWN-0031,Zoe Khan,Product Owner,BU-05,zoe.khan@enterprise.example,True
+OWN-0032,Ava Khan,Operations Manager,BU-03,ava.khan@enterprise.example,True
+OWN-0033,Thomas Wilson,Product Owner,BU-01,thomas.wilson@enterprise.example,True
+OWN-0034,Ruby Nguyen,Operations Manager,BU-06,ruby.nguyen@enterprise.example,True
+OWN-0035,Isla Taylor,Operations Manager,BU-09,isla.taylor@enterprise.example,True
+OWN-0036,Kenji Brown,Product Owner,BU-01,kenji.brown@enterprise.example,True
+OWN-0037,Amelia Taylor,AI Risk Analyst,BU-09,amelia.taylor@enterprise.example,True
+OWN-0038,Kenji Novak,Data Science Lead,BU-09,kenji.novak@enterprise.example,True
+OWN-0039,Liam Brown,AI Risk Analyst,BU-03,liam.brown@enterprise.example,False
+OWN-0040,Priya Smith,Product Owner,BU-07,priya.smith@enterprise.example,True
+OWN-0041,Wei Kumar,Business Unit Lead,BU-02,wei.kumar@enterprise.example,True
+OWN-0042,Diego Kumar,Data Science Lead,BU-08,diego.kumar@enterprise.example,True
+OWN-0043,William Zhang,Business Unit Lead,BU-08,william.zhang@enterprise.example,True
+OWN-0044,Noah Khan,Business Unit Lead,BU-04,noah.khan@enterprise.example,False
+OWN-0045,Henry O'Brien,Operations Manager,BU-01,henry.o'brien@enterprise.example,False
+OWN-0046,Kenji Zhang,Product Owner,BU-10,kenji.zhang@enterprise.example,True
+OWN-0047,Grace Taylor,AI Risk Analyst,BU-05,grace.taylor@enterprise.example,True
+OWN-0048,Grace Ferreira,Product Owner,BU-09,grace.ferreira@enterprise.example,True
+OWN-0049,Jack Chen,Business Unit Lead,BU-07,jack.chen@enterprise.example,True
+OWN-0050,Isla Nguyen,Operations Manager,BU-08,isla.nguyen@enterprise.example,True
+OWN-0051,Noah Smith,AI Risk Analyst,BU-08,noah.smith@enterprise.example,True
+OWN-0052,Thomas Clarke,Business Unit Lead,BU-02,thomas.clarke@enterprise.example,True
+OWN-0053,Sophie Lee,Business Unit Lead,BU-04,sophie.lee@enterprise.example,True
+OWN-0054,Mason Chen,Engineering Lead,BU-05,mason.chen@enterprise.example,False
+OWN-0055,Diego Anderson,Engineering Lead,BU-05,diego.anderson@enterprise.example,True
+OWN-0056,Amara Chen,Operations Manager,BU-01,amara.chen@enterprise.example,False
+OWN-0057,Chloe Zhang,Data Science Lead,BU-06,chloe.zhang@enterprise.example,False
+OWN-0058,Chloe Taylor,Data Science Lead,BU-02,chloe.taylor@enterprise.example,True
+OWN-0059,Charlotte Singh,Operations Manager,BU-08,charlotte.singh@enterprise.example,True
+OWN-0060,Lucas Wilson,Operations Manager,BU-07,lucas.wilson@enterprise.example,False
+OWN-0061,Sophie Martin,Business Unit Lead,BU-10,sophie.martin@enterprise.example,True
+OWN-0062,Ruby Singh,Product Owner,BU-08,ruby.singh@enterprise.example,True
+OWN-0063,Amara Smith,Product Owner,BU-04,amara.smith@enterprise.example,True
+OWN-0064,Isla Patel,Engineering Lead,BU-10,isla.patel@enterprise.example,True
+OWN-0065,Isla Dubois,Data Science Lead,BU-05,isla.dubois@enterprise.example,False
+OWN-0066,Isla Rossi,Data Science Lead,BU-04,isla.rossi@enterprise.example,True
+OWN-0067,Chloe Zhang,Data Science Lead,BU-10,chloe.zhang@enterprise.example,False
+OWN-0068,William Kumar,AI Risk Analyst,BU-04,william.kumar@enterprise.example,False
+OWN-0069,Ella Dubois,Product Owner,BU-01,ella.dubois@enterprise.example,True
+OWN-0070,Lucas O'Brien,Product Owner,BU-05,lucas.o'brien@enterprise.example,True

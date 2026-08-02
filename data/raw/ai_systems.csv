@@ -1,0 +1,56 @@
+system_id,system_name,system_type,vendor_id,business_unit_id,hosting,foundation_model_family,status,first_deployed_date
+SYS-0001,Credit Line Adjustment Predictor,Predictive model,,BU-01,Private cloud,,Active,2022-12-14
+SYS-0002,Personal Loan Approval Model,Automated decision system,,BU-01,Private cloud,,ACTIVE ,2019-05-02
+SYS-0003,Mortgage Serviceability Scorer,Predictive model,,BU-01,Private cloud,,Active,2021-03-20
+SYS-0004,Retail Collections Prioritisation Engine,Predictive model,,BU-01,Private cloud,,Active,2022-03-24
+SYS-0005,Retail Contact Centre Virtual Assistant,Chatbot,VEN-06,BU-06,Vendor SaaS,Aurora-Converse-3,Active,2026-03-10
+SYS-0006,Business Lending Risk Scorer,Predictive model,,BU-02,Private cloud,,Active,2026-05-11
+SYS-0007,SME Cash-Flow Forecasting Assistant,Generative AI,VEN-02,BU-02,Vendor SaaS,Aurora-Forecast-2,Active,2020-02-15
+SYS-0008,Business Banking Relationship Copilot,Copilot / Assistant,VEN-09,BU-02,Vendor SaaS,Lumen-Copilot-4,Active,2025-08-11
+SYS-0009,Portfolio Rebalancing Recommender,Predictive model,,BU-03,Private cloud,,Active,2019-09-04
+SYS-0010,Wealth Advice Suitability Assistant,Generative AI,VEN-02,BU-03,Vendor SaaS,Aurora-Advise-2,Piloting,2024-07-20
+SYS-0011,Client Meeting Summariser,Generative AI,VEN-09,BU-03,Vendor SaaS,Lumen-Summarise-3,Active,2025-04-09
+SYS-0012,Claims Triage Model,Automated decision system,VEN-08,BU-04,Vendor SaaS,,Active,2025-08-09
+SYS-0013,Underwriting Risk Scorer,Predictive model,VEN-08,BU-04,Vendor SaaS,,Active,2020-08-28
+SYS-0014,Insurance Fraud Detection Model,Predictive model,VEN-03,BU-04,Vendor SaaS,,Active,2025-08-16
+SYS-0015,Claims Chatbot,Chatbot,VEN-06,BU-04,Vendor SaaS,Clearwave-Bot-2,Active,2019-11-11
+SYS-0016,Resume Screening Classifier,Automated decision system,VEN-14,BU-05,Vendor SaaS,,Active,2022-11-06
+SYS-0017,Candidate Interview Summariser,Generative AI,VEN-04,BU-05,Vendor SaaS,Meridian-Summary-1,Active,2022-06-25
+SYS-0018,Employee Attrition Predictor,Predictive model,,BU-05,Private cloud,,Active,2021-05-05
+SYS-0019,HR Policy Q&A Assistant,Chatbot,VEN-04,BU-05,Vendor SaaS,Meridian-QA-1,Active,2019-03-01
+SYS-0020,Workforce Sentiment & Engagement Scorer,Predictive model,VEN-14,BU-05,Vendor SaaS,,Piloting,2024-09-21
+SYS-0021,Customer Sentiment Analyser,Predictive model,,BU-06,Private cloud,,Active,2021-06-27
+SYS-0022,Contact Centre Call Summariser,Generative AI,VEN-09,BU-06,Vendor SaaS,Lumen-Summarise-3,Active,2023-11-27
+SYS-0023,Complaints Triage Classifier,Automated decision system,,BU-06,Private cloud,,Active,2022-01-15
+SYS-0024,Customer Refund Approval Bot,Automated decision system,,BU-06,Private cloud,,ACTIVE ,2021-10-08
+SYS-0025,Next-Best-Action Recommender,Predictive model,,BU-06,Private cloud,,Active,2025-07-28
+SYS-0026,Marketing Content Generator,Generative AI,VEN-11,BU-07,Vendor SaaS,Vertex-Gen-2,Active,2019-09-13
+SYS-0027,Campaign Audience Segmentation Model,Predictive model,VEN-11,BU-07,Vendor SaaS,,Active,2024-06-17
+SYS-0028,Marketing Email Personalisation Engine,Automated decision system,VEN-11,BU-07,Vendor SaaS,,Active,2024-07-15
+SYS-0029,Social Listening Sentiment Model,Predictive model,VEN-11,BU-07,Vendor SaaS,,Retired,2021-10-26
+SYS-0030,AML Transaction Monitoring Model,Predictive model,,BU-08,Private cloud,,Active,2020-12-11
+SYS-0031,KYC Document Classifier,Automated decision system,VEN-10,BU-08,Vendor SaaS,,Active,2019-01-15
+SYS-0032,Regulatory Horizon-Scanning Assistant,Generative AI,VEN-09,BU-08,Vendor SaaS,Lumen-Research-2,Active,2025-12-11
+SYS-0033,Fraud Alert Triage Engine,Automated decision system,VEN-03,BU-08,Vendor SaaS,,Active,2026-01-10
+SYS-0034,Sanctions Screening Model,Predictive model,,BU-08,Private cloud,,Active,2020-10-14
+SYS-0035,Code Generation Assistant,Copilot / Assistant,VEN-09,BU-09,Vendor SaaS,Lumen-Code-3,ACTIVE ,2019-03-28
+SYS-0036,IT Incident Triage Classifier,Automated decision system,,BU-09,Private cloud,,Active,2019-11-29
+SYS-0037,RPA Invoice Processing Bot,RPA + AI,VEN-13,BU-09,Vendor SaaS,,Active,2019-07-03
+SYS-0038,Access Anomaly Detection Model,Predictive model,VEN-10,BU-09,Vendor SaaS,,Active,2025-02-28
+SYS-0039,Enterprise Writing Assistant,Copilot / Assistant,VEN-09,BU-09,Vendor SaaS,Lumen-Copilot-4,Active,2025-08-12
+SYS-0040,Contract Clause Extraction Assistant,Generative AI,VEN-12,BU-10,Vendor SaaS,Beacon-Extract-1,Active,2020-02-20
+SYS-0041,Legal Research Assistant,Generative AI,VEN-12,BU-10,Vendor SaaS,Beacon-Research-1,Piloting,2024-07-15
+SYS-0042,Contract Risk Scoring Model,Predictive model,VEN-12,BU-10,Vendor SaaS,,Active,2020-04-30
+SYS-0043,Vendor Due-Diligence Screening Bot,Automated decision system,,BU-10,Private cloud,,Active,2021-09-21
+SYS-0044,Executive Briefing Summariser,Generative AI,VEN-09,BU-09,Vendor SaaS,Lumen-Summarise-3,Shadow / Unmanaged,2023-06-12
+SYS-0045,Team Productivity Analytics Dashboard AI,Predictive model,VEN-14,BU-05,Vendor SaaS,,Shadow / Unmanaged,2024-05-03
+SYS-0046,Marketing Image Generator,Generative AI,VEN-11,BU-07,Vendor SaaS,Vertex-Image-1,Shadow / Unmanaged,2025-06-26
+SYS-0047,Personal Productivity Chatbot (browser extension),Chatbot,,BU-06,Vendor SaaS,Unknown,Shadow / Unmanaged,2019-05-02
+SYS-0048,Ad-hoc Spreadsheet Forecasting Macro-AI,Predictive model,,BU-02,Desktop,,Shadow / Unmanaged,2020-06-15
+SYS-0049,Contact Centre Quality Scoring Model,Predictive model,VEN-06,BU-06,Vendor SaaS,,Active,2021-01-29
+SYS-0050,Wealth Client Churn Predictor,Predictive model,,BU-03,Private cloud,,Active,2021-04-20
+SYS-0051,Insurance Pricing Optimisation Model,Predictive model,VEN-08,BU-04,Vendor SaaS,,Active,2026-05-26
+SYS-0052,Retail Card Fraud Scoring Model,Predictive model,VEN-03,BU-01,Vendor SaaS,,Active,2024-10-06
+SYS-0053,Onboarding Identity Verification Model,Automated decision system,VEN-10,BU-01,Vendor SaaS,,Active,2021-05-17
+SYS-0054,Employee Exit Interview Summariser,Generative AI,VEN-04,BU-05,Vendor SaaS,Meridian-Summary-1,Active,2026-03-16
+SYS-0055,Compliance Breach Classifier,Automated decision system,,BU-08,Private cloud,,piloting,2022-09-14

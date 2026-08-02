@@ -1,0 +1,15 @@
+vendor_id,vendor_name,vendor_type,hq_country,publicly_listed,dpa_signed,iso27001_or_soc2
+VEN-01,Northbridge Cloud,Cloud Hyperscaler,United States,True,True,True
+VEN-02,Aurora Foundation Models,AI Platform,United States,True,True,True
+VEN-03,Sentinel Fraud Analytics,Point Solution,Australia,False,True,True
+VEN-04,Meridian HR Systems,Point Solution,United States,True,True,False
+VEN-05,Vantage Consulting Group,Consulting / System Integrator,Australia,False,True,False
+VEN-06,Clearwave CX,Point Solution,Singapore,False,False,False
+VEN-07,Helios Cloud,Cloud Hyperscaler,United States,True,True,True
+VEN-08,Pinnacle Underwriting Analytics,Point Solution,United Kingdom,False,True,True
+VEN-09,Lumen Copilot Suite,AI Platform,United States,True,True,True
+VEN-10,Ironclad Security Analytics,Point Solution,Australia,False,True,True
+VEN-11,Vertex Marketing AI,Point Solution,United States,False,False,False
+VEN-12,Beacon Legal Tech,Point Solution,Australia,False,True,False
+VEN-13,Orbit RPA Solutions,Point Solution,India,False,True,False
+VEN-14,Insight Talent Analytics,Point Solution,Australia,False,False,False

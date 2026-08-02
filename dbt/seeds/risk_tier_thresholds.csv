@@ -1,0 +1,5 @@
+tier,min_score,review_cadence_days,approval_authority
+Critical,70,90,AI Governance Board
+High,45,180,Divisional AI Risk Committee
+Medium,20,365,Business Unit Owner + Data Protection Officer
+Low,0,730,Business Unit Owner

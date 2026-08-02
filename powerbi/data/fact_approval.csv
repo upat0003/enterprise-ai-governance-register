@@ -1,0 +1,626 @@
+approval_id,use_case_id,approval_stage,approver_id,decision,decision_date,conditions
+APR-00001,UC-0001,Business Sponsor,OWN-0022,Rejected,2025-06-24,
+APR-00002,UC-0001,Data Protection,OWN-0039,Approved,2025-05-26,
+APR-00003,UC-0002,Business Sponsor,OWN-0019,Pending,,
+APR-00004,UC-0002,Data Protection,OWN-0026,Approved,2025-06-03,
+APR-00005,UC-0002,Security,OWN-0013,Pending,,
+APR-00006,UC-0003,Business Sponsor,OWN-0006,Approved,2026-04-22,
+APR-00007,UC-0003,Data Protection,OWN-0069,Approved,2025-02-09,
+APR-00008,UC-0003,Security,OWN-0020,Approved,2025-06-27,
+APR-00009,UC-0004,Business Sponsor,OWN-0037,Approved,2026-07-17,
+APR-00010,UC-0004,Data Protection,OWN-0041,Approved with conditions,2025-08-08,Quarterly monitoring review required
+APR-00011,UC-0004,Security,OWN-0026,Pending,,
+APR-00012,UC-0005,Business Sponsor,OWN-0055,Approved with conditions,2026-05-18,Quarterly monitoring review required
+APR-00013,UC-0005,Data Protection,OWN-0070,Approved,2025-07-03,
+APR-00014,UC-0006,Business Sponsor,OWN-0016,Approved,2026-01-29,
+APR-00015,UC-0006,Data Protection,OWN-0050,Approved,2025-07-26,
+APR-00016,UC-0006,Security,OWN-0051,Approved,2025-08-07,
+APR-00017,UC-0007,Business Sponsor,OWN-0018,Approved,2025-10-23,
+APR-00018,UC-0007,Data Protection,OWN-0056,Approved with conditions,2026-05-19,Quarterly monitoring review required
+APR-00019,UC-0008,Business Sponsor,OWN-0023,Approved,2025-10-23,
+APR-00020,UC-0008,Data Protection,OWN-0038,Approved with conditions,2025-01-16,Quarterly monitoring review required
+APR-00021,UC-0008,Security,OWN-0021,Approved with conditions,2025-03-08,Quarterly monitoring review required
+APR-00022,UC-0009,Business Sponsor,OWN-0037,Approved,2025-09-03,
+APR-00023,UC-0009,Data Protection,OWN-0057,Approved,2025-11-08,
+APR-00024,UC-0009,Security,OWN-0030,Approved,2026-01-16,
+APR-00025,UC-0010,Business Sponsor,OWN-0036,Approved,2025-02-04,
+APR-00026,UC-0010,Data Protection,OWN-0044,Approved,2026-01-09,
+APR-00027,UC-0010,Security,OWN-0027,Approved with conditions,2026-03-23,Quarterly monitoring review required
+APR-00028,UC-0010,AI Governance Board,OWN-0028,Approved with conditions,2026-03-10,Quarterly monitoring review required
+APR-00029,UC-0011,Business Sponsor,OWN-0011,Approved,2025-11-07,
+APR-00030,UC-0011,Data Protection,OWN-0054,Approved with conditions,2025-05-09,Quarterly monitoring review required
+APR-00031,UC-0012,Business Sponsor,OWN-0043,Approved,2025-10-22,
+APR-00032,UC-0012,Data Protection,OWN-0027,Approved,2025-04-25,
+APR-00033,UC-0012,Security,OWN-0067,Approved,2025-02-12,
+APR-00034,UC-0013,Business Sponsor,OWN-0030,Approved,2025-05-09,
+APR-00035,UC-0013,Data Protection,OWN-0070,Approved with conditions,2025-12-04,Quarterly monitoring review required
+APR-00036,UC-0013,Security,OWN-0026,Approved,2026-07-21,
+APR-00037,UC-0014,Business Sponsor,OWN-0040,Approved,2025-01-13,
+APR-00038,UC-0014,Data Protection,OWN-0013,Approved,2025-04-06,
+APR-00039,UC-0014,Security,OWN-0056,Approved,2025-10-15,
+APR-00040,UC-0015,Business Sponsor,OWN-0027,Approved,2026-05-23,
+APR-00041,UC-0015,Data Protection,OWN-0064,Approved with conditions,2026-06-14,Quarterly monitoring review required
+APR-00042,UC-0016,Business Sponsor,OWN-0019,Approved,2025-09-01,
+APR-00043,UC-0016,Data Protection,OWN-0033,Approved,2025-03-28,
+APR-00044,UC-0017,Business Sponsor,OWN-0011,Approved,2025-03-15,
+APR-00045,UC-0017,Data Protection,OWN-0028,Rejected,2025-04-25,
+APR-00046,UC-0017,Security,OWN-0039,Approved,2025-12-23,
+APR-00047,UC-0018,Business Sponsor,OWN-0057,Approved with conditions,2026-04-09,Quarterly monitoring review required
+APR-00048,UC-0018,Data Protection,OWN-0002,Approved,2025-03-29,
+APR-00049,UC-0018,Security,OWN-0036,Approved with conditions,2025-09-25,Quarterly monitoring review required
+APR-00050,UC-0018,AI Governance Board,OWN-0026,Approved with conditions,2026-03-10,Quarterly monitoring review required
+APR-00051,UC-0019,Business Sponsor,OWN-0023,Approved,2026-04-29,
+APR-00052,UC-0019,Data Protection,OWN-0046,Approved,2025-09-09,
+APR-00053,UC-0020,Business Sponsor,OWN-0020,Approved with conditions,2026-05-24,Quarterly monitoring review required
+APR-00054,UC-0020,Data Protection,OWN-0011,Approved,2026-06-11,
+APR-00055,UC-0021,Business Sponsor,OWN-0006,Approved,2025-08-13,
+APR-00056,UC-0021,Data Protection,OWN-0060,Approved,2025-03-07,
+APR-00057,UC-0021,Security,OWN-0027,Approved,2025-04-02,
+APR-00058,UC-0022,Business Sponsor,OWN-0018,Approved with conditions,2025-08-30,Quarterly monitoring review required
+APR-00059,UC-0022,Data Protection,OWN-0051,Approved,2026-05-19,
+APR-00060,UC-0022,Security,OWN-0058,Approved,2026-04-30,
+APR-00061,UC-0023,Business Sponsor,OWN-0043,Approved,2025-03-29,
+APR-00062,UC-0023,Data Protection,OWN-0011,Approved with conditions,2026-05-19,Quarterly monitoring review required
+APR-00063,UC-0024,Business Sponsor,OWN-0035,Approved,2026-04-13,
+APR-00064,UC-0024,Data Protection,OWN-0003,Approved,2025-07-18,
+APR-00065,UC-0024,Security,OWN-0063,Approved,2025-09-22,
+APR-00066,UC-0024,AI Governance Board,OWN-0004,Rejected,2025-10-22,
+APR-00067,UC-0025,Business Sponsor,OWN-0007,Approved,2026-03-01,
+APR-00068,UC-0025,Data Protection,OWN-0041,Approved,2025-12-19,
+APR-00069,UC-0025,Security,OWN-0056,Approved,2026-07-10,
+APR-00070,UC-0026,Business Sponsor,OWN-0057,Rejected,2026-05-21,
+APR-00071,UC-0026,Data Protection,OWN-0030,Approved,2026-03-30,
+APR-00072,UC-0026,Security,OWN-0043,Approved,2025-06-07,
+APR-00073,UC-0027,Business Sponsor,OWN-0055,Approved with conditions,2026-06-10,Quarterly monitoring review required
+APR-00074,UC-0027,Data Protection,OWN-0051,Approved with conditions,2026-04-23,Quarterly monitoring review required
+APR-00075,UC-0027,Security,OWN-0063,Approved,2026-02-09,
+APR-00076,UC-0028,Business Sponsor,OWN-0052,Approved,2026-05-22,
+APR-00077,UC-0028,Data Protection,OWN-0061,Approved with conditions,2025-08-16,Quarterly monitoring review required
+APR-00078,UC-0029,Business Sponsor,OWN-0012,Approved,2025-02-09,
+APR-00079,UC-0029,Data Protection,OWN-0020,Approved,2025-08-07,
+APR-00080,UC-0029,Security,OWN-0027,Approved with conditions,2026-05-19,Quarterly monitoring review required
+APR-00081,UC-0030,Business Sponsor,OWN-0038,Approved with conditions,2025-12-06,Quarterly monitoring review required
+APR-00082,UC-0030,Data Protection,OWN-0063,Approved,2025-09-10,
+APR-00083,UC-0031,Business Sponsor,OWN-0012,Approved,2026-02-24,
+APR-00084,UC-0031,Data Protection,OWN-0059,Approved,2025-07-24,
+APR-00085,UC-0031,Security,OWN-0026,Approved,2025-03-07,
+APR-00086,UC-0032,Business Sponsor,OWN-0052,Approved,2025-01-16,
+APR-00087,UC-0032,Data Protection,OWN-0060,Approved,2025-04-20,
+APR-00088,UC-0033,Business Sponsor,OWN-0051,Approved,2025-04-01,
+APR-00089,UC-0033,Data Protection,OWN-0011,Approved,2026-06-16,
+APR-00090,UC-0033,Security,OWN-0025,Pending,,
+APR-00091,UC-0034,Business Sponsor,OWN-0010,Approved,2025-10-11,
+APR-00092,UC-0034,Data Protection,OWN-0020,Pending,,
+APR-00093,UC-0034,Security,OWN-0026,Approved,2025-06-29,
+APR-00094,UC-0035,Business Sponsor,OWN-0055,Approved,2025-03-15,
+APR-00095,UC-0035,Data Protection,OWN-0035,Approved,2025-05-08,
+APR-00096,UC-0036,Business Sponsor,OWN-0065,Pending,,
+APR-00097,UC-0036,Data Protection,OWN-0060,Approved with conditions,2026-02-11,Quarterly monitoring review required
+APR-00098,UC-0037,Business Sponsor,OWN-0041,Approved with conditions,2025-04-18,Quarterly monitoring review required
+APR-00099,UC-0037,Data Protection,OWN-0069,Approved,2025-10-31,
+APR-00100,UC-0037,Security,OWN-0026,Approved with conditions,2026-07-04,Quarterly monitoring review required
+APR-00101,UC-0038,Business Sponsor,OWN-0006,Pending,,
+APR-00102,UC-0038,Data Protection,OWN-0021,Approved,2025-01-31,
+APR-00103,UC-0038,Security,OWN-0031,Approved,2026-07-14,
+APR-00104,UC-0039,Business Sponsor,OWN-0069,Approved,2025-08-27,
+APR-00105,UC-0039,Data Protection,OWN-0041,Pending,,
+APR-00106,UC-0040,Business Sponsor,OWN-0003,Approved,2025-04-28,
+APR-00107,UC-0040,Data Protection,OWN-0054,Approved with conditions,2026-07-21,Quarterly monitoring review required
+APR-00108,UC-0040,Security,OWN-0055,Approved,2025-09-07,
+APR-00109,UC-0041,Business Sponsor,OWN-0031,Approved with conditions,2026-02-20,Quarterly monitoring review required
+APR-00110,UC-0041,Data Protection,OWN-0030,Approved,2025-05-01,
+APR-00111,UC-0041,Security,OWN-0020,Approved,2025-01-15,
+APR-00112,UC-0042,Business Sponsor,OWN-0048,Approved,2026-06-27,
+APR-00113,UC-0042,Data Protection,OWN-0062,Approved with conditions,2025-09-01,Quarterly monitoring review required
+APR-00114,UC-0042,Security,OWN-0030,Approved,2026-05-13,
+APR-00115,UC-0043,Business Sponsor,OWN-0065,Approved,2026-03-27,
+APR-00116,UC-0043,Data Protection,OWN-0029,Approved,2026-04-04,
+APR-00117,UC-0044,Business Sponsor,OWN-0009,Pending,,
+APR-00118,UC-0044,Data Protection,OWN-0020,Approved,2025-02-28,
+APR-00119,UC-0045,Business Sponsor,OWN-0040,Approved,2026-03-30,
+APR-00120,UC-0045,Data Protection,OWN-0012,Approved,2025-01-30,
+APR-00121,UC-0045,Security,OWN-0022,Approved,2026-03-17,
+APR-00122,UC-0046,Business Sponsor,OWN-0067,Approved with conditions,2025-09-30,Quarterly monitoring review required
+APR-00123,UC-0046,Data Protection,OWN-0061,Approved,2026-04-10,
+APR-00124,UC-0046,Security,OWN-0067,Approved,2025-07-10,
+APR-00125,UC-0047,Business Sponsor,OWN-0066,Approved,2026-01-24,
+APR-00126,UC-0047,Data Protection,OWN-0051,Rejected,2025-06-19,
+APR-00127,UC-0047,Security,OWN-0039,Approved with conditions,2026-05-29,Quarterly monitoring review required
+APR-00128,UC-0048,Business Sponsor,OWN-0019,Rejected,2025-09-08,
+APR-00129,UC-0048,Data Protection,OWN-0004,Approved with conditions,2025-09-11,Quarterly monitoring review required
+APR-00130,UC-0048,Security,OWN-0006,Approved,2025-07-19,
+APR-00131,UC-0049,Business Sponsor,OWN-0041,Pending,,
+APR-00132,UC-0049,Data Protection,OWN-0023,Approved,2026-07-09,
+APR-00133,UC-0049,Security,OWN-0045,Pending,,
+APR-00134,UC-0050,Business Sponsor,OWN-0017,Approved,2026-02-20,
+APR-00135,UC-0050,Data Protection,OWN-0060,Approved,2025-03-12,
+APR-00136,UC-0050,Security,OWN-0030,Approved with conditions,2026-06-25,Quarterly monitoring review required
+APR-00137,UC-0050,AI Governance Board,OWN-0022,Approved with conditions,2025-07-13,Quarterly monitoring review required
+APR-00138,UC-0051,Business Sponsor,OWN-0065,Approved,2025-10-25,
+APR-00139,UC-0051,Data Protection,OWN-0034,Approved,2025-09-07,
+APR-00140,UC-0051,Security,OWN-0028,Approved,2025-11-27,
+APR-00141,UC-0052,Business Sponsor,OWN-0040,Approved with conditions,2026-03-16,Quarterly monitoring review required
+APR-00142,UC-0052,Data Protection,OWN-0034,Approved,2025-02-20,
+APR-00143,UC-0053,Business Sponsor,OWN-0040,Approved,2025-09-02,
+APR-00144,UC-0053,Data Protection,OWN-0006,Approved,2026-01-17,
+APR-00145,UC-0053,Security,OWN-0026,Approved,2025-09-13,
+APR-00146,UC-0054,Business Sponsor,OWN-0048,Approved,2025-07-07,
+APR-00147,UC-0054,Data Protection,OWN-0056,Pending,,
+APR-00148,UC-0054,Security,OWN-0068,Approved,2025-03-29,
+APR-00149,UC-0055,Business Sponsor,OWN-0001,Approved,2025-04-01,
+APR-00150,UC-0055,Data Protection,OWN-0004,Pending,,
+APR-00151,UC-0056,Business Sponsor,OWN-0069,Approved,2025-10-28,
+APR-00152,UC-0056,Data Protection,OWN-0036,Approved with conditions,2026-06-01,Quarterly monitoring review required
+APR-00153,UC-0057,Business Sponsor,OWN-0054,Approved,2025-01-29,
+APR-00154,UC-0057,Data Protection,OWN-0026,Approved,2026-07-18,
+APR-00155,UC-0057,Security,OWN-0046,Approved with conditions,2025-08-27,Quarterly monitoring review required
+APR-00156,UC-0058,Business Sponsor,OWN-0029,Rejected,2025-03-10,
+APR-00157,UC-0058,Data Protection,OWN-0022,Approved,2025-04-29,
+APR-00158,UC-0059,Business Sponsor,OWN-0030,Approved,2025-06-07,
+APR-00159,UC-0059,Data Protection,OWN-0035,Approved,2025-04-30,
+APR-00160,UC-0060,Business Sponsor,OWN-0056,Approved with conditions,2025-11-07,Quarterly monitoring review required
+APR-00161,UC-0060,Data Protection,OWN-0032,Approved with conditions,2025-08-24,Quarterly monitoring review required
+APR-00162,UC-0061,Business Sponsor,OWN-0027,Approved with conditions,2026-07-20,Quarterly monitoring review required
+APR-00163,UC-0061,Data Protection,OWN-0001,Approved,2026-07-03,
+APR-00164,UC-0061,Security,OWN-0025,Pending,,
+APR-00165,UC-0062,Business Sponsor,OWN-0042,Approved,2025-10-16,
+APR-00166,UC-0062,Data Protection,OWN-0034,Approved,2026-04-24,
+APR-00167,UC-0062,Security,OWN-0029,Approved,2025-10-11,
+APR-00168,UC-0062,AI Governance Board,OWN-0046,Approved,2025-04-05,
+APR-00169,UC-0063,Business Sponsor,OWN-0062,Approved,2025-12-14,
+APR-00170,UC-0063,Data Protection,OWN-0002,Approved,2025-03-22,
+APR-00171,UC-0063,Security,OWN-0044,Rejected,2026-04-07,
+APR-00172,UC-0064,Business Sponsor,OWN-0023,Approved,2025-12-31,
+APR-00173,UC-0064,Data Protection,OWN-0035,Approved with conditions,2025-12-07,Quarterly monitoring review required
+APR-00174,UC-0065,Business Sponsor,OWN-0008,Approved,2026-02-08,
+APR-00175,UC-0065,Data Protection,OWN-0026,Approved,2025-01-09,
+APR-00176,UC-0065,Security,OWN-0022,Approved,2025-09-27,
+APR-00177,UC-0066,Business Sponsor,OWN-0039,Approved,2026-07-16,
+APR-00178,UC-0066,Data Protection,OWN-0037,Approved,2025-05-26,
+APR-00179,UC-0066,Security,OWN-0051,Approved with conditions,2026-06-20,Quarterly monitoring review required
+APR-00180,UC-0067,Business Sponsor,OWN-0070,Approved with conditions,2025-11-26,Quarterly monitoring review required
+APR-00181,UC-0067,Data Protection,OWN-0015,Approved,2025-08-15,
+APR-00182,UC-0067,Security,OWN-0031,Approved,2025-03-13,
+APR-00183,UC-0067,AI Governance Board,OWN-0051,Approved,2025-06-22,
+APR-00184,UC-0068,Business Sponsor,OWN-0028,Approved,2026-01-01,
+APR-00185,UC-0068,Data Protection,OWN-0056,Approved,2026-03-14,
+APR-00186,UC-0068,Security,OWN-0064,Approved,2025-05-20,
+APR-00187,UC-0069,Business Sponsor,OWN-0065,Rejected,2025-09-12,
+APR-00188,UC-0069,Data Protection,OWN-0034,Approved,2025-04-21,
+APR-00189,UC-0069,Security,OWN-0035,Approved,2025-12-11,
+APR-00190,UC-0070,Business Sponsor,OWN-0002,Approved,2025-11-25,
+APR-00191,UC-0070,Data Protection,OWN-0022,Approved,2026-04-21,
+APR-00192,UC-0070,Security,OWN-0052,Approved with conditions,2025-01-13,Quarterly monitoring review required
+APR-00193,UC-0071,Business Sponsor,OWN-0013,Approved,2026-02-27,
+APR-00194,UC-0071,Data Protection,OWN-0025,Approved with conditions,2025-11-19,Quarterly monitoring review required
+APR-00195,UC-0072,Business Sponsor,OWN-0027,Approved,2025-07-18,
+APR-00196,UC-0072,Data Protection,OWN-0024,Pending,,
+APR-00197,UC-0072,Security,OWN-0018,Approved with conditions,2025-09-22,Quarterly monitoring review required
+APR-00198,UC-0073,Business Sponsor,OWN-0014,Approved with conditions,2025-02-19,Quarterly monitoring review required
+APR-00199,UC-0073,Data Protection,OWN-0006,Approved,2025-05-16,
+APR-00200,UC-0073,Security,OWN-0031,Approved,2025-01-11,
+APR-00201,UC-0074,Business Sponsor,OWN-0026,Approved,2025-04-08,
+APR-00202,UC-0074,Data Protection,OWN-0037,Approved with conditions,2025-12-22,Quarterly monitoring review required
+APR-00203,UC-0075,Business Sponsor,OWN-0004,Approved,2025-03-22,
+APR-00204,UC-0075,Data Protection,OWN-0001,Approved,2025-03-22,
+APR-00205,UC-0075,Security,OWN-0042,Approved with conditions,2025-01-19,Quarterly monitoring review required
+APR-00206,UC-0076,Business Sponsor,OWN-0070,Approved,2025-05-10,
+APR-00207,UC-0076,Data Protection,OWN-0068,Pending,,
+APR-00208,UC-0076,Security,OWN-0006,Approved,2025-08-18,
+APR-00209,UC-0077,Business Sponsor,OWN-0020,Approved,2025-05-23,
+APR-00210,UC-0077,Data Protection,OWN-0052,Approved,2026-06-20,
+APR-00211,UC-0077,Security,OWN-0013,Approved,2025-08-03,
+APR-00212,UC-0078,Business Sponsor,OWN-0029,Approved with conditions,2025-04-14,Quarterly monitoring review required
+APR-00213,UC-0078,Data Protection,OWN-0026,Approved,2026-01-12,
+APR-00214,UC-0079,Business Sponsor,OWN-0049,Approved,2026-02-09,
+APR-00215,UC-0079,Data Protection,OWN-0002,Approved with conditions,2026-04-30,Quarterly monitoring review required
+APR-00216,UC-0080,Business Sponsor,OWN-0017,Pending,,
+APR-00217,UC-0080,Data Protection,OWN-0053,Approved with conditions,2026-03-15,Quarterly monitoring review required
+APR-00218,UC-0081,Business Sponsor,OWN-0042,Approved,2026-03-25,
+APR-00219,UC-0081,Data Protection,OWN-0029,Approved,2025-06-25,
+APR-00220,UC-0081,Security,OWN-0053,Approved,2026-04-12,
+APR-00221,UC-0082,Business Sponsor,OWN-0012,Approved,2025-07-23,
+APR-00222,UC-0082,Data Protection,OWN-0034,Approved with conditions,2025-05-02,Quarterly monitoring review required
+APR-00223,UC-0082,Security,OWN-0050,Approved,2025-09-25,
+APR-00224,UC-0083,Business Sponsor,OWN-0068,Approved with conditions,2025-10-07,Quarterly monitoring review required
+APR-00225,UC-0083,Data Protection,OWN-0001,Approved,2025-07-01,
+APR-00226,UC-0084,Business Sponsor,OWN-0054,Pending,,
+APR-00227,UC-0084,Data Protection,OWN-0058,Approved with conditions,2026-01-07,Quarterly monitoring review required
+APR-00228,UC-0084,Security,OWN-0054,Approved,2025-07-06,
+APR-00229,UC-0085,Business Sponsor,OWN-0021,Approved,2025-10-05,
+APR-00230,UC-0085,Data Protection,OWN-0030,Approved with conditions,2025-07-01,Quarterly monitoring review required
+APR-00231,UC-0086,Business Sponsor,OWN-0063,Approved,2026-03-15,
+APR-00232,UC-0086,Data Protection,OWN-0036,Approved,2025-10-06,
+APR-00233,UC-0087,Business Sponsor,OWN-0008,Approved with conditions,2026-07-05,Quarterly monitoring review required
+APR-00234,UC-0087,Data Protection,OWN-0002,Approved,2025-05-19,
+APR-00235,UC-0087,Security,OWN-0056,Approved,2025-08-30,
+APR-00236,UC-0088,Business Sponsor,OWN-0037,Approved,2026-04-07,
+APR-00237,UC-0088,Data Protection,OWN-0041,Approved,2025-10-25,
+APR-00238,UC-0088,Security,OWN-0001,Approved,2025-08-10,
+APR-00239,UC-0089,Business Sponsor,OWN-0017,Approved,2025-11-10,
+APR-00240,UC-0089,Data Protection,OWN-0008,Approved,2025-06-17,
+APR-00241,UC-0090,Business Sponsor,OWN-0030,Approved,2026-07-09,
+APR-00242,UC-0090,Data Protection,OWN-0044,Approved,2025-09-22,
+APR-00243,UC-0091,Business Sponsor,OWN-0054,Approved with conditions,2025-06-06,Quarterly monitoring review required
+APR-00244,UC-0091,Data Protection,OWN-0028,Approved,2025-10-07,
+APR-00245,UC-0092,Business Sponsor,OWN-0046,Approved,2026-01-30,
+APR-00246,UC-0092,Data Protection,OWN-0036,Approved with conditions,2026-06-22,Quarterly monitoring review required
+APR-00247,UC-0092,Security,OWN-0005,Approved,2025-08-15,
+APR-00248,UC-0093,Business Sponsor,OWN-0057,Approved,2026-07-17,
+APR-00249,UC-0093,Data Protection,OWN-0030,Approved with conditions,2025-02-07,Quarterly monitoring review required
+APR-00250,UC-0093,Security,OWN-0032,Approved,2025-06-23,
+APR-00251,UC-0094,Business Sponsor,OWN-0023,Approved with conditions,2025-06-01,Quarterly monitoring review required
+APR-00252,UC-0094,Data Protection,OWN-0036,Approved,2026-02-18,
+APR-00253,UC-0094,Security,OWN-0016,Approved,2026-04-11,
+APR-00254,UC-0095,Business Sponsor,OWN-0051,Approved with conditions,2025-04-14,Quarterly monitoring review required
+APR-00255,UC-0095,Data Protection,OWN-0041,Approved,2026-07-13,
+APR-00256,UC-0096,Business Sponsor,OWN-0070,Approved with conditions,2025-10-22,Quarterly monitoring review required
+APR-00257,UC-0096,Data Protection,OWN-0023,Approved,2026-04-22,
+APR-00258,UC-0097,Business Sponsor,OWN-0029,Approved,2025-11-10,
+APR-00259,UC-0097,Data Protection,OWN-0002,Approved,2025-06-15,
+APR-00260,UC-0097,Security,OWN-0040,Approved,2025-05-11,
+APR-00261,UC-0097,AI Governance Board,OWN-0047,Pending,,
+APR-00262,UC-0098,Business Sponsor,OWN-0028,Approved with conditions,2026-04-21,Quarterly monitoring review required
+APR-00263,UC-0098,Data Protection,OWN-0022,Approved,2025-08-18,
+APR-00264,UC-0099,Business Sponsor,OWN-0033,Approved with conditions,2025-07-30,Quarterly monitoring review required
+APR-00265,UC-0099,Data Protection,OWN-0044,Approved,2025-04-14,
+APR-00266,UC-0099,Security,OWN-0044,Approved,2026-06-09,
+APR-00267,UC-0100,Business Sponsor,OWN-0051,Approved,2025-03-21,
+APR-00268,UC-0100,Data Protection,OWN-0063,Approved with conditions,2025-05-07,Quarterly monitoring review required
+APR-00269,UC-0100,Security,OWN-0031,Approved,2026-07-24,
+APR-00270,UC-0101,Business Sponsor,OWN-0034,Approved with conditions,2026-07-04,Quarterly monitoring review required
+APR-00271,UC-0101,Data Protection,OWN-0003,Approved,2026-02-26,
+APR-00272,UC-0101,Security,OWN-0064,Approved,2025-12-15,
+APR-00273,UC-0102,Business Sponsor,OWN-0049,Approved,2026-01-19,
+APR-00274,UC-0102,Data Protection,OWN-0065,Approved,2025-09-04,
+APR-00275,UC-0102,Security,OWN-0039,Approved with conditions,2025-02-23,Quarterly monitoring review required
+APR-00276,UC-0103,Business Sponsor,OWN-0015,Pending,,
+APR-00277,UC-0103,Data Protection,OWN-0062,Approved,2025-06-28,
+APR-00278,UC-0103,Security,OWN-0019,Approved,2025-04-15,
+APR-00279,UC-0104,Business Sponsor,OWN-0011,Approved,2025-07-27,
+APR-00280,UC-0104,Data Protection,OWN-0063,Approved,2025-09-23,
+APR-00281,UC-0104,Security,OWN-0037,Approved with conditions,2025-10-26,Quarterly monitoring review required
+APR-00282,UC-0105,Business Sponsor,OWN-0015,Approved,2026-05-28,
+APR-00283,UC-0105,Data Protection,OWN-0025,Approved,2025-10-25,
+APR-00284,UC-0105,Security,OWN-0009,Approved,2026-05-07,
+APR-00285,UC-0106,Business Sponsor,OWN-0014,Approved,2025-07-14,
+APR-00286,UC-0106,Data Protection,OWN-0035,Approved with conditions,2025-01-26,Quarterly monitoring review required
+APR-00287,UC-0107,Business Sponsor,OWN-0052,Approved,2025-09-05,
+APR-00288,UC-0107,Data Protection,OWN-0020,Approved,2026-07-02,
+APR-00289,UC-0108,Business Sponsor,OWN-0018,Approved with conditions,2025-10-21,Quarterly monitoring review required
+APR-00290,UC-0108,Data Protection,OWN-0034,Approved,2025-07-12,
+APR-00291,UC-0108,Security,OWN-0021,Approved,2026-03-07,
+APR-00292,UC-0108,AI Governance Board,OWN-0024,Approved with conditions,2025-07-03,Quarterly monitoring review required
+APR-00293,UC-0109,Business Sponsor,OWN-0012,Approved with conditions,2026-04-28,Quarterly monitoring review required
+APR-00294,UC-0109,Data Protection,OWN-0026,Approved,2025-09-26,
+APR-00295,UC-0109,Security,OWN-0070,Approved,2025-09-11,
+APR-00296,UC-0110,Business Sponsor,OWN-0021,Approved,2026-04-29,
+APR-00297,UC-0110,Data Protection,OWN-0009,Approved,2025-09-09,
+APR-00298,UC-0110,Security,OWN-0029,Approved,2025-03-29,
+APR-00299,UC-0111,Business Sponsor,OWN-0056,Approved,2026-01-09,
+APR-00300,UC-0111,Data Protection,OWN-0035,Approved with conditions,2025-01-16,Quarterly monitoring review required
+APR-00301,UC-0111,Security,OWN-0058,Approved,2025-09-06,
+APR-00302,UC-0112,Business Sponsor,OWN-0014,Approved,2025-06-23,
+APR-00303,UC-0112,Data Protection,OWN-0042,Approved,2026-01-20,
+APR-00304,UC-0112,Security,OWN-0015,Approved with conditions,2025-04-14,Quarterly monitoring review required
+APR-00305,UC-0113,Business Sponsor,OWN-0022,Approved with conditions,2025-01-04,Quarterly monitoring review required
+APR-00306,UC-0113,Data Protection,OWN-0061,Approved,2026-02-18,
+APR-00307,UC-0113,Security,OWN-0044,Approved,2025-08-26,
+APR-00308,UC-0114,Business Sponsor,OWN-0059,Approved,2026-05-20,
+APR-00309,UC-0114,Data Protection,OWN-0066,Rejected,2025-01-03,
+APR-00310,UC-0114,Security,OWN-0035,Approved with conditions,2025-06-02,Quarterly monitoring review required
+APR-00311,UC-0115,Business Sponsor,OWN-0055,Approved,2026-05-08,
+APR-00312,UC-0115,Data Protection,OWN-0016,Approved,2025-05-08,
+APR-00313,UC-0115,Security,OWN-0043,Approved with conditions,2025-08-19,Quarterly monitoring review required
+APR-00314,UC-0116,Business Sponsor,OWN-0043,Approved,2025-07-20,
+APR-00315,UC-0116,Data Protection,OWN-0069,Approved with conditions,2025-11-12,Quarterly monitoring review required
+APR-00316,UC-0117,Business Sponsor,OWN-0053,Approved,2025-10-09,
+APR-00317,UC-0117,Data Protection,OWN-0018,Approved,2026-06-24,
+APR-00318,UC-0118,Business Sponsor,OWN-0020,Approved,2025-12-09,
+APR-00319,UC-0118,Data Protection,OWN-0023,Approved,2026-01-15,
+APR-00320,UC-0118,Security,OWN-0046,Approved,2026-03-03,
+APR-00321,UC-0119,Business Sponsor,OWN-0064,Pending,,
+APR-00322,UC-0119,Data Protection,OWN-0001,Approved,2026-01-22,
+APR-00323,UC-0119,Security,OWN-0012,Pending,,
+APR-00324,UC-0120,Business Sponsor,OWN-0011,Approved,2025-11-27,
+APR-00325,UC-0120,Data Protection,OWN-0004,Approved,2026-02-13,
+APR-00326,UC-0120,Security,OWN-0055,Approved,2025-04-26,
+APR-00327,UC-0121,Business Sponsor,OWN-0037,Approved,2025-01-22,
+APR-00328,UC-0121,Data Protection,OWN-0029,Approved,2025-10-03,
+APR-00329,UC-0121,Security,OWN-0024,Approved,2026-02-12,
+APR-00330,UC-0122,Business Sponsor,OWN-0008,Approved,2026-02-05,
+APR-00331,UC-0122,Data Protection,OWN-0012,Approved,2025-01-30,
+APR-00332,UC-0122,Security,OWN-0011,Pending,,
+APR-00333,UC-0123,Business Sponsor,OWN-0026,Approved,2026-07-23,
+APR-00334,UC-0123,Data Protection,OWN-0013,Approved,2026-04-03,
+APR-00335,UC-0123,Security,OWN-0011,Approved,2026-02-25,
+APR-00336,UC-0124,Business Sponsor,OWN-0063,Approved,2025-04-30,
+APR-00337,UC-0124,Data Protection,OWN-0038,Approved,2025-05-29,
+APR-00338,UC-0125,Business Sponsor,OWN-0034,Approved,2026-07-13,
+APR-00339,UC-0125,Data Protection,OWN-0017,Approved,2026-05-27,
+APR-00340,UC-0125,Security,OWN-0046,Pending,,
+APR-00341,UC-0125,AI Governance Board,OWN-0042,Rejected,2025-09-13,
+APR-00342,UC-0126,Business Sponsor,OWN-0027,Approved,2026-01-28,
+APR-00343,UC-0126,Data Protection,OWN-0016,Approved,2025-11-21,
+APR-00344,UC-0127,Business Sponsor,OWN-0060,Approved with conditions,2025-04-18,Quarterly monitoring review required
+APR-00345,UC-0127,Data Protection,OWN-0023,Approved,2025-01-16,
+APR-00346,UC-0127,Security,OWN-0006,Approved,2025-07-07,
+APR-00347,UC-0127,AI Governance Board,OWN-0031,Approved with conditions,2025-09-12,Quarterly monitoring review required
+APR-00348,UC-0128,Business Sponsor,OWN-0045,Approved with conditions,2026-04-02,Quarterly monitoring review required
+APR-00349,UC-0128,Data Protection,OWN-0026,Approved,2026-03-05,
+APR-00350,UC-0129,Business Sponsor,OWN-0054,Approved,2025-07-22,
+APR-00351,UC-0129,Data Protection,OWN-0047,Approved,2025-01-02,
+APR-00352,UC-0129,Security,OWN-0034,Approved,2025-03-06,
+APR-00353,UC-0130,Business Sponsor,OWN-0052,Approved,2025-12-06,
+APR-00354,UC-0130,Data Protection,OWN-0017,Approved,2025-05-04,
+APR-00355,UC-0130,Security,OWN-0007,Approved,2026-04-05,
+APR-00356,UC-0131,Business Sponsor,OWN-0004,Approved,2025-07-15,
+APR-00357,UC-0131,Data Protection,OWN-0002,Approved,2025-12-23,
+APR-00358,UC-0131,Security,OWN-0054,Approved,2025-08-12,
+APR-00359,UC-0132,Business Sponsor,OWN-0009,Pending,,
+APR-00360,UC-0132,Data Protection,OWN-0053,Approved,2025-10-13,
+APR-00361,UC-0132,Security,OWN-0066,Rejected,2025-11-19,
+APR-00362,UC-0133,Business Sponsor,OWN-0002,Approved,2025-03-09,
+APR-00363,UC-0133,Data Protection,OWN-0060,Approved,2025-12-03,
+APR-00364,UC-0133,Security,OWN-0008,Approved,2025-11-30,
+APR-00365,UC-0133,AI Governance Board,OWN-0029,Approved with conditions,2025-07-19,Quarterly monitoring review required
+APR-00366,UC-0134,Business Sponsor,OWN-0016,Approved,2025-05-30,
+APR-00367,UC-0134,Data Protection,OWN-0068,Approved with conditions,2025-08-10,Quarterly monitoring review required
+APR-00368,UC-0135,Business Sponsor,OWN-0017,Pending,,
+APR-00369,UC-0135,Data Protection,OWN-0025,Approved with conditions,2026-01-18,Quarterly monitoring review required
+APR-00370,UC-0136,Business Sponsor,OWN-0059,Approved,2025-01-19,
+APR-00371,UC-0136,Data Protection,OWN-0027,Approved,2025-10-10,
+APR-00372,UC-0136,Security,OWN-0018,Approved,2025-04-25,
+APR-00373,UC-0137,Business Sponsor,OWN-0013,Approved with conditions,2025-05-03,Quarterly monitoring review required
+APR-00374,UC-0137,Data Protection,OWN-0027,Approved,2026-03-07,
+APR-00375,UC-0138,Business Sponsor,OWN-0026,Approved with conditions,2026-03-19,Quarterly monitoring review required
+APR-00376,UC-0138,Data Protection,OWN-0017,Approved,2026-01-11,
+APR-00377,UC-0138,Security,OWN-0029,Pending,,
+APR-00378,UC-0139,Business Sponsor,OWN-0028,Approved with conditions,2025-05-04,Quarterly monitoring review required
+APR-00379,UC-0139,Data Protection,OWN-0014,Pending,,
+APR-00380,UC-0139,Security,OWN-0026,Approved,2025-12-15,
+APR-00381,UC-0140,Business Sponsor,OWN-0048,Pending,,
+APR-00382,UC-0140,Data Protection,OWN-0016,Approved,2026-05-09,
+APR-00383,UC-0140,Security,OWN-0067,Approved,2026-04-11,
+APR-00384,UC-0141,Business Sponsor,OWN-0067,Approved,2025-07-09,
+APR-00385,UC-0141,Data Protection,OWN-0043,Approved with conditions,2025-01-24,Quarterly monitoring review required
+APR-00386,UC-0142,Business Sponsor,OWN-0062,Approved,2025-10-19,
+APR-00387,UC-0142,Data Protection,OWN-0054,Approved,2026-01-22,
+APR-00388,UC-0142,Security,OWN-0046,Pending,,
+APR-00389,UC-0143,Business Sponsor,OWN-0037,Approved,2025-03-15,
+APR-00390,UC-0143,Data Protection,OWN-0025,Rejected,2025-03-23,
+APR-00391,UC-0144,Business Sponsor,OWN-0004,Approved,2025-05-25,
+APR-00392,UC-0144,Data Protection,OWN-0032,Approved,2025-01-31,
+APR-00393,UC-0145,Business Sponsor,OWN-0059,Approved,2025-11-08,
+APR-00394,UC-0145,Data Protection,OWN-0016,Approved,2026-04-21,
+APR-00395,UC-0146,Business Sponsor,OWN-0070,Rejected,2026-05-04,
+APR-00396,UC-0146,Data Protection,OWN-0013,Approved,2025-07-31,
+APR-00397,UC-0146,Security,OWN-0067,Approved,2026-01-11,
+APR-00398,UC-0147,Business Sponsor,OWN-0006,Approved,2025-03-16,
+APR-00399,UC-0147,Data Protection,OWN-0004,Approved with conditions,2025-08-20,Quarterly monitoring review required
+APR-00400,UC-0147,Security,OWN-0005,Approved,2025-05-12,
+APR-00401,UC-0148,Business Sponsor,OWN-0037,Approved,2025-01-10,
+APR-00402,UC-0148,Data Protection,OWN-0055,Approved,2025-11-14,
+APR-00403,UC-0148,Security,OWN-0033,Pending,,
+APR-00404,UC-0148,AI Governance Board,OWN-0053,Approved,2025-04-25,
+APR-00405,UC-0149,Business Sponsor,OWN-0028,Pending,,
+APR-00406,UC-0149,Data Protection,OWN-0030,Approved,2025-01-31,
+APR-00407,UC-0150,Business Sponsor,OWN-0003,Approved,2025-02-10,
+APR-00408,UC-0150,Data Protection,OWN-0043,Rejected,2025-08-26,
+APR-00409,UC-0151,Business Sponsor,OWN-0013,Approved,2025-03-31,
+APR-00410,UC-0151,Data Protection,OWN-0025,Approved,2025-12-15,
+APR-00411,UC-0151,Security,OWN-0049,Approved with conditions,2025-03-19,Quarterly monitoring review required
+APR-00412,UC-0152,Business Sponsor,OWN-0066,Approved,2026-07-24,
+APR-00413,UC-0152,Data Protection,OWN-0053,Approved,2025-02-07,
+APR-00414,UC-0153,Business Sponsor,OWN-0035,Approved,2026-02-02,
+APR-00415,UC-0153,Data Protection,OWN-0017,Approved,2026-04-02,
+APR-00416,UC-0153,Security,OWN-0008,Approved with conditions,2025-06-18,Quarterly monitoring review required
+APR-00417,UC-0154,Business Sponsor,OWN-0056,Approved,2026-06-05,
+APR-00418,UC-0154,Data Protection,OWN-0027,Approved,2025-10-02,
+APR-00419,UC-0155,Business Sponsor,OWN-0008,Approved,2026-06-14,
+APR-00420,UC-0155,Data Protection,OWN-0015,Approved with conditions,2025-11-22,Quarterly monitoring review required
+APR-00421,UC-0156,Business Sponsor,OWN-0068,Approved,2025-10-15,
+APR-00422,UC-0156,Data Protection,OWN-0035,Approved,2025-03-05,
+APR-00423,UC-0156,Security,OWN-0029,Approved,2025-10-26,
+APR-00424,UC-0157,Business Sponsor,OWN-0053,Approved with conditions,2026-07-13,Quarterly monitoring review required
+APR-00425,UC-0157,Data Protection,OWN-0067,Approved,2025-10-18,
+APR-00426,UC-0158,Business Sponsor,OWN-0037,Approved,2026-06-12,
+APR-00427,UC-0158,Data Protection,OWN-0019,Approved,2025-06-17,
+APR-00428,UC-0158,Security,OWN-0023,Pending,,
+APR-00429,UC-0158,AI Governance Board,OWN-0061,Approved with conditions,2026-02-23,Quarterly monitoring review required
+APR-00430,UC-0159,Business Sponsor,OWN-0070,Approved,2025-12-29,
+APR-00431,UC-0159,Data Protection,OWN-0067,Approved,2025-09-14,
+APR-00432,UC-0159,Security,OWN-0049,Approved,2026-03-01,
+APR-00433,UC-0160,Business Sponsor,OWN-0052,Approved,2025-12-29,
+APR-00434,UC-0160,Data Protection,OWN-0023,Approved,2025-04-12,
+APR-00435,UC-0161,Business Sponsor,OWN-0046,Pending,,
+APR-00436,UC-0161,Data Protection,OWN-0064,Approved,2026-05-24,
+APR-00437,UC-0162,Business Sponsor,OWN-0006,Approved,2026-03-29,
+APR-00438,UC-0162,Data Protection,OWN-0061,Approved with conditions,2026-01-05,Quarterly monitoring review required
+APR-00439,UC-0163,Business Sponsor,OWN-0035,Approved with conditions,2025-03-16,Quarterly monitoring review required
+APR-00440,UC-0163,Data Protection,OWN-0044,Approved,2025-06-21,
+APR-00441,UC-0164,Business Sponsor,OWN-0001,Rejected,2026-07-06,
+APR-00442,UC-0164,Data Protection,OWN-0048,Approved,2025-12-27,
+APR-00443,UC-0165,Business Sponsor,OWN-0049,Approved,2026-06-15,
+APR-00444,UC-0165,Data Protection,OWN-0002,Rejected,2026-03-23,
+APR-00445,UC-0166,Business Sponsor,OWN-0063,Approved with conditions,2026-03-29,Quarterly monitoring review required
+APR-00446,UC-0166,Data Protection,OWN-0017,Approved,2025-08-28,
+APR-00447,UC-0167,Business Sponsor,OWN-0016,Approved,2026-01-03,
+APR-00448,UC-0167,Data Protection,OWN-0014,Approved,2025-06-30,
+APR-00449,UC-0167,Security,OWN-0033,Rejected,2025-06-26,
+APR-00450,UC-0167,AI Governance Board,OWN-0007,Approved,2025-09-27,
+APR-00451,UC-0168,Business Sponsor,OWN-0062,Approved with conditions,2025-12-15,Quarterly monitoring review required
+APR-00452,UC-0168,Data Protection,OWN-0053,Approved,2026-02-27,
+APR-00453,UC-0169,Business Sponsor,OWN-0056,Approved,2026-04-19,
+APR-00454,UC-0169,Data Protection,OWN-0018,Approved,2026-03-13,
+APR-00455,UC-0169,Security,OWN-0020,Approved,2026-06-08,
+APR-00456,UC-0170,Business Sponsor,OWN-0027,Approved,2026-06-03,
+APR-00457,UC-0170,Data Protection,OWN-0026,Approved,2026-03-13,
+APR-00458,UC-0171,Business Sponsor,OWN-0046,Pending,,
+APR-00459,UC-0171,Data Protection,OWN-0035,Approved,2026-01-19,
+APR-00460,UC-0172,Business Sponsor,OWN-0030,Approved with conditions,2025-02-24,Quarterly monitoring review required
+APR-00461,UC-0172,Data Protection,OWN-0037,Pending,,
+APR-00462,UC-0172,Security,OWN-0002,Approved,2026-05-07,
+APR-00463,UC-0173,Business Sponsor,OWN-0043,Approved,2025-09-16,
+APR-00464,UC-0173,Data Protection,OWN-0051,Pending,,
+APR-00465,UC-0174,Business Sponsor,OWN-0023,Approved with conditions,2025-12-02,Quarterly monitoring review required
+APR-00466,UC-0174,Data Protection,OWN-0060,Pending,,
+APR-00467,UC-0175,Business Sponsor,OWN-0060,Approved,2025-12-23,
+APR-00468,UC-0175,Data Protection,OWN-0034,Approved,2025-12-23,
+APR-00469,UC-0176,Business Sponsor,OWN-0016,Approved,2025-03-24,
+APR-00470,UC-0176,Data Protection,OWN-0041,Approved with conditions,2025-10-07,Quarterly monitoring review required
+APR-00471,UC-0177,Business Sponsor,OWN-0047,Approved,2026-02-28,
+APR-00472,UC-0177,Data Protection,OWN-0047,Approved,2025-10-03,
+APR-00473,UC-0178,Business Sponsor,OWN-0022,Approved with conditions,2026-06-28,Quarterly monitoring review required
+APR-00474,UC-0178,Data Protection,OWN-0010,Approved with conditions,2025-09-02,Quarterly monitoring review required
+APR-00475,UC-0178,Security,OWN-0046,Pending,,
+APR-00476,UC-0179,Business Sponsor,OWN-0062,Approved,2026-05-18,
+APR-00477,UC-0179,Data Protection,OWN-0012,Approved,2026-03-29,
+APR-00478,UC-0180,Business Sponsor,OWN-0040,Approved,2026-06-28,
+APR-00479,UC-0180,Data Protection,OWN-0002,Approved,2025-11-17,
+APR-00480,UC-0180,Security,OWN-0015,Pending,,
+APR-00481,UC-0181,Business Sponsor,OWN-0008,Approved,2025-06-07,
+APR-00482,UC-0181,Data Protection,OWN-0001,Pending,,
+APR-00483,UC-0182,Business Sponsor,OWN-0066,Approved with conditions,2025-09-18,Quarterly monitoring review required
+APR-00484,UC-0182,Data Protection,OWN-0019,Pending,,
+APR-00485,UC-0182,Security,OWN-0033,Approved,2025-10-22,
+APR-00486,UC-0183,Business Sponsor,OWN-0063,Approved,2025-03-31,
+APR-00487,UC-0183,Data Protection,OWN-0021,Approved with conditions,2025-02-13,Quarterly monitoring review required
+APR-00488,UC-0184,Business Sponsor,OWN-0044,Approved,2025-05-10,
+APR-00489,UC-0184,Data Protection,OWN-0060,Approved,2026-04-03,
+APR-00490,UC-0185,Business Sponsor,OWN-0046,Approved,2025-01-02,
+APR-00491,UC-0185,Data Protection,OWN-0022,Approved,2025-10-03,
+APR-00492,UC-0186,Business Sponsor,OWN-0058,Approved with conditions,2025-07-01,Quarterly monitoring review required
+APR-00493,UC-0186,Data Protection,OWN-0024,Approved,2025-12-13,
+APR-00494,UC-0186,Security,OWN-0014,Approved,2026-03-22,
+APR-00495,UC-0187,Business Sponsor,OWN-0028,Approved,2025-12-10,
+APR-00496,UC-0187,Data Protection,OWN-0041,Rejected,2025-06-25,
+APR-00497,UC-0187,Security,OWN-0042,Approved,2026-07-11,
+APR-00498,UC-0188,Business Sponsor,OWN-0064,Approved,2026-01-20,
+APR-00499,UC-0188,Data Protection,OWN-0033,Approved,2025-09-19,
+APR-00500,UC-0188,Security,OWN-0014,Approved with conditions,2025-02-10,Quarterly monitoring review required
+APR-00501,UC-0189,Business Sponsor,OWN-0032,Approved,2026-03-19,
+APR-00502,UC-0189,Data Protection,OWN-0023,Approved,2025-08-27,
+APR-00503,UC-0190,Business Sponsor,OWN-0001,Rejected,2025-08-01,
+APR-00504,UC-0190,Data Protection,OWN-0009,Pending,,
+APR-00505,UC-0191,Business Sponsor,OWN-0001,Approved with conditions,2026-03-08,Quarterly monitoring review required
+APR-00506,UC-0191,Data Protection,OWN-0007,Approved,2026-01-12,
+APR-00507,UC-0191,Security,OWN-0044,Pending,,
+APR-00508,UC-0192,Business Sponsor,OWN-0006,Approved with conditions,2026-02-04,Quarterly monitoring review required
+APR-00509,UC-0192,Data Protection,OWN-0035,Approved,2025-11-02,
+APR-00510,UC-0193,Business Sponsor,OWN-0065,Approved,2026-02-26,
+APR-00511,UC-0193,Data Protection,OWN-0018,Pending,,
+APR-00512,UC-0194,Business Sponsor,OWN-0030,Approved,2026-04-01,
+APR-00513,UC-0194,Data Protection,OWN-0014,Approved,2025-09-15,
+APR-00514,UC-0195,Business Sponsor,OWN-0061,Pending,,
+APR-00515,UC-0195,Data Protection,OWN-0012,Approved with conditions,2025-10-30,Quarterly monitoring review required
+APR-00516,UC-0196,Business Sponsor,OWN-0027,Approved,2025-12-06,
+APR-00517,UC-0196,Data Protection,OWN-0032,Approved with conditions,2026-01-02,Quarterly monitoring review required
+APR-00518,UC-0197,Business Sponsor,OWN-0040,Approved,2025-11-03,
+APR-00519,UC-0197,Data Protection,OWN-0067,Approved,2026-03-04,
+APR-00520,UC-0198,Business Sponsor,OWN-0024,Approved,2026-07-03,
+APR-00521,UC-0198,Data Protection,OWN-0006,Approved,2025-01-21,
+APR-00522,UC-0199,Business Sponsor,OWN-0030,Approved,2026-04-13,
+APR-00523,UC-0199,Data Protection,OWN-0068,Approved,2026-06-29,
+APR-00524,UC-0200,Business Sponsor,OWN-0065,Approved,2025-10-08,
+APR-00525,UC-0200,Data Protection,OWN-0004,Approved,2026-05-24,
+APR-00526,UC-0200,Security,OWN-0038,Approved with conditions,2025-08-19,Quarterly monitoring review required
+APR-00527,UC-0201,Business Sponsor,OWN-0009,Approved,2026-03-10,
+APR-00528,UC-0201,Data Protection,OWN-0027,Approved with conditions,2026-06-26,Quarterly monitoring review required
+APR-00529,UC-0201,Security,OWN-0045,Approved,2026-01-09,
+APR-00530,UC-0201,AI Governance Board,OWN-0023,Approved,2026-01-24,
+APR-00531,UC-0202,Business Sponsor,OWN-0010,Approved,2025-02-03,
+APR-00532,UC-0202,Data Protection,OWN-0054,Approved,2026-03-10,
+APR-00533,UC-0203,Business Sponsor,OWN-0041,Approved,2025-02-18,
+APR-00534,UC-0203,Data Protection,OWN-0034,Approved with conditions,2025-11-20,Quarterly monitoring review required
+APR-00535,UC-0203,Security,OWN-0060,Approved,2025-05-15,
+APR-00536,UC-0204,Business Sponsor,OWN-0006,Approved,2025-07-24,
+APR-00537,UC-0204,Data Protection,OWN-0003,Approved with conditions,2025-05-23,Quarterly monitoring review required
+APR-00538,UC-0204,Security,OWN-0061,Approved,2025-03-04,
+APR-00539,UC-0205,Business Sponsor,OWN-0002,Approved,2026-04-03,
+APR-00540,UC-0205,Data Protection,OWN-0040,Approved,2025-03-21,
+APR-00541,UC-0205,Security,OWN-0069,Approved with conditions,2025-08-02,Quarterly monitoring review required
+APR-00542,UC-0205,AI Governance Board,OWN-0011,Approved,2026-03-16,
+APR-00543,UC-0233,Business Sponsor,OWN-0040,Approved,2025-05-25,
+APR-00544,UC-0233,Data Protection,OWN-0066,Approved,2025-09-21,
+APR-00545,UC-0233,Security,OWN-0053,Approved with conditions,2026-05-25,Quarterly monitoring review required
+APR-00546,UC-0234,Business Sponsor,OWN-0005,Pending,,
+APR-00547,UC-0234,Data Protection,OWN-0066,Approved with conditions,2025-01-28,Quarterly monitoring review required
+APR-00548,UC-0234,Security,OWN-0040,Pending,,
+APR-00549,UC-0234,AI Governance Board,OWN-0002,Approved,2026-05-14,
+APR-00550,UC-0235,Business Sponsor,OWN-0066,Approved,2025-06-25,
+APR-00551,UC-0235,Data Protection,OWN-0002,Approved,2025-05-03,
+APR-00552,UC-0235,Security,OWN-0053,Approved,2025-12-19,
+APR-00553,UC-0236,Business Sponsor,OWN-0057,Approved,2026-05-01,
+APR-00554,UC-0236,Data Protection,OWN-0031,Approved,2026-05-05,
+APR-00555,UC-0236,Security,OWN-0038,Approved,2025-05-08,
+APR-00556,UC-0237,Business Sponsor,OWN-0035,Approved,2025-11-19,
+APR-00557,UC-0237,Data Protection,OWN-0007,Approved,2025-03-13,
+APR-00558,UC-0237,Security,OWN-0006,Approved,2026-06-30,
+APR-00559,UC-0238,Business Sponsor,OWN-0032,Pending,,
+APR-00560,UC-0238,Data Protection,OWN-0021,Approved,2025-06-10,
+APR-00561,UC-0238,Security,OWN-0023,Approved,2025-07-26,
+APR-00562,UC-0239,Business Sponsor,OWN-0068,Approved with conditions,2026-01-21,Quarterly monitoring review required
+APR-00563,UC-0239,Data Protection,OWN-0025,Approved,2025-05-08,
+APR-00564,UC-0239,Security,OWN-0042,Rejected,2025-05-15,
+APR-00565,UC-0240,Business Sponsor,OWN-0019,Approved,2026-02-13,
+APR-00566,UC-0240,Data Protection,OWN-0026,Approved,2025-09-30,
+APR-00567,UC-0240,Security,OWN-0053,Pending,,
+APR-00568,UC-0241,Business Sponsor,OWN-0049,Approved,2026-02-10,
+APR-00569,UC-0241,Data Protection,OWN-0036,Approved,2025-06-26,
+APR-00570,UC-0241,Security,OWN-0015,Approved,2025-05-12,
+APR-00571,UC-0242,Business Sponsor,OWN-0010,Approved,2025-05-31,
+APR-00572,UC-0242,Data Protection,OWN-0003,Approved,2025-10-24,
+APR-00573,UC-0242,Security,OWN-0007,Approved,2026-05-17,
+APR-00574,UC-0243,Business Sponsor,OWN-0064,Approved,2025-12-16,
+APR-00575,UC-0243,Data Protection,OWN-0064,Rejected,2025-11-30,
+APR-00576,UC-0244,Business Sponsor,OWN-0044,Approved,2025-05-20,
+APR-00577,UC-0244,Data Protection,OWN-0002,Approved,2025-09-07,
+APR-00578,UC-0244,Security,OWN-0015,Approved,2026-03-22,
+APR-00579,UC-0245,Business Sponsor,OWN-0068,Approved,2026-07-03,
+APR-00580,UC-0245,Data Protection,OWN-0012,Approved,2025-12-24,
+APR-00581,UC-0245,Security,OWN-0054,Approved,2025-09-26,
+APR-00582,UC-0246,Business Sponsor,OWN-0014,Approved with conditions,2025-04-16,Quarterly monitoring review required
+APR-00583,UC-0246,Data Protection,OWN-0068,Approved,2025-03-25,
+APR-00584,UC-0246,Security,OWN-0021,Approved with conditions,2026-02-12,Quarterly monitoring review required
+APR-00585,UC-0247,Business Sponsor,OWN-0015,Approved with conditions,2025-10-03,Quarterly monitoring review required
+APR-00586,UC-0247,Data Protection,OWN-0041,Approved,2025-11-14,
+APR-00587,UC-0247,Security,OWN-0014,Pending,,
+APR-00588,UC-0248,Business Sponsor,OWN-0056,Approved,2026-03-08,
+APR-00589,UC-0248,Data Protection,OWN-0051,Approved,2025-06-09,
+APR-00590,UC-0248,Security,OWN-0060,Approved,2025-09-15,
+APR-00591,UC-0249,Business Sponsor,OWN-0067,Approved,2025-05-09,
+APR-00592,UC-0249,Data Protection,OWN-0069,Approved,2025-06-02,
+APR-00593,UC-0249,Security,OWN-0044,Approved with conditions,2026-04-20,Quarterly monitoring review required
+APR-00594,UC-0250,Business Sponsor,OWN-0045,Approved,2025-08-16,
+APR-00595,UC-0250,Data Protection,OWN-0066,Approved,2025-12-01,
+APR-00596,UC-0251,Business Sponsor,OWN-0062,Approved,2025-12-29,
+APR-00597,UC-0251,Data Protection,OWN-0031,Approved with conditions,2026-07-01,Quarterly monitoring review required
+APR-00598,UC-0252,Business Sponsor,OWN-0064,Pending,,
+APR-00599,UC-0252,Data Protection,OWN-0044,Approved,2025-12-11,
+APR-00600,UC-0252,Security,OWN-0046,Approved,2025-02-23,
+APR-00601,UC-0253,Business Sponsor,OWN-0028,Approved,2026-06-07,
+APR-00602,UC-0253,Data Protection,OWN-0054,Approved,2026-03-11,
+APR-00603,UC-0253,Security,OWN-0024,Approved,2025-08-20,
+APR-00604,UC-0254,Business Sponsor,OWN-0054,Approved,2025-05-30,
+APR-00605,UC-0254,Data Protection,OWN-0059,Pending,,
+APR-00606,UC-0255,Business Sponsor,OWN-0048,Approved with conditions,2025-01-06,Quarterly monitoring review required
+APR-00607,UC-0255,Data Protection,OWN-0066,Approved,2025-01-08,
+APR-00608,UC-0255,Security,OWN-0013,Approved,2025-03-14,
+APR-00609,UC-0256,Business Sponsor,OWN-0068,Approved,2025-01-23,
+APR-00610,UC-0256,Data Protection,OWN-0028,Approved,2025-03-28,
+APR-00611,UC-0257,Business Sponsor,OWN-0004,Approved,2025-02-25,
+APR-00612,UC-0257,Data Protection,OWN-0010,Approved,2026-07-10,
+APR-00613,UC-0258,Business Sponsor,OWN-0002,Rejected,2026-07-19,
+APR-00614,UC-0258,Data Protection,OWN-0051,Approved with conditions,2025-01-09,Quarterly monitoring review required
+APR-00615,UC-0259,Business Sponsor,OWN-0054,Approved,2025-12-09,
+APR-00616,UC-0259,Data Protection,OWN-0017,Pending,,
+APR-00617,UC-0260,Business Sponsor,OWN-0055,Approved with conditions,2025-08-03,Quarterly monitoring review required
+APR-00618,UC-0260,Data Protection,OWN-0026,Approved,2025-04-04,
+APR-00619,UC-0262,Business Sponsor,OWN-0031,Approved,2026-01-30,
+APR-00620,UC-0262,Data Protection,OWN-0012,Approved,2026-07-08,
+APR-00621,UC-0263,Business Sponsor,OWN-0058,Approved,2025-01-13,
+APR-00622,UC-0263,Data Protection,OWN-0035,Approved,2026-01-21,
+APR-00623,UC-0263,Security,OWN-0066,Approved,2026-06-14,
+APR-00624,UC-0264,Business Sponsor,OWN-0016,Approved with conditions,2025-02-25,Quarterly monitoring review required
+APR-00625,UC-0264,Data Protection,OWN-0043,Pending,,

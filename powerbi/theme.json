@@ -1,0 +1,42 @@
+{
+  "name": "AI Governance Register — Indigo Slate",
+  "dataColors": [
+    "#6E4AA6",
+    "#46587A",
+    "#B8902F",
+    "#9E3B3A",
+    "#3F7D58",
+    "#8B6FD6",
+    "#2E1F52",
+    "#C9B8E3"
+  ],
+  "background": "#F5F3FA",
+  "foreground": "#241B3A",
+  "tableAccent": "#6E4AA6",
+  "good": "#3F7D58",
+  "neutral": "#B8902F",
+  "bad": "#9E3B3A",
+  "maximum": "#6E4AA6",
+  "center": "#B8902F",
+  "minimum": "#F5F3FA",
+  "null": "#C9B8E3",
+  "textClasses": {
+    "callout": { "fontSize": 28, "color": "#241B3A" },
+    "title": { "fontSize": 17, "color": "#241B3A", "fontFace": "DejaVu Sans" },
+    "label": { "fontSize": 12, "color": "#6E6480" }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F5F3FA" } } }]
+      }
+    },
+    "card": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E1DCEA" } } }]
+      }
+    }
+  },
+  "notes": "Deep indigo/violet navigation with slate-blue and muted-gold accents, a brick-red critical colour and a sage-green healthy/positive colour — chosen to read as policy and control-register serious rather than borrowing the teal/amber palettes used on sibling credit, healthcare and retail projects in this portfolio."
+}

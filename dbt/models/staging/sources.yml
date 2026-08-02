@@ -1,0 +1,20 @@
+version: 2
+sources:
+  - name: raw
+    schema: bronze
+    tables:
+      - name: ai_use_cases
+      - name: ai_systems
+      - name: control_assessments
+      - name: review_schedule
+models:
+  - name: stg_use_cases
+    columns:
+      - name: use_case_id
+        tests: [not_null, unique]
+      - name: system_id
+        tests: [not_null]
+  - name: stg_ai_systems
+    columns:
+      - name: system_id
+        tests: [not_null, unique]

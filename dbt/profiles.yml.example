@@ -1,0 +1,7 @@
+governance_register:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/processed/governance_register.duckdb
+      threads: 4

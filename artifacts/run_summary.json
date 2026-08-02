@@ -1,0 +1,202 @@
+{
+  "run": {
+    "use_cases": 260,
+    "seed": 42
+  },
+  "kpis": {
+    "inventory_coverage_pct": 100.0,
+    "total_ai_systems": 55,
+    "total_use_cases": 263,
+    "risk_tier_distribution": {
+      "High": 134,
+      "Medium": 105,
+      "Critical": 24
+    },
+    "unmanaged_ai_systems_count": 5,
+    "unmanaged_use_cases_count": 27,
+    "ownership_assigned_pct": 84.0,
+    "overdue_reviews_pct": 41.8,
+    "documentation_complete_pct": 48.7,
+    "fully_compliant_pct": 31.2,
+    "open_incidents": 19,
+    "critical_open_incidents": 3,
+    "baseline_and_target": {
+      "inventory_coverage_pct": {
+        "baseline": 61,
+        "target": 100
+      },
+      "assessment_prep_hours_avg": {
+        "baseline": 18,
+        "target": 9
+      },
+      "high_risk_identification_days_avg": {
+        "baseline": 34,
+        "target": 5
+      },
+      "ownership_assigned_pct": {
+        "baseline": 74,
+        "target": 100
+      },
+      "overdue_reviews_pct": {
+        "baseline": 37,
+        "target": 8
+      },
+      "control_gap_rate_pct": {
+        "baseline": 42,
+        "target": 12
+      },
+      "unmanaged_ai_systems_count": {
+        "baseline": 19,
+        "target": 2
+      }
+    }
+  },
+  "classifier_evaluation": {
+    "n_labelled": 91,
+    "accuracy": 0.868,
+    "within_one_tier_rate": 1.0,
+    "confusion_matrix": {
+      "Low": {
+        "Low": 0,
+        "Medium": 0,
+        "High": 0,
+        "Critical": 0
+      },
+      "Medium": {
+        "Low": 1,
+        "Medium": 40,
+        "High": 3,
+        "Critical": 0
+      },
+      "High": {
+        "Low": 0,
+        "Medium": 6,
+        "High": 37,
+        "Critical": 0
+      },
+      "Critical": {
+        "Low": 0,
+        "Medium": 0,
+        "High": 2,
+        "Critical": 2
+      }
+    },
+    "per_tier": {
+      "Low": {
+        "support": 1,
+        "precision": null,
+        "recall": 0.0
+      },
+      "Medium": {
+        "support": 46,
+        "precision": 0.909,
+        "recall": 0.87
+      },
+      "High": {
+        "support": 42,
+        "precision": 0.86,
+        "recall": 0.881
+      },
+      "Critical": {
+        "support": 2,
+        "precision": 0.5,
+        "recall": 1.0
+      }
+    }
+  },
+  "documentation_gap_summary": {
+    "use_cases_assessed": 263,
+    "documentation_complete_pct": 48.7,
+    "by_tier": {
+      "Critical": 29.2,
+      "High": 38.1,
+      "Medium": 66.7
+    },
+    "total_missing_documents": 521
+  },
+  "review_summary": {
+    "overdue_pct": 41.8,
+    "unscheduled_count": 31,
+    "critically_overdue_count": 43,
+    "by_tier_overdue_pct": {
+      "Critical": 41.7,
+      "High": 40.3,
+      "Medium": 43.8
+    }
+  },
+  "compliance_summary": {
+    "fully_compliant_pct": 31.2,
+    "by_tier_compliance_pct": {
+      "Critical": 44.4,
+      "High": 58.7,
+      "Medium": 74.6
+    },
+    "missing_approval_stage_count": 98
+  },
+  "access_control_summary": {
+    "sensitive_access_pairs": 71,
+    "compliant_pct": 28.2,
+    "non_compliant_use_cases": [
+      "UC-0004",
+      "UC-0013",
+      "UC-0014",
+      "UC-0017",
+      "UC-0032",
+      "UC-0039",
+      "UC-0042",
+      "UC-0045",
+      "UC-0046",
+      "UC-0051",
+      "UC-0053",
+      "UC-0054",
+      "UC-0063",
+      "UC-0064",
+      "UC-0068",
+      "UC-0073",
+      "UC-0077",
+      "UC-0090",
+      "UC-0093",
+      "UC-0107",
+      "UC-0110",
+      "UC-0117",
+      "UC-0123",
+      "UC-0125",
+      "UC-0141",
+      "UC-0145",
+      "UC-0150",
+      "UC-0157",
+      "UC-0159",
+      "UC-0164",
+      "UC-0169",
+      "UC-0191",
+      "UC-0199",
+      "UC-0201",
+      "UC-0206",
+      "UC-0207",
+      "UC-0208",
+      "UC-0210",
+      "UC-0211",
+      "UC-0213",
+      "UC-0214",
+      "UC-0216",
+      "UC-0218",
+      "UC-0229",
+      "UC-0232",
+      "UC-0245",
+      "UC-0247",
+      "UC-0257",
+      "UC-0260"
+    ]
+  },
+  "data_quality_overall_pass_rate": 0.9693,
+  "narrative": [
+    "The register now covers 55 AI systems supporting 263 use cases across the enterprise, a 100% inventory coverage outcome versus a 61% baseline before this register existed.",
+    "24 use cases classify as Critical risk and 134 as High risk; these 158 use cases carry the AI Governance Board's and Divisional AI Risk Committee's approval requirement respectively.",
+    "5 systems remain in a Shadow / Unmanaged state, discovered outside the formal intake process. Bringing these under management is the fastest lever for reducing unmanaged AI use.",
+    "Ownership is assigned on 84.0% of use cases, against a 100% target.",
+    "41.8% of use cases are overdue or unscheduled for review, against a 8% target ceiling.",
+    "Required documentation is complete on 48.7% of assessed use cases, and 31.2% are fully compliant against the combined documentation, approval and human-oversight checklist.",
+    "19 AI-related incidents are currently open, of which 3 are Critical severity and inside their SLA escalation window."
+  ],
+  "alerts_raised": 121
+}

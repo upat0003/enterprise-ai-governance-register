@@ -1,0 +1,21 @@
+control_id,control_name,category,description,applicable_tiers
+CTL-01,Documented model card completed,Model Risk,"Standard fields covering purpose, data, performance, limitations and owner.",Low;Medium;High;Critical
+CTL-02,Data card / data lineage documented,Data Governance,"Source, classification, consent basis and retention documented for all training/inference data.",Medium;High;Critical
+CTL-03,Privacy impact assessment completed,Privacy,PIA/DPIA completed for any use of personal or special-category data.,Medium;High;Critical
+CTL-04,Security assessment completed,Security,"Access controls, encryption and vendor security posture assessed.",Medium;High;Critical
+CTL-05,Fairness / bias assessment completed,Responsible AI,Outcome parity checked across relevant monitored segments.,High;Critical
+CTL-06,Human-in-the-loop oversight defined,Human Oversight,A named human checkpoint exists before an adverse or high-impact action is taken.,Medium;High;Critical
+CTL-07,Override / escalation path documented,Human Oversight,Front-line staff have a documented path to challenge or override a system output.,Low;Medium;High;Critical
+CTL-08,Explainability method available to reviewers,Responsible AI,Reason codes or feature attribution available for any adverse decision.,High;Critical
+CTL-09,Vendor AI risk assessment completed,Vendor Management,"Vendor security, sub-processor and contractual AI clauses reviewed.",Medium;High;Critical
+CTL-10,Monitoring thresholds and alerting configured,Monitoring,"Drift, accuracy and availability thresholds defined with an accountable owner.",Medium;High;Critical
+CTL-11,Incident response runbook defined,Monitoring,"Defined severity levels, SLAs and escalation contacts for AI-related incidents.",Medium;High;Critical
+CTL-12,Retraining / reassessment criteria documented,Model Risk,"Clear trigger conditions for retraining, recalibration or retirement.",High;Critical
+CTL-13,Prohibited-use statement documented,Responsible AI,Explicit statement of use cases the system must not be applied to.,High;Critical
+CTL-14,Data minimisation reviewed,Privacy,Only the data necessary for the stated purpose is collected or accessed.,Medium;High;Critical
+CTL-15,Business sponsor approval on file,Governance Process,Named accountable business sponsor has signed off on the use case.,Low;Medium;High;Critical
+CTL-16,AI Governance Board approval on file,Governance Process,Board-level approval recorded for the highest-risk use cases.,Critical
+CTL-17,Retention and disposal schedule applied,Data Governance,Retention period defined and enforced for inference inputs and outputs.,Medium;High;Critical
+CTL-18,Access control matrix current,Security,Role-based access to the system and its data is documented and reviewed.,Low;Medium;High;Critical
+CTL-19,Output review / spot-check sampling in place,Human Oversight,A sampling regime checks generative or automated outputs for quality and safety.,Medium;High;Critical
+CTL-20,Foundation model provenance recorded,Vendor Management,"Underlying foundation model, version and provider recorded for generative systems.",Medium;High;Critical

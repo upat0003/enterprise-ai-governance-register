@@ -1,0 +1,122 @@
+alert_type,use_case_id,severity,message
+Review due soon,UC-0018,Info,Review due within 14 days for UC-0018 (risk tier Critical).
+Review due soon,UC-0034,Info,Review due within 14 days for UC-0034 (risk tier High).
+Review due soon,UC-0057,Info,Review due within 14 days for UC-0057 (risk tier High).
+Review due soon,UC-0081,Info,Review due within 14 days for UC-0081 (risk tier High).
+Review due soon,UC-0082,Info,Review due within 14 days for UC-0082 (risk tier High).
+Review due soon,UC-0115,Info,Review due within 14 days for UC-0115 (risk tier High).
+Review due soon,UC-0125,Info,Review due within 14 days for UC-0125 (risk tier Critical).
+Review due soon,UC-0133,Info,Review due within 14 days for UC-0133 (risk tier Critical).
+Review due soon,UC-0253,Info,Review due within 14 days for UC-0253 (risk tier High).
+Review overdue,UC-0005,Critical,Critically overdue review for UC-0005 (risk tier Medium).
+Review overdue,UC-0006,Critical,Critically overdue review for UC-0006 (risk tier High).
+Review overdue,UC-0007,High,Unscheduled review for UC-0007 (risk tier Medium).
+Review overdue,UC-0008,High,Overdue review for UC-0008 (risk tier High).
+Review overdue,UC-0010,High,Overdue review for UC-0010 (risk tier Critical).
+Review overdue,UC-0014,Critical,Critically overdue review for UC-0014 (risk tier High).
+Review overdue,UC-0015,Critical,Critically overdue review for UC-0015 (risk tier Medium).
+Review overdue,UC-0016,High,Overdue review for UC-0016 (risk tier Medium).
+Review overdue,UC-0021,High,Overdue review for UC-0021 (risk tier High).
+Review overdue,UC-0025,High,Unscheduled review for UC-0025 (risk tier High).
+Review overdue,UC-0028,Critical,Critically overdue review for UC-0028 (risk tier Medium).
+Review overdue,UC-0029,Critical,Critically overdue review for UC-0029 (risk tier High).
+Review overdue,UC-0031,Critical,Critically overdue review for UC-0031 (risk tier High).
+Review overdue,UC-0032,Critical,Critically overdue review for UC-0032 (risk tier Medium).
+Review overdue,UC-0037,High,Overdue review for UC-0037 (risk tier High).
+Review overdue,UC-0039,Critical,Critically overdue review for UC-0039 (risk tier Medium).
+Review overdue,UC-0041,High,Overdue review for UC-0041 (risk tier High).
+Review overdue,UC-0044,High,Overdue review for UC-0044 (risk tier Medium).
+Review overdue,UC-0047,High,Overdue review for UC-0047 (risk tier High).
+Review overdue,UC-0048,Critical,Critically overdue review for UC-0048 (risk tier High).
+Review overdue,UC-0050,Critical,Critically overdue review for UC-0050 (risk tier Critical).
+Review overdue,UC-0053,High,Overdue review for UC-0053 (risk tier High).
+Review overdue,UC-0054,Critical,Critically overdue review for UC-0054 (risk tier High).
+Review overdue,UC-0056,High,Overdue review for UC-0056 (risk tier Medium).
+Review overdue,UC-0060,High,Overdue review for UC-0060 (risk tier Medium).
+Review overdue,UC-0061,Critical,Critically overdue review for UC-0061 (risk tier High).
+Review overdue,UC-0063,Critical,Critically overdue review for UC-0063 (risk tier High).
+Review overdue,UC-0064,High,Overdue review for UC-0064 (risk tier Medium).
+Review overdue,UC-0070,High,Overdue review for UC-0070 (risk tier High).
+Review overdue,UC-0071,Critical,Critically overdue review for UC-0071 (risk tier Medium).
+Review overdue,UC-0075,High,Overdue review for UC-0075 (risk tier High).
+Review overdue,UC-0077,Critical,Critically overdue review for UC-0077 (risk tier High).
+Review overdue,UC-0080,Critical,Critically overdue review for UC-0080 (risk tier Medium).
+Review overdue,UC-0084,Critical,Critically overdue review for UC-0084 (risk tier High).
+Review overdue,UC-0085,High,Overdue review for UC-0085 (risk tier Medium).
+Review overdue,UC-0086,High,Overdue review for UC-0086 (risk tier Medium).
+Review overdue,UC-0089,High,Overdue review for UC-0089 (risk tier Medium).
+Review overdue,UC-0090,High,Overdue review for UC-0090 (risk tier Medium).
+Review overdue,UC-0094,High,Unscheduled review for UC-0094 (risk tier High).
+Review overdue,UC-0099,Critical,Critically overdue review for UC-0099 (risk tier High).
+Review overdue,UC-0101,High,Overdue review for UC-0101 (risk tier High).
+Review overdue,UC-0105,High,Unscheduled review for UC-0105 (risk tier High).
+Review overdue,UC-0106,High,Overdue review for UC-0106 (risk tier Medium).
+Review overdue,UC-0110,High,Unscheduled review for UC-0110 (risk tier High).
+Review overdue,UC-0111,Critical,Critically overdue review for UC-0111 (risk tier High).
+Review overdue,UC-0126,Critical,Critically overdue review for UC-0126 (risk tier Medium).
+Review overdue,UC-0128,Critical,Critically overdue review for UC-0128 (risk tier Medium).
+Review overdue,UC-0129,Critical,Critically overdue review for UC-0129 (risk tier High).
+Review overdue,UC-0145,High,Overdue review for UC-0145 (risk tier Medium).
+Review overdue,UC-0147,High,Overdue review for UC-0147 (risk tier High).
+Review overdue,UC-0150,High,Overdue review for UC-0150 (risk tier Medium).
+Review overdue,UC-0151,Critical,Critically overdue review for UC-0151 (risk tier High).
+Review overdue,UC-0154,High,Overdue review for UC-0154 (risk tier Medium).
+Review overdue,UC-0157,High,Overdue review for UC-0157 (risk tier Medium).
+Review overdue,UC-0159,Critical,Critically overdue review for UC-0159 (risk tier High).
+Review overdue,UC-0160,Critical,Critically overdue review for UC-0160 (risk tier Medium).
+Review overdue,UC-0161,Critical,Critically overdue review for UC-0161 (risk tier Medium).
+Review overdue,UC-0163,Critical,Critically overdue review for UC-0163 (risk tier Medium).
+Review overdue,UC-0165,High,Overdue review for UC-0165 (risk tier Medium).
+Review overdue,UC-0166,Critical,Critically overdue review for UC-0166 (risk tier Medium).
+Review overdue,UC-0170,High,Overdue review for UC-0170 (risk tier Medium).
+Review overdue,UC-0172,High,Overdue review for UC-0172 (risk tier High).
+Review overdue,UC-0173,High,Unscheduled review for UC-0173 (risk tier Medium).
+Review overdue,UC-0179,Critical,Critically overdue review for UC-0179 (risk tier Medium).
+Review overdue,UC-0188,Critical,Critically overdue review for UC-0188 (risk tier High).
+Review overdue,UC-0190,Critical,Critically overdue review for UC-0190 (risk tier Medium).
+Review overdue,UC-0191,High,Overdue review for UC-0191 (risk tier High).
+Review overdue,UC-0193,Critical,Critically overdue review for UC-0193 (risk tier Medium).
+Review overdue,UC-0195,High,Overdue review for UC-0195 (risk tier Medium).
+Review overdue,UC-0196,Critical,Critically overdue review for UC-0196 (risk tier Medium).
+Review overdue,UC-0200,High,Overdue review for UC-0200 (risk tier High).
+Review overdue,UC-0201,High,Unscheduled review for UC-0201 (risk tier Critical).
+Review overdue,UC-0202,High,Overdue review for UC-0202 (risk tier Medium).
+Review overdue,UC-0204,Critical,Critically overdue review for UC-0204 (risk tier High).
+Review overdue,UC-0206,High,Unscheduled review for UC-0206 (risk tier Medium).
+Review overdue,UC-0207,High,Unscheduled review for UC-0207 (risk tier Medium).
+Review overdue,UC-0208,High,Unscheduled review for UC-0208 (risk tier Medium).
+Review overdue,UC-0209,High,Unscheduled review for UC-0209 (risk tier Critical).
+Review overdue,UC-0210,High,Unscheduled review for UC-0210 (risk tier High).
+Review overdue,UC-0211,High,Unscheduled review for UC-0211 (risk tier High).
+Review overdue,UC-0212,High,Unscheduled review for UC-0212 (risk tier High).
+Review overdue,UC-0213,High,Unscheduled review for UC-0213 (risk tier High).
+Review overdue,UC-0214,High,Unscheduled review for UC-0214 (risk tier High).
+Review overdue,UC-0215,High,Unscheduled review for UC-0215 (risk tier High).
+Review overdue,UC-0216,High,Unscheduled review for UC-0216 (risk tier Critical).
+Review overdue,UC-0217,Critical,Critically overdue review for UC-0217 (risk tier High).
+Review overdue,UC-0218,High,Unscheduled review for UC-0218 (risk tier High).
+Review overdue,UC-0219,High,Overdue review for UC-0219 (risk tier Critical).
+Review overdue,UC-0220,High,Unscheduled review for UC-0220 (risk tier Critical).
+Review overdue,UC-0221,High,Unscheduled review for UC-0221 (risk tier High).
+Review overdue,UC-0222,High,Unscheduled review for UC-0222 (risk tier High).
+Review overdue,UC-0223,High,Unscheduled review for UC-0223 (risk tier Critical).
+Review overdue,UC-0224,High,Unscheduled review for UC-0224 (risk tier High).
+Review overdue,UC-0225,High,Unscheduled review for UC-0225 (risk tier Critical).
+Review overdue,UC-0226,High,Unscheduled review for UC-0226 (risk tier Medium).
+Review overdue,UC-0227,High,Unscheduled review for UC-0227 (risk tier High).
+Review overdue,UC-0228,High,Unscheduled review for UC-0228 (risk tier Medium).
+Review overdue,UC-0229,High,Unscheduled review for UC-0229 (risk tier High).
+Review overdue,UC-0231,High,Unscheduled review for UC-0231 (risk tier Critical).
+Review overdue,UC-0232,High,Unscheduled review for UC-0232 (risk tier High).
+Review overdue,UC-0233,High,Overdue review for UC-0233 (risk tier High).
+Review overdue,UC-0236,Critical,Critically overdue review for UC-0236 (risk tier High).
+Review overdue,UC-0238,Critical,Critically overdue review for UC-0238 (risk tier High).
+Review overdue,UC-0239,Critical,Critically overdue review for UC-0239 (risk tier High).
+Review overdue,UC-0242,Critical,Critically overdue review for UC-0242 (risk tier High).
+Review overdue,UC-0254,Critical,Critically overdue review for UC-0254 (risk tier Medium).
+Review overdue,UC-0257,High,Overdue review for UC-0257 (risk tier Medium).
+Review overdue,UC-0258,High,Overdue review for UC-0258 (risk tier Medium).
+Review overdue,UC-0259,Critical,Critically overdue review for UC-0259 (risk tier Medium).
+Review overdue,UC-0263,Critical,Critically overdue review for UC-0263 (risk tier High).
+Portfolio control gap,,High,"Documentation completeness is 48.7%, below the 70% control-gap warning floor."
+Unmanaged AI systems,,High,"5 systems remain Shadow/Unmanaged, above the target of 2."

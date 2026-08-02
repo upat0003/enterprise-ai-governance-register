@@ -1,0 +1,14 @@
+assessment_id,vendor_id,assessment_date,security_rating,data_residency,sub_processor_disclosed,contract_ai_clauses,risk_notes,next_assessment_due,vendor_valid
+VRA-0001,VEN-01,2025-11-13,Medium risk,Singapore,True,False,Sub-processor list requires refresh,2026-11-13,True
+VRA-0002,VEN-02,2025-02-19,Low risk,Singapore,False,True,No material findings,2026-02-19,True
+VRA-0003,VEN-03,2025-09-14,Low risk,Australia,True,True,No material findings,2026-09-14,True
+VRA-0004,VEN-04,2024-06-29,High risk,Singapore,False,True,Data residency outside approved regions,2025-06-29,True
+VRA-0005,VEN-06,2025-09-05,High risk,Not disclosed,True,False,Data residency outside approved regions,2026-09-05,True
+VRA-0006,VEN-07,2025-08-28,Medium risk,Australia,True,True,Sub-processor list requires refresh,2026-08-28,True
+VRA-0007,VEN-08,2025-02-13,High risk,United States,True,True,Data residency outside approved regions,2026-02-13,True
+VRA-0008,VEN-09,2024-08-22,Medium risk,United States,True,False,Sub-processor list requires refresh,2025-08-22,True
+VRA-0009,VEN-10,2024-06-03,Low risk,European Union,False,False,Data residency outside approved regions,2025-06-03,True
+VRA-0010,VEN-11,2024-06-12,High risk,United States,True,False,Sub-processor list requires refresh,2025-06-12,True
+VRA-0011,VEN-12,2024-07-19,Low risk,United States,True,True,Data residency outside approved regions,2025-07-19,True
+VRA-0012,VEN-13,2024-06-11,High risk,United States,False,True,Data residency outside approved regions,2025-06-11,True
+VRA-0013,VEN-14,2025-02-03,Medium risk,United States,True,False,Data residency outside approved regions,2026-02-03,True

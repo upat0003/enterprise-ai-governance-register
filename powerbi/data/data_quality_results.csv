@@ -1,0 +1,11 @@
+rule_id,table,field,expectation,severity,owner,pass_rate,threshold,status
+DQ-001,ai_use_cases,use_case_id,unique_and_not_null,critical,Governance Data Steward,1.0,1.0,Pass
+DQ-002,ai_use_cases,owner_id,not_null,high,AI Governance Office,0.8403,0.95,Fail
+DQ-003,ai_use_cases,risk_tier_manual,"valid_enum(Low,Medium,High,Critical,null)",medium,AI Governance Office,1.0,1.0,Pass
+DQ-004,ai_systems,system_id,unique_and_not_null,critical,Governance Data Steward,1.0,1.0,Pass
+DQ-005,control_assessments,use_case_id,foreign_key(ai_use_cases.use_case_id),high,Governance Data Steward,1.0,0.98,Pass
+DQ-006,review_schedule,next_review_date,not_null,high,AI Governance Office,0.8821,0.9,Warning
+DQ-007,vendor_risk_assessments,vendor_id,foreign_key(vendors.vendor_id),critical,Vendor Risk Management,1.0,1.0,Pass
+DQ-008,incidents,severity,"valid_enum(Low,Medium,High,Critical)",critical,AI Governance Office,1.0,1.0,Pass
+DQ-009,datasets,data_classification,"valid_enum(Public,Internal,Confidential,Restricted)",medium,Data Governance,0.9706,0.98,Warning
+DQ-010,ai_use_cases,business_unit_id,foreign_key(business_units.business_unit_id),medium,Governance Data Steward,1.0,0.99,Pass

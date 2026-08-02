@@ -1,0 +1,35 @@
+dataset_id,dataset_name,data_classification,contains_pii,contains_special_category,source_system,retention_period_days,data_steward_id
+DS-001,Customer application data,Confidential,True,False,Origination platform,730,OWN-0038
+DS-002,Bureau and credit attributes,Restricted,True,False,External bureau feed,3650,OWN-0017
+DS-003,Transaction history,Confidential,True,False,Core banking,1095,OWN-0053
+DS-004,Collections and hardship records,Restricted,True,True,Collections platform,730,OWN-0070
+DS-005,Card authorisation stream,Confidential,True,False,Card processor,730,OWN-0030
+DS-006,Business financial statements,Confidential,True,False,Lending platform,3650,OWN-0020
+DS-007,Wealth portfolio holdings,Confidential,True,False,Wealth platform,365,OWN-0021
+DS-008,Advice meeting transcripts,Restricted,True,False,Meeting recording tool,365,OWN-0042
+DS-009,Insurance claims records,Confidential,True,True,Claims platform,2555,OWN-0004
+DS-010,Underwriting risk factors,Confidential,True,True,Underwriting platform,365,OWN-0034
+DS-011,Customer identity documents,Restricted,True,False,Onboarding platform,365,OWN-0002
+DS-012,Resume and application data,Confidential,True,False,Applicant tracking system,3650,OWN-0003
+DS-013,Employee HR records,Restricted,True,False,HR information system,1095,OWN-0031
+DS-014,Interview recordings and transcripts,Restricted,True,False,Interview platform,2555,OWN-0053
+DS-015,Employee engagement survey data,Confidential,True,False,Survey platform,1095,OWN-0062
+DS-016,Contact centre call recordings,Restricted,True,False,Telephony platform,365,OWN-0007
+DS-017,Customer complaint records,Confidential,True,False,Case management system,365,OWN-0018
+DS-018,Customer contact history,Confidential,True,False,CRM,2555,OWN-0030
+DS-019,Marketing customer segments,Internal,True,False,Marketing platform,365,OWN-0041
+DS-020,Campaign performance data,Internal,False,False,Marketing platform,1095,OWN-0070
+DS-021,Social media public posts,Public,False,False,Social listening tool,730,OWN-0048
+DS-022,AML transaction monitoring alerts,Restricted,True,False,AML platform,730,OWN-0038
+DS-023,Sanctions watch-lists,Confidential,False,False,Screening platform,3650,OWN-0005
+DS-024,Regulatory publications,Public,False,False,External feed,2555,OWN-0006
+DS-025,Source code repositories,Internal,False,False,Version control,2555,OWN-0011
+DS-026,IT service desk tickets,Internal,True,False,ITSM platform,730,OWN-0047
+DS-027,Supplier invoices,Internal,False,False,Procurement platform,730,OWN-0024
+DS-028,Identity and access logs,Confidential,True,False,Identity platform,2555,OWN-0017
+DS-029,Internal knowledge base,Internal,False,False,Intranet,365,OWN-0047
+DS-030,Executive briefing documents,,False,False,Document management,730,OWN-0058
+DS-031,Vendor contracts,Confidential,False,False,Contract management system,2555,OWN-0031
+DS-032,Legal research corpus,Internal,False,False,Legal research tool,2555,OWN-0062
+DS-033,Supplier due-diligence records,Confidential,False,False,Procurement platform,365,OWN-0052
+DS-034,Employee productivity telemetry,Restricted,True,False,Workplace analytics tool,2555,OWN-0051

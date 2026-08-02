@@ -1,0 +1,264 @@
+use_case_id,oversight_mechanism,oversight_owner_id,last_tested_date,effective
+UC-0001,Random audit sampling,OWN-0024,2026-05-14,Yes
+UC-0002,Human-in-the-loop review,OWN-0040,2026-05-17,Yes
+UC-0003,Random audit sampling,OWN-0024,,Yes
+UC-0004,Override capability,OWN-0059,2025-01-09,Yes
+UC-0005,Escalation path,OWN-0010,,Yes
+UC-0006,Human-in-the-loop review,OWN-0061,2026-04-08,Not tested
+UC-0007,Human-in-the-loop review,OWN-0039,,Yes
+UC-0008,Escalation path,OWN-0038,2025-01-16,No
+UC-0009,Override capability,OWN-0012,2025-06-26,Yes
+UC-0010,Human-in-the-loop review,OWN-0051,2025-02-03,Not tested
+UC-0011,Override capability,OWN-0017,,Yes
+UC-0012,Human-in-the-loop review,OWN-0061,2025-10-13,No
+UC-0013,Random audit sampling,OWN-0057,2025-02-20,No
+UC-0014,Override capability,OWN-0044,,Yes
+UC-0015,Escalation path,OWN-0023,2026-04-04,Yes
+UC-0016,Escalation path,OWN-0024,2025-09-15,Yes
+UC-0017,Escalation path,OWN-0033,2026-03-29,Yes
+UC-0018,Human-in-the-loop review,OWN-0019,2026-01-16,Yes
+UC-0019,None documented,,,Not tested
+UC-0020,Human-in-the-loop review,OWN-0004,2025-11-15,Yes
+UC-0021,Human-in-the-loop review,OWN-0039,2025-03-03,No
+UC-0022,Override capability,OWN-0006,,Yes
+UC-0023,Random audit sampling,OWN-0059,,Yes
+UC-0024,Override capability,OWN-0036,2026-02-17,Yes
+UC-0025,Random audit sampling,OWN-0025,,No
+UC-0026,Human-in-the-loop review,OWN-0015,2026-04-20,Yes
+UC-0027,Override capability,OWN-0051,2026-07-07,Yes
+UC-0028,Escalation path,OWN-0038,2026-04-22,Yes
+UC-0029,Random audit sampling,OWN-0050,2025-12-15,Yes
+UC-0030,Human-in-the-loop review,OWN-0028,,Not tested
+UC-0031,Human-in-the-loop review,OWN-0059,2025-09-06,Yes
+UC-0032,Human-in-the-loop review,OWN-0046,2025-08-02,No
+UC-0033,Override capability,OWN-0014,2025-03-16,Yes
+UC-0034,Human-in-the-loop review,OWN-0023,2025-03-16,Yes
+UC-0035,Random audit sampling,OWN-0063,,Yes
+UC-0036,Random audit sampling,OWN-0026,2025-07-30,Yes
+UC-0037,Random audit sampling,OWN-0050,2025-11-07,No
+UC-0038,None documented,,,Not tested
+UC-0039,Human-in-the-loop review,OWN-0055,,No
+UC-0040,None documented,,,Not tested
+UC-0041,Human-in-the-loop review,OWN-0031,,Yes
+UC-0042,Human-in-the-loop review,OWN-0030,2025-10-15,Yes
+UC-0043,Human-in-the-loop review,OWN-0029,2026-01-31,Yes
+UC-0044,Human-in-the-loop review,OWN-0026,2025-06-01,Yes
+UC-0045,Override capability,OWN-0012,2025-04-30,Yes
+UC-0046,Override capability,OWN-0010,2026-01-14,Yes
+UC-0047,None documented,,,Not tested
+UC-0048,Escalation path,OWN-0013,2025-05-09,Yes
+UC-0049,Override capability,OWN-0028,2025-06-24,Yes
+UC-0050,Random audit sampling,OWN-0010,2025-01-13,Yes
+UC-0051,Override capability,OWN-0065,2026-07-14,Not tested
+UC-0052,Random audit sampling,OWN-0015,,Yes
+UC-0053,Override capability,OWN-0051,,No
+UC-0054,None documented,,,Not tested
+UC-0055,Human-in-the-loop review,OWN-0055,2025-08-18,Yes
+UC-0056,Random audit sampling,OWN-0043,,No
+UC-0057,Human-in-the-loop review,OWN-0018,2025-03-30,Yes
+UC-0058,Override capability,OWN-0023,2025-06-05,Not tested
+UC-0059,Human-in-the-loop review,OWN-0040,2025-01-23,Yes
+UC-0060,Human-in-the-loop review,OWN-0015,2025-06-03,Yes
+UC-0061,Escalation path,OWN-0055,2025-02-20,Yes
+UC-0062,Human-in-the-loop review,OWN-0002,,No
+UC-0063,Override capability,OWN-0022,2026-06-17,Yes
+UC-0064,Human-in-the-loop review,OWN-0009,,Yes
+UC-0065,Human-in-the-loop review,OWN-0028,2025-01-12,No
+UC-0066,Override capability,OWN-0057,,Yes
+UC-0067,Human-in-the-loop review,OWN-0029,,Yes
+UC-0068,None documented,,,Not tested
+UC-0069,Override capability,OWN-0006,,No
+UC-0070,Random audit sampling,OWN-0017,2026-01-27,Not tested
+UC-0071,Random audit sampling,OWN-0045,2026-01-13,Yes
+UC-0072,Human-in-the-loop review,OWN-0015,2025-08-06,Not tested
+UC-0073,Override capability,OWN-0062,2026-06-09,Not tested
+UC-0074,Random audit sampling,OWN-0044,2025-09-12,Not tested
+UC-0075,Escalation path,OWN-0053,2026-06-20,Yes
+UC-0076,Override capability,OWN-0009,2025-08-20,Yes
+UC-0077,Random audit sampling,OWN-0046,2025-01-14,Yes
+UC-0078,Human-in-the-loop review,OWN-0042,2025-08-03,Not tested
+UC-0079,Escalation path,OWN-0036,2026-07-05,Yes
+UC-0080,Human-in-the-loop review,OWN-0036,,Yes
+UC-0081,Human-in-the-loop review,OWN-0041,,Yes
+UC-0082,None documented,,,Not tested
+UC-0083,Human-in-the-loop review,OWN-0013,2026-03-10,Not tested
+UC-0084,Override capability,OWN-0031,2025-06-19,Not tested
+UC-0085,Override capability,OWN-0036,2025-11-04,Not tested
+UC-0086,Human-in-the-loop review,OWN-0070,2025-05-28,Yes
+UC-0087,Human-in-the-loop review,OWN-0051,,Yes
+UC-0088,Escalation path,OWN-0028,2025-12-11,Yes
+UC-0089,Override capability,OWN-0018,2025-09-19,Yes
+UC-0090,Human-in-the-loop review,OWN-0043,2025-12-23,Yes
+UC-0091,None documented,,,Not tested
+UC-0092,Escalation path,OWN-0049,2025-08-18,Not tested
+UC-0093,Escalation path,OWN-0052,,No
+UC-0094,Random audit sampling,OWN-0010,2026-03-09,Yes
+UC-0095,Escalation path,OWN-0061,2025-09-05,Yes
+UC-0096,Human-in-the-loop review,OWN-0070,2026-01-24,Yes
+UC-0097,Human-in-the-loop review,OWN-0050,2026-01-02,No
+UC-0098,Random audit sampling,OWN-0004,,Yes
+UC-0099,Escalation path,OWN-0043,2026-02-18,Yes
+UC-0100,Random audit sampling,OWN-0042,2025-11-16,Not tested
+UC-0101,Override capability,OWN-0050,2025-05-25,Yes
+UC-0102,Human-in-the-loop review,OWN-0012,2026-04-01,Yes
+UC-0103,Random audit sampling,OWN-0058,2025-01-21,No
+UC-0104,Human-in-the-loop review,OWN-0034,2025-03-01,No
+UC-0105,Human-in-the-loop review,OWN-0036,,Yes
+UC-0106,None documented,,,Not tested
+UC-0107,Human-in-the-loop review,OWN-0010,2025-12-07,Yes
+UC-0108,Human-in-the-loop review,OWN-0035,,Yes
+UC-0109,Random audit sampling,OWN-0033,,Yes
+UC-0110,Override capability,OWN-0053,,Not tested
+UC-0111,Random audit sampling,OWN-0047,2025-05-01,Yes
+UC-0112,Random audit sampling,OWN-0060,2025-08-21,Not tested
+UC-0113,Human-in-the-loop review,OWN-0025,2026-02-20,Yes
+UC-0114,Escalation path,OWN-0032,2025-05-18,Yes
+UC-0115,Human-in-the-loop review,OWN-0056,2026-02-09,Yes
+UC-0116,Escalation path,OWN-0031,2026-06-29,No
+UC-0117,Escalation path,OWN-0024,2026-01-05,Yes
+UC-0118,Human-in-the-loop review,OWN-0036,2025-09-02,Yes
+UC-0119,Random audit sampling,OWN-0006,2026-03-30,Yes
+UC-0120,Override capability,OWN-0058,2025-12-30,Not tested
+UC-0121,Override capability,OWN-0061,2026-03-13,Yes
+UC-0122,Random audit sampling,OWN-0028,,Yes
+UC-0123,Human-in-the-loop review,OWN-0049,2025-05-30,Yes
+UC-0124,Human-in-the-loop review,OWN-0001,2025-04-15,Not tested
+UC-0125,None documented,,,Not tested
+UC-0126,Random audit sampling,OWN-0058,,Yes
+UC-0127,Override capability,OWN-0028,2026-07-09,Yes
+UC-0128,Override capability,OWN-0046,2026-06-28,Not tested
+UC-0129,Human-in-the-loop review,OWN-0067,2025-03-07,Yes
+UC-0130,Random audit sampling,OWN-0061,2026-06-15,Not tested
+UC-0131,Human-in-the-loop review,OWN-0042,2026-05-05,No
+UC-0132,Human-in-the-loop review,OWN-0034,2025-11-02,No
+UC-0133,None documented,,,Not tested
+UC-0134,None documented,,,Not tested
+UC-0135,Override capability,OWN-0056,2026-04-24,Yes
+UC-0136,None documented,,,Not tested
+UC-0137,Escalation path,OWN-0026,,Yes
+UC-0138,Human-in-the-loop review,OWN-0063,2026-01-29,Not tested
+UC-0139,Random audit sampling,OWN-0017,2025-05-03,Yes
+UC-0140,Human-in-the-loop review,OWN-0022,,Yes
+UC-0141,None documented,,,Not tested
+UC-0142,Escalation path,OWN-0056,2025-07-18,Yes
+UC-0143,Override capability,OWN-0068,2025-10-13,Not tested
+UC-0144,Override capability,OWN-0067,2026-04-10,Yes
+UC-0145,Random audit sampling,OWN-0043,,Yes
+UC-0146,Override capability,OWN-0016,2026-03-23,Yes
+UC-0147,Human-in-the-loop review,OWN-0070,,Yes
+UC-0148,Random audit sampling,OWN-0019,2025-03-28,Yes
+UC-0149,Human-in-the-loop review,OWN-0020,2025-08-02,Yes
+UC-0150,Override capability,OWN-0047,,Yes
+UC-0151,Escalation path,OWN-0046,2026-05-26,Yes
+UC-0152,Escalation path,OWN-0031,2025-10-16,Not tested
+UC-0153,Escalation path,OWN-0012,,Not tested
+UC-0154,Random audit sampling,OWN-0018,2025-07-08,Yes
+UC-0155,Escalation path,OWN-0068,2025-11-15,No
+UC-0156,Override capability,OWN-0020,2025-05-31,Yes
+UC-0157,Override capability,OWN-0008,2025-12-10,Yes
+UC-0158,Escalation path,OWN-0017,2026-06-28,Not tested
+UC-0159,Override capability,OWN-0026,2025-02-27,Yes
+UC-0160,Random audit sampling,OWN-0061,2025-02-14,Yes
+UC-0161,Override capability,OWN-0012,2025-04-05,Not tested
+UC-0162,Override capability,OWN-0040,,Yes
+UC-0163,Human-in-the-loop review,OWN-0031,2025-01-19,No
+UC-0164,Human-in-the-loop review,OWN-0045,2025-02-20,Yes
+UC-0165,Human-in-the-loop review,OWN-0006,,Not tested
+UC-0166,Override capability,OWN-0023,2025-09-07,Yes
+UC-0167,Escalation path,OWN-0061,,No
+UC-0168,Override capability,OWN-0025,2026-03-01,Yes
+UC-0169,Override capability,OWN-0052,2026-04-10,Yes
+UC-0170,Escalation path,OWN-0063,2025-08-30,Not tested
+UC-0171,Human-in-the-loop review,OWN-0006,,No
+UC-0172,None documented,,,Not tested
+UC-0173,Escalation path,OWN-0008,2025-07-16,Not tested
+UC-0174,Human-in-the-loop review,OWN-0060,,Yes
+UC-0175,Human-in-the-loop review,OWN-0056,2025-07-29,Yes
+UC-0176,Human-in-the-loop review,OWN-0006,,Yes
+UC-0177,Human-in-the-loop review,OWN-0019,2025-04-28,Yes
+UC-0178,None documented,,,Not tested
+UC-0179,Human-in-the-loop review,OWN-0053,,Yes
+UC-0180,Override capability,OWN-0048,2025-04-05,Not tested
+UC-0181,Human-in-the-loop review,OWN-0016,2025-04-07,Yes
+UC-0182,Human-in-the-loop review,OWN-0039,,Yes
+UC-0183,Random audit sampling,OWN-0011,,Yes
+UC-0184,Escalation path,OWN-0045,2026-02-05,Yes
+UC-0185,Override capability,OWN-0005,2026-01-28,Yes
+UC-0186,Random audit sampling,OWN-0024,2026-05-31,Yes
+UC-0187,Random audit sampling,OWN-0050,2025-06-22,Not tested
+UC-0188,Human-in-the-loop review,OWN-0017,2025-12-01,Yes
+UC-0189,Human-in-the-loop review,OWN-0032,2025-10-22,Yes
+UC-0190,Override capability,OWN-0007,2026-01-20,Not tested
+UC-0191,Human-in-the-loop review,OWN-0016,2025-12-29,Yes
+UC-0192,Human-in-the-loop review,OWN-0055,2026-07-13,Yes
+UC-0193,None documented,,,Not tested
+UC-0194,Escalation path,OWN-0012,2025-10-05,Yes
+UC-0195,Override capability,OWN-0003,,Not tested
+UC-0196,Human-in-the-loop review,OWN-0068,2025-09-08,Yes
+UC-0197,Human-in-the-loop review,OWN-0036,2025-10-13,Yes
+UC-0198,Human-in-the-loop review,OWN-0033,2025-10-28,Yes
+UC-0199,Override capability,OWN-0031,,No
+UC-0200,None documented,,,Not tested
+UC-0201,Random audit sampling,OWN-0061,2025-12-13,No
+UC-0202,Human-in-the-loop review,OWN-0057,,Yes
+UC-0203,Human-in-the-loop review,OWN-0036,2026-02-15,Yes
+UC-0204,None documented,,,Not tested
+UC-0205,Random audit sampling,OWN-0047,2025-12-15,Yes
+UC-0206,None documented,,,Not tested
+UC-0207,None documented,,,Not tested
+UC-0208,None documented,,,Not tested
+UC-0209,None documented,,,Not tested
+UC-0210,None documented,,,Not tested
+UC-0211,None documented,,,Not tested
+UC-0212,None documented,,,Not tested
+UC-0213,None documented,,,Not tested
+UC-0214,None documented,,,Not tested
+UC-0215,None documented,,,Not tested
+UC-0216,None documented,,,Not tested
+UC-0217,None documented,,,Not tested
+UC-0218,None documented,,,Not tested
+UC-0219,None documented,,,Not tested
+UC-0220,None documented,,,Not tested
+UC-0221,None documented,,,Not tested
+UC-0222,None documented,,,Not tested
+UC-0223,None documented,,,Not tested
+UC-0224,None documented,,,Not tested
+UC-0225,None documented,,,Not tested
+UC-0226,None documented,,,Not tested
+UC-0227,None documented,,,Not tested
+UC-0228,None documented,,,Not tested
+UC-0229,None documented,,,Not tested
+UC-0230,None documented,,,Not tested
+UC-0231,None documented,,,Not tested
+UC-0232,None documented,,,Not tested
+UC-0233,None documented,,,Not tested
+UC-0234,Human-in-the-loop review,OWN-0053,2026-07-23,Not tested
+UC-0235,Random audit sampling,OWN-0001,2026-05-26,No
+UC-0236,None documented,,,Not tested
+UC-0237,Override capability,OWN-0002,2025-12-30,Yes
+UC-0238,Human-in-the-loop review,OWN-0002,2026-01-25,Yes
+UC-0239,Override capability,OWN-0050,2025-04-09,Yes
+UC-0240,Escalation path,OWN-0059,2025-02-13,Yes
+UC-0241,Escalation path,OWN-0054,2025-07-01,Yes
+UC-0242,Escalation path,OWN-0046,2026-06-13,Yes
+UC-0243,None documented,,,Not tested
+UC-0244,Random audit sampling,OWN-0067,2025-06-29,Not tested
+UC-0245,Override capability,OWN-0038,2025-12-12,Yes
+UC-0246,None documented,,,Not tested
+UC-0247,Override capability,OWN-0010,2026-01-09,Yes
+UC-0248,Human-in-the-loop review,OWN-0019,2025-10-18,Yes
+UC-0249,Random audit sampling,OWN-0026,2026-06-25,Yes
+UC-0250,Human-in-the-loop review,OWN-0041,2026-05-14,Yes
+UC-0251,Override capability,OWN-0032,2026-05-25,Yes
+UC-0252,Override capability,OWN-0042,2025-09-04,Yes
+UC-0253,Override capability,OWN-0026,2025-03-07,Yes
+UC-0254,Escalation path,OWN-0069,2026-01-09,Yes
+UC-0255,None documented,,,Not tested
+UC-0256,None documented,,,Not tested
+UC-0257,Human-in-the-loop review,OWN-0036,2026-01-29,Yes
+UC-0258,None documented,,,Not tested
+UC-0259,Override capability,OWN-0036,2025-05-15,No
+UC-0260,Human-in-the-loop review,OWN-0029,2025-08-07,Yes
+UC-0262,Random audit sampling,OWN-0025,2026-04-11,Yes
+UC-0263,Human-in-the-loop review,OWN-0005,2025-12-13,Yes
+UC-0264,Random audit sampling,OWN-0045,2025-11-14,Not tested

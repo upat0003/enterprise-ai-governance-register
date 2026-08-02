@@ -1,0 +1,118 @@
+# Deterministic scoring policy for the AI use-case risk classifier.
+# Weights are additive and sum to 100; thresholds map the composite score to a risk tier.
+# This file is the single source of truth for the rule-based governance-assist logic in
+# python/models/risk_classifier.py — change the policy here, not in code.
+version: "2026.1"
+owner: "AI Governance Office"
+last_reviewed: "2026-06-01"
+
+risk_factors:
+  decision_autonomy:
+    weight: 20
+    scale:
+      "Human-in-the-loop": 0
+      "Human-on-the-loop": 10
+      "Fully automated": 20
+  stakeholder_impact:
+    weight: 25
+    scale:
+      "Internal only": 0
+      "Employees": 9
+      "Consumers": 17
+      "Vulnerable individuals or safety/legal/financial/health outcomes": 25
+  data_sensitivity:
+    weight: 20
+    scale:
+      "None or public": 0
+      "Internal business data": 7
+      "Personal information": 14
+      "Special category / biometric / health / minors": 20
+  deployment_scale:
+    weight: 15
+    scale:
+      "Pilot (<100 users)": 0
+      "Department (100-1000 users)": 6
+      "Enterprise-wide (1000-10000 users)": 10
+      "External / mass-market (>10000 users)": 15
+  explainability:
+    weight: 12
+    scale:
+      "Fully interpretable (rules or scorecard)": 0
+      "Interpretable ML with explainability tooling": 4
+      "Complex ML without explainability tooling": 8
+      "Opaque / generative / foundation model": 12
+  vendor_dependency:
+    weight: 8
+    scale:
+      "In-house built": 0
+      "Vendor-configured on owned data": 3
+      "Vendor black-box / SaaS AI": 6
+      "Embedded copilot outside org control": 8
+
+risk_tiers:
+  - tier: "Critical"
+    min_score: 70
+  - tier: "High"
+    min_score: 45
+  - tier: "Medium"
+    min_score: 20
+  - tier: "Low"
+    min_score: 0
+
+# Free-text keywords that force an automatic Critical classification regardless of score,
+# modelling categories that would be treated as unacceptable/prohibited risk in most
+# enterprise AI policies. Matching is case-insensitive keyword/phrase search over the
+# use-case description field; hits are logged and always require governance-office sign-off.
+override_keywords:
+  - "social scoring"
+  - "biometric identification"
+  - "covert manipulation"
+  - "subliminal technique"
+  - "real-time mass surveillance"
+  - "predictive policing without human review"
+
+review_cadence_days:
+  Critical: 90
+  High: 180
+  Medium: 365
+  Low: 730
+
+# Minimum documentation expected before a use case can be marked "assessment complete",
+# scaled by risk tier. Used by python/models/documentation_gap_detector.py.
+required_documentation:
+  Critical:
+    - model_card_complete
+    - data_card_complete
+    - privacy_assessment_complete
+    - security_assessment_complete
+    - fairness_assessment_complete
+    - human_oversight_defined
+    - dpia_complete
+    - vendor_risk_assessment_complete
+  High:
+    - model_card_complete
+    - data_card_complete
+    - privacy_assessment_complete
+    - security_assessment_complete
+    - human_oversight_defined
+  Medium:
+    - model_card_complete
+    - privacy_assessment_complete
+    - human_oversight_defined
+  Low:
+    - model_card_complete
+
+approval_authority:
+  Critical: "AI Governance Board"
+  High: "Divisional AI Risk Committee"
+  Medium: "Business Unit Owner + Data Protection Officer"
+  Low: "Business Unit Owner"
+
+kpi_baseline_and_target:
+  inventory_coverage_pct: { baseline: 61, target: 100 }
+  assessment_prep_hours_avg: { baseline: 18, target: 9 }
+  high_risk_identification_days_avg: { baseline: 34, target: 5 }
+  ownership_assigned_pct: { baseline: 74, target: 100 }
+  overdue_reviews_pct: { baseline: 37, target: 8 }
+  control_gap_rate_pct: { baseline: 42, target: 12 }
+  unmanaged_ai_systems_count: { baseline: 19, target: 2 }

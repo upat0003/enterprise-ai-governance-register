@@ -1,0 +1,72 @@
+use_case_id,dataset_id,dataset_name,data_classification,access_type,missing_access_controls,access_control_compliant
+UC-0004,DS-023,Sanctions watch-lists,Confidential,Train,CTL-04; CTL-18,False
+UC-0007,DS-031,Vendor contracts,Confidential,Write,,True
+UC-0013,DS-012,Resume and application data,Confidential,Write,CTL-04; CTL-18,False
+UC-0014,DS-006,Business financial statements,Confidential,Write,CTL-18,False
+UC-0017,DS-022,AML transaction monitoring alerts,Restricted,Write,CTL-18,False
+UC-0018,DS-014,Interview recordings and transcripts,Restricted,Train,,True
+UC-0019,DS-034,Employee productivity telemetry,Restricted,Train,,True
+UC-0032,DS-018,Customer contact history,Confidential,Write,CTL-04; CTL-18,False
+UC-0039,DS-008,Advice meeting transcripts,Restricted,Train,CTL-04; CTL-18,False
+UC-0042,DS-012,Resume and application data,Confidential,Write,CTL-04; CTL-18,False
+UC-0044,DS-013,Employee HR records,Restricted,Write,,True
+UC-0045,DS-008,Advice meeting transcripts,Restricted,Write,CTL-18,False
+UC-0046,DS-012,Resume and application data,Confidential,Write,CTL-04; CTL-18,False
+UC-0047,DS-002,Bureau and credit attributes,Restricted,Write,,True
+UC-0051,DS-015,Employee engagement survey data,Confidential,Train,CTL-04,False
+UC-0053,DS-023,Sanctions watch-lists,Confidential,Train,CTL-04,False
+UC-0054,DS-006,Business financial statements,Confidential,Train,CTL-18,False
+UC-0056,DS-018,Customer contact history,Confidential,Train,,True
+UC-0063,DS-003,Transaction history,Confidential,Write,CTL-18,False
+UC-0064,DS-003,Transaction history,Confidential,Write,CTL-04,False
+UC-0064,DS-004,Collections and hardship records,Restricted,Write,CTL-04,False
+UC-0068,DS-005,Card authorisation stream,Confidential,Write,CTL-04,False
+UC-0073,DS-016,Contact centre call recordings,Restricted,Write,CTL-04; CTL-18,False
+UC-0077,DS-013,Employee HR records,Restricted,Train,CTL-18,False
+UC-0079,DS-005,Card authorisation stream,Confidential,Write,,True
+UC-0086,DS-018,Customer contact history,Confidential,Train,,True
+UC-0090,DS-015,Employee engagement survey data,Confidential,Train,CTL-04; CTL-18,False
+UC-0093,DS-008,Advice meeting transcripts,Restricted,Train,CTL-04,False
+UC-0103,DS-011,Customer identity documents,Restricted,Train,,True
+UC-0103,DS-018,Customer contact history,Confidential,Train,,True
+UC-0107,DS-002,Bureau and credit attributes,Restricted,Train,CTL-18,False
+UC-0110,DS-001,Customer application data,Confidential,Train,CTL-18,False
+UC-0117,DS-001,Customer application data,Confidential,Write,CTL-04; CTL-18,False
+UC-0122,DS-014,Interview recordings and transcripts,Restricted,Write,,True
+UC-0123,DS-011,Customer identity documents,Restricted,Train,CTL-18,False
+UC-0125,DS-033,Supplier due-diligence records,Confidential,Train,CTL-18,False
+UC-0126,DS-005,Card authorisation stream,Confidential,Train,,True
+UC-0140,DS-028,Identity and access logs,Confidential,Train,,True
+UC-0141,DS-018,Customer contact history,Confidential,Train,CTL-04,False
+UC-0145,DS-018,Customer contact history,Confidential,Write,CTL-04; CTL-18,False
+UC-0148,DS-016,Contact centre call recordings,Restricted,Train,,True
+UC-0150,DS-005,Card authorisation stream,Confidential,Train,CTL-04,False
+UC-0157,DS-012,Resume and application data,Confidential,Write,CTL-04; CTL-18,False
+UC-0159,DS-009,Insurance claims records,Confidential,Write,CTL-18,False
+UC-0160,DS-001,Customer application data,Confidential,Train,,True
+UC-0161,DS-007,Wealth portfolio holdings,Confidential,Train,,True
+UC-0164,DS-003,Transaction history,Confidential,Train,CTL-04; CTL-18,False
+UC-0169,DS-017,Customer complaint records,Confidential,Write,CTL-18,False
+UC-0176,DS-017,Customer complaint records,Confidential,Train,,True
+UC-0191,DS-011,Customer identity documents,Restricted,Train,CTL-04; CTL-18,False
+UC-0197,DS-005,Card authorisation stream,Confidential,Write,,True
+UC-0199,DS-022,AML transaction monitoring alerts,Restricted,Train,CTL-04,False
+UC-0201,DS-018,Customer contact history,Confidential,Write,CTL-04; CTL-18,False
+UC-0203,DS-017,Customer complaint records,Confidential,Train,,True
+UC-0206,DS-007,Wealth portfolio holdings,Confidential,Train,CTL-04; CTL-18,False
+UC-0207,DS-004,Collections and hardship records,Restricted,Train,CTL-04; CTL-18,False
+UC-0208,DS-003,Transaction history,Confidential,Train,CTL-04; CTL-18,False
+UC-0208,DS-008,Advice meeting transcripts,Restricted,Train,CTL-04; CTL-18,False
+UC-0210,DS-022,AML transaction monitoring alerts,Restricted,Train,CTL-04; CTL-18,False
+UC-0211,DS-018,Customer contact history,Confidential,Train,CTL-04; CTL-18,False
+UC-0213,DS-002,Bureau and credit attributes,Restricted,Write,CTL-04; CTL-18,False
+UC-0214,DS-013,Employee HR records,Restricted,Write,CTL-04; CTL-18,False
+UC-0216,DS-023,Sanctions watch-lists,Confidential,Train,CTL-04; CTL-18,False
+UC-0218,DS-010,Underwriting risk factors,Confidential,Train,CTL-04; CTL-18,False
+UC-0229,DS-011,Customer identity documents,Restricted,Write,CTL-04; CTL-18,False
+UC-0232,DS-010,Underwriting risk factors,Confidential,Write,CTL-04; CTL-18,False
+UC-0245,DS-033,Supplier due-diligence records,Confidential,Write,CTL-18,False
+UC-0247,DS-016,Contact centre call recordings,Restricted,Train,CTL-04; CTL-18,False
+UC-0252,DS-009,Insurance claims records,Confidential,Write,,True
+UC-0257,DS-006,Business financial statements,Confidential,Write,CTL-04,False
+UC-0260,DS-008,Advice meeting transcripts,Restricted,Train,CTL-18,False
